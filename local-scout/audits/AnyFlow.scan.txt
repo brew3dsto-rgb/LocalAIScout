@@ -1,0 +1,11 @@
+## LICENSE files
+## install hooks
+## requirements
+## network
+## hardcoded URLs (non-doc)
+## IPs
+## eval/exec/obfuscation
+## pickle/torch.load
+## binary blobs
+## long lines (obfuscation)
+## CI
