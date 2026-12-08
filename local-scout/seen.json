@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T08:30:00-05:00",
+  "generated": "2026-12-08T08:30:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -12,8 +12,8 @@
     {
       "name": "tela",
       "url": "https://github.com/sfumato-ai/tela",
-      "version": "v0.5.1 (63118a0, release 2026-12-07 01:14 UTC)",
-      "date": "2026-12-07",
+      "version": "v0.5.16 (d0f2a50, release 2026-12-08 12:28 UTC); licence now BSL-1.1 since v0.5.2",
+      "date": "2026-12-08",
       "verdict": "clean"
     },
     {
@@ -138,15 +138,15 @@
     {
       "name": "ComfyUI-KJNodes",
       "url": "https://github.com/kijai/ComfyUI-KJNodes",
-      "version": "a0fc6e4 (2026-12-06, Get/Set cycle fix only)",
+      "version": "7e3db9e (2026-12-08, hotkey + autogrow restore fixes only)",
       "date": "2026-12-05",
       "verdict": "clean"
     },
     {
       "name": "ComfyUI core",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases",
-      "version": "v0.47.3 (tag 2026-12-05); v0.47.0 release 2026-12-02",
-      "date": "2026-12-05",
+      "version": "v0.47.4 tag (2026-12-07); no new GitHub release since v0.47.0",
+      "date": "2026-12-07",
       "verdict": "not audited (upstream core)"
     },
     {
@@ -302,6 +302,55 @@
       "version": "",
       "date": "2026-12-05",
       "verdict": "skipped (off-target, low-res VSR)"
+    },
+    {
+      "name": "MiniMax-H3-Tiny",
+      "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
+      "version": "408d92a (2026-11-24); HF H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+      "date": "2026-12-08",
+      "verdict": "clean"
+    },
+    {
+      "name": "ReFrameVideo H3 LoRA",
+      "url": "https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
+      "version": "v1 (HF lastModified 2026-11-26)",
+      "date": "2026-12-08",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "ComfyUI-Banzhang-All",
+      "url": "https://github.com/alinuo666/ComfyUI-Banzhang-All",
+      "version": "00cf410 (2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "rejected"
+    },
+    {
+      "name": "Vidu S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "version": "open-sourced 2026-12-07",
+      "date": "2026-12-07",
+      "verdict": "skipped (too big for 16 GB)"
+    },
+    {
+      "name": "HyperFlow H3 Flash",
+      "url": "https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash",
+      "version": "2026-11-04",
+      "date": "2026-11-04",
+      "verdict": "skipped (not new, outside window)"
+    },
+    {
+      "name": "SANA-Video 2.5",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "H3MD Character Sheet Designer (Qwen Image 2.1)",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (off-target)"
     }
   ]
 }

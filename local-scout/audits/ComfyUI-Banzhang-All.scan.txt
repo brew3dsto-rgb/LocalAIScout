@@ -1,0 +1,186 @@
+## LICENSE files
+LICENSE
+==> LICENSE <==
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+## install hooks
+pyproject.toml
+requirements.txt
+## requirements
+
+torch>=1.12.0
+numpy>=1.21.0
+Pillow>=9.0.0
+
+
+imageio>=2.9.0
+imageio-ffmpeg>=0.4.0
+av>=12.0.0
+
+requests>=2.25.0
+urllib3>=1.26.0
+
+
+
+
+
+
+aiohttp-sse>=2.0.0
+## network
+./js/csglide_cast_legacy.js:4671:  /* Polling rather than socket events: it survives a dropped websocket, a tab
+./js/bz_rack.js:323:   事件不走 ComfyUI websocket（那是后端→前端通道），同页面 window 事件零成本。 */
+./js/csglide_cast_run.js:285:  /* Polling rather than socket events: it survives a dropped websocket, a tab
+./js/banzhang_mem_graph.js:903:        // 采样已经挪到后端线程，超时只是防锁死，放宽到 5 秒（生成期 aiohttp 会被 GIL 挡，
+./js/csglide_desk.js:1055:          /* 不能直接 res.json()：后端没就绪/路径不对时 aiohttp 回的是
+./js/banzhang_vram_monitor.js:162:            // aiohttp 出错时回的是纯文本 traceback，打到控制台，方便直接复制排查
+./banzhang_translator/banzhang_ai_translator.py:16:import urllib.request
+./banzhang_translator/banzhang_ai_translator.py:17:import urllib.error
+./banzhang_translator/banzhang_ai_translator.py:34:    from huggingface_hub import snapshot_download as hf_snapshot_download
+./banzhang_translator/banzhang_ai_translator.py:793:            req = urllib.request.Request(list_url, headers=headers)
+./banzhang_translator/banzhang_ai_translator.py:795:            with urllib.request.urlopen(req, context=ctx, timeout=15) as resp:
+./banzhang_translator/banzhang_ai_translator.py:805:        except urllib.error.HTTPError as e:
+./banzhang_translator/banzhang_ai_translator.py:1521:                model = AutoModelForImageTextToText.from_pretrained(model_path, **load_kwargs).eval()
+./banzhang_translator/banzhang_ai_translator.py:1530:                processor = AutoProcessor.from_pretrained(model_path, trust_remote_code=True)
+./banzhang_translator/banzhang_ai_translator.py:1531:                tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
+./banzhang_translator/banzhang_ai_translator.py:1960:        req = urllib.request.Request(url, data=json.dumps(payload).encode('utf-8'), headers=headers)
+./banzhang_translator/banzhang_ai_translator.py:1962:        with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
+./banzhang_translator/banzhang_ai_translator.py:2008:                req = urllib.request.Request(url, data=json.dumps(attempt_payload).encode('utf-8'), headers=headers)
+./banzhang_translator/banzhang_ai_translator.py:2010:                with urllib.request.urlopen(req, context=ctx, timeout=min(timeout, 120)) as response:
+./banzhang_translator/banzhang_ai_translator.py:2016:            except urllib.error.HTTPError as e:
+./banzhang_translator/banzhang_ai_translator.py:2049:            except (urllib.error.URLError, TimeoutError) as e:
+./banzhang_translator/banzhang_utils.py:14:    from huggingface_hub import snapshot_download as hf_snapshot_download
+./banzhang_translator/banzhang_utils.py:19:    from modelscope.hub.snapshot_download import snapshot_download as ms_snapshot_download
+./csglide_join_panel.py:31:from aiohttp import web
+./core/banzhang_audio_cut.py:684:        from aiohttp import web
+./core/banzhang_rife_engine.py:18:import urllib.request
+./core/banzhang_rife_engine.py:239:        urllib.request.urlretrieve(url, tmp)
+./core/banzhang_h3mc_status.py:7:执行后经 websocket 推给前端 DOM 面板（js/banzhang_h3mc_save_status.js）显示
+./core/banzhang_ema_engine.py:17:import urllib.request
+./core/banzhang_ema_engine.py:183:        urllib.request.urlretrieve(MODEL_URL, tmp, _report)
+./core/depth_pro2/_upstream.py:48:    from huggingface_hub import snapshot_download
+./core/depth_pro2/_upstream.py:53:        snapshot_download(
+./core/depth_pro2/depth_pro_2/model.py:17:from huggingface_hub import PyTorchModelHubMixin, snapshot_download
+./core/depth_pro2/depth_pro_2/model.py:166:            model = DepthPro2.from_pretrained(
+./core/depth_pro2/depth_pro_2/model.py:237:    def from_pretrained(cls, pretrained_model_name_or_path, *, subfolder=None, **kwargs):
+./core/depth_pro2/depth_pro_2/model.py:243:                files = snapshot_download(str(path), allow_patterns=f"{subfolder}/*", **options)
+./core/depth_pro2/depth_pro_2/model.py:246:        return super().from_pretrained(pretrained_model_name_or_path, **kwargs)
+./core/csglide_thumb.py:23:from aiohttp import web
+./core/banzhang_ripple_cache.py:11:from aiohttp import web
+./core/csglide_asset_upload.py:26:from aiohttp import web
+./core/csglide_store.py:2367:    from aiohttp import web
+./core/csglide_adopt.py:44:from aiohttp import web
+./core/banzhang_view_guard.py:34:from aiohttp import web
+./_h3mc/nodes.py:969:        from aiohttp import web
+./_h3mc/csrf_guard.py:13:from urllib.parse import urlparse, urlsplit
+./_h3mc/csrf_guard.py:15:from aiohttp import web
+./templates/store_route_smoke.py:4:store_selftest.py 只直测 DAO；本脚本用真实 aiohttp 应用挂上
+./templates/store_route_smoke.py:64:    from aiohttp import web
+./templates/store_route_smoke.py:65:    from aiohttp.test_utils import TestClient, TestServer
+./banzhang_purge_api.py:10:from aiohttp import web
+./_flashvsr/models/model_manager.py:37:            model = model_class.from_pretrained(file_path, torch_dtype=torch_dtype).eval()
+./_flashvsr/models/model_manager.py:39:            model = model_class.from_pretrained(file_path).eval().to(dtype=torch_dtype)
+./banzhang_ffmpeg_boot.py:24:import urllib.request
+./banzhang_ffmpeg_boot.py:94:    req = urllib.request.Request(url, headers={"User-Agent": "Banzhang-All/2.1.1"})
+./banzhang_ffmpeg_boot.py:96:    with urllib.request.urlopen(req, timeout=timeout) as r, open(tmp, "wb") as f:
+./csglide_chain.py:73:    aiohttp 单事件循环，同步 IO 直接跑在路由里会堵死所有 HTTP 请求 ——
+./csglide_chain.py:3397:    延迟导入：那个模块 import 了 server 与 aiohttp（要注册路由），而本模块会被
+./csglide_chain.py:5852:    # 分镜锚于是永远读不回来（表现＝刷新 / 切工程后图片轴空）。aiohttp 本身支持
+./csglide_chain.py:6198:        from aiohttp import web
+./csglide_chain.py:6199:        from urllib.parse import quote
+## hardcoded URLs (non-doc)
+     14 http://www.w3.org/2000/svg
+     10 https://github.com/ModelTC/LightX2V
+      8 https://github.com/kopperx/RelayVSR
+      3 https://pypi.nvidia.com
+      3 http://www.apache.org/licenses/LICENSE-2.0
+      3 http://127.0.0.1
+      2 https://gh-proxy.com/https
+      1 https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
+      1 https://qianfan.baidubce.com/v2
+      1 https://open.bigmodel.cn/api/paas/v4
+      1 https://ml-site.cdn-apple.com/models/depth-pro-2
+      1 https://johnvansickle.com/ffmpeg/releases/
+      1 https://integrate.api.nvidia.com/v1
+      1 https://hf-mirror.com/WAS/EMA-VFI/resolve/main/ours_t.safetensors
+      1 https://hf-mirror.com/Upsampler/rife-4-25/resolve/main/flownet.pkl
+      1 https://hf-mirror.com/MonsterMMORPG/RIFE_4_26/resolve/main/train_log/flownet.pkl
+      1 https://github.com/jt-zhang/Sparse_SageAttention_API
+      1 https://github.com/drozbay/MaskVidExperiments
+      1 https://github.com/BtbN/FFmpeg-Builds/releases/latest/download/
+      1 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/
+      1 https://dashscope.aliyuncs.com/compatible-mode/v1
+      1 https://build.nvidia.com
+      1 https://ark.cn-beijing.volces.com/api/v3
+      1 https://api.siliconflow.cn/v1
+      1 https://api.openai.com/v1
+      1 https://api.moonshot.cn/v1
+      1 https://api.example.com
+      1 https://api.deepseek.com
+      1 http://localhost
+## IPs
+## eval/exec/obfuscation
+./js/bz_prompt_build.js:115:    let m = /^图片(\d+)$/.exec(t);
+./js/bz_prompt_build.js:117:    m = /^视频音频(\d+)$/.exec(t);
+./js/bz_prompt_build.js:119:    m = /^视频(\d+)$/.exec(t);
+./js/bz_prompt_build.js:121:    m = /^音频(\d+)$/.exec(t);
+./js/bz_prompt_build.js:150:    let m = /^图片(\d+)$/.exec(t);
+./js/bz_prompt_build.js:153:    m = /^视频(?:音频)?(\d+)$/.exec(t);
+./js/bz_prompt_build.js:155:    m = /^音频(\d+)$/.exec(t);
+./js/bz_prompt_build.js:300:  while ((m = AT_NAME_RE.exec(String(text || "")))) {
+./js/bz_prompt_build.js:361:  const m = STD_NAME.exec(s);
+./js/bz_prompt_build.js:411:  while ((m = DEF_FWD.exec(t))) put(m[1], "defined", m[2]);
+./js/bz_prompt_build.js:413:  while ((m = DEF_REV.exec(t))) put(m[2], "defined", m[1]);
+./js/bz_prompt_build.js:415:  while ((m = DEF_PAREN.exec(t))) put(m[1], "paren", parenName(m[2]));
+./js/bz_prompt_build.js:429:    const quoted = /^[「『“"'](.+)[」』”"']$/.exec(claim);
+./js/csglide_cast_legacy.js:523:  const head = new RegExp("^[ \\t]*" + name + "[ \\t]*:", "im").exec(prompt);
+./js/csglide_cast_legacy.js:528:  while ((m = ANY_FIELD.exec(prompt)) !== null) { stop = m.index; break; }
+./js/csglide_cast_legacy.js:548:  while ((m = SHOT_RE.exec(p)) !== null) {
+./js/csglide_cast_legacy.js:551:    const a = AT_MMSS.exec(tail), b = a ? null : AT_SECS.exec(tail);
+./js/csglide_cast_legacy.js:586:  while ((m = DTAG_RE.exec(text)) !== null) out.push(m[1].trim());
+./js/csglide_cast_legacy.js:589:  while ((m = QUOTE_RE.exec(text)) !== null) {
+./js/csglide_cast_legacy.js:2135:    while ((m = re.exec(text))) out.push([m.index, m.index + m[0].length]);
+./js/csglide_cast_legacy.js:2144:    while ((m = re.exec(text))) {
+./js/csglide_cast_legacy.js:2253:    while ((m = tokRe.exec(text))) {
+./js/csglide_cast_legacy.js:2264:    while ((m = EDIT_D.exec(text))) marks.push({ i: m.index, len: m[0].length, d: m[1] });
+./js/csglide_cast_legacy.js:6009:    const m = /^@图片(\d+)$/.exec(token); if (m) return view.images[+m[1] - 1]?.file || null;
+./js/csglide_cast_legacy.js:6010:    const v = /^@视频(?:音频)?(\d+)$/.exec(token); if (v) return view.videos[+v[1] - 1]?.file || null;
+./js/csglide_cast_legacy.js:6011:    const a = /^@音频(\d+)$/.exec(token); if (a) return view.audios[+a[1] - 1]?.file || null;
+./js/csglide_cast_legacy.js:6028:    while ((m = re.exec(text))) {
+./js/csglide_cast_legacy.js:6266:    const m = /@([^\s@]*)$/.exec(text.slice(0, caret));
+./js/music_player_node.js:148:        const tag = /^\[(ti|ar|al|offset)\s*:(.*?)\]$/i.exec(raw);
+./js/csglide_rack_refs.js:117:    while ((m = re.exec(t))) {
+./js/banzhang_ripple.js:907:                    const bounds = /^(\d+)\s*[x×*]\s*(\d+)$/i.exec(raw);
+./js/banzhang_ripple.js:908:                    const area = /^((?:\d+(?:\.\d+)?|\.\d+))\s*(?:mp)?$/i.exec(raw);
+./js/csglide_ref_text.js:130:  while ((m = re.exec(text))) {
+./js/csglide_prompt_editor.js:80:  while ((m = BARE.exec(String(text || "")))) {
+./js/csglide_prompt_editor.js:212:        while ((m = re.exec(t))) {
+./js/csglide_prompt_editor.js:234:    while ((am = ANGLE_RE.exec(t))) {
+./js/csglide_prompt_editor.js:252:    while ((dm = D_RE.exec(t))) {
+./js/csglide_prompt_editor.js:401:    const m = /@([^\s@]*)$/.exec(t.slice(0, c));
+./js/csglide_prompt_editor.js:664:      const q = open ? /@([^\s@]*)$/.exec(text().slice(0, caret().s)) : null;
+./js/csglide_rack_sort.js:129:  while ((m = re.exec(text)) && m.index < to) {
+## pickle/torch.load
+./core/banzhang_rife_engine.py:269:            return torch.load(path, map_location="cpu", weights_only=False)
+./core/banzhang_ben3_runtime.py:111:    loaded = torch.load(str(path), map_location="cpu", weights_only=True)
+./core/depth_pro2/_upstream.py:74:    return torch.load(path, map_location="cpu", weights_only=True)
+./core/depth_pro2/depth_pro_2/model.py:72:        return torch.load(path, map_location="cpu", weights_only=True, mmap=True)
+./core/depth_pro2/depth_pro_2/model.py:74:        return torch.load(path, map_location="cpu", weights_only=True)
+./_flashvsr/pipelines/flashvsr_tiny.py:263:            ctx = torch.load(prompt_path, map_location=self.device)
+./_flashvsr/pipelines/flashvsr_full.py:267:            ctx = torch.load(prompt_path, map_location=self.device)
+./_flashvsr/pipelines/flashvsr_tiny_long.py:238:            ctx = torch.load(prompt_path, map_location=self.device)
+./_flashvsr/models/TCDecoder.py:217:                self.patch_tgrow_layers(torch.load(checkpoint_path, map_location="cpu", weights_only=True)),
+./_flashvsr/models/utils.py:90:    state_dict = torch.load(file_path, map_location="cpu", weights_only=True)
+./_facefix/render.py:794:            blob = torch.load(item["lat_path"], map_location="cpu", weights_only=True)
+./_facefix/render.py:840:            sampled_v = torch.load(item["lat_path"], map_location="cpu", weights_only=True)
+./_facefix/detect_cache.py:71:        payload = torch.load(path, map_location="cpu", weights_only=False)
+./nodes/banzhang_latent_tools.py:311:                    loaded_data = torch.load(load_path, map_location="cpu", weights_only=False)
+./nodes/banzhang_latent_tools.py:313:                    loaded_data = torch.load(load_path, map_location="cpu")
+./nodes/banzhang_h3_latent_upscaler_3d.py:523:        sd = torch.load(path, map_location='cpu', weights_only=False)
+./nodes/banzhang_flashvsr.py:197:        return torch.load(path, weights_only=True, **kw)
+./nodes/banzhang_flashvsr.py:199:        return torch.load(path, weights_only=False, **kw)
+./nodes/banzhang_mmh3_upscale.py:579:        sd = torch.load(path, map_location='cpu', weights_only=False)
+## binary blobs
+## long lines (obfuscation)
+./core/depth_pro2/colormaps.py: line 13 len 5130
+## CI
