@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T08:30:00-05:00",
+  "generated": "2026-12-09T08:10:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -12,8 +12,8 @@
     {
       "name": "tela",
       "url": "https://github.com/sfumato-ai/tela",
-      "version": "v0.5.16 (d0f2a50, release 2026-12-08 12:28 UTC); licence now BSL-1.1 since v0.5.2",
-      "date": "2026-12-08",
+      "version": "v0.5.18 (release 2026-12-09 00:35 UTC); BSL-1.1",
+      "date": "2026-12-09",
       "verdict": "clean"
     },
     {
@@ -145,8 +145,8 @@
     {
       "name": "ComfyUI core",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases",
-      "version": "v0.47.4 tag (2026-12-07); no new GitHub release since v0.47.0",
-      "date": "2026-12-07",
+      "version": "v0.47.0 latest release; main has H3 MLP chunking #18298 + spark attention (2026-12-09)",
+      "date": "2026-12-09",
       "verdict": "not audited (upstream core)"
     },
     {
@@ -351,6 +351,41 @@
       "version": "",
       "date": "2026-12-08",
       "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "Steppe-H3-Video",
+      "url": "https://huggingface.co/TensorForger/Steppe-H3-Video",
+      "version": "2026-12-08 (259M 4step + base)",
+      "date": "2026-12-08",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "ComfyUI-Steppe",
+      "url": "https://github.com/TensorForger/ComfyUI-Steppe",
+      "version": "1.4.1 (42e290d, 2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-Experiment",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "version": "61cc5c5 (2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "clean"
+    },
+    {
+      "name": "FreeVideo (H3 8GB app)",
+      "url": "",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (no repo link)"
+    },
+    {
+      "name": "Nemotron 3.5 Bolt E4B heretic / MiniCPM5-15B uncensored / Gemma 4 12B heretic / Ternary Bonsai 2.5 27B",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (low value vs bake-off set)"
     }
   ]
 }

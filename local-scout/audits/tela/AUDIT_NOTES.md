@@ -12,3 +12,11 @@ Re-audited 2026-12-08 on the box (static review only; no code executed). Previou
 - **new features**: 9 samplers incl. ComfyUI-compatible res_multistep, er_sde, euler_ancestral, dpmpp_2m/2m_sde/3m_sde (v0.5.3); "big speed ups" (v0.5.2); FastH3 Omni 32-bin audio head (v0.5.4); NVIDIA AnyFlow 2.0 4-step distiller (v0.5.6); CodecOPSD :ref LoRA required for --ref-tokens codec (v0.5.2); adjustable terminal preview (v0.5.16). Still no video extend or latent-upscale pass found in README/docs.
 
 Raw grep output: .scan_raw_0516.txt (from ../scan.sh)
+
+## Update 2026-12-09: v0.5.16 -> v0.5.18
+- Releases v0.5.17 (2026-12-08 15:49 UTC) and v0.5.18 (2026-12-09 00:35 UTC), both by github-actions[bot] with SHA256SUMS.txt.
+- 39 commits, 166 files. Mostly refactors (core/os and serve split into folders), test/CI hardening, 9 regression fixes, deterministic W4A8 SwiGLU LoRA fix.
+- Diff grep: no new network client code, no new hosts in runtime code. popen_cmd only moved from os.cpp to os/proc.cpp (same callers: doctor + check). curl lines are CI toolchain installs only.
+- serve still defaults to 0.0.0.0 when --listen has no host: keep passing --listen 127.0.0.1:PORT.
+- Licence still BSL-1.1; main branch (after v0.5.18) adds an ENTERPRISE.md and a licence line in the startup banner.
+Verdict: clean.
