@@ -12,7 +12,7 @@
     {
       "name": "tela",
       "url": "https://github.com/sfumato-ai/tela",
-      "version": "v0.5.18 (release 2026-12-09 00:35 UTC); BSL-1.1",
+      "version": "v0.5.18 (release 2026-12-09 00:35 UTC); BSL-1.1 (Business Source License 1.1)",
       "date": "2026-12-09",
       "verdict": "clean"
     },
@@ -145,7 +145,7 @@
     {
       "name": "ComfyUI core",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases",
-      "version": "v0.47.0 latest release; main has H3 MLP chunking #18298 + spark attention (2026-12-09)",
+      "version": "v0.47.0 latest release; main has H3 MLP (multi-layer perceptron) chunking #18298 + spark attention (2026-12-09)",
       "date": "2026-12-09",
       "verdict": "not audited (upstream core)"
     },
@@ -301,19 +301,19 @@
       "url": "https://x.com/tarat_211/status/2129207051725189410",
       "version": "",
       "date": "2026-12-05",
-      "verdict": "skipped (off-target, low-res VSR)"
+      "verdict": "skipped (off-target, low-res VSR (video super-resolution))"
     },
     {
       "name": "MiniMax-H3-Tiny",
       "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
-      "version": "408d92a (2026-11-24); HF H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+      "version": "408d92a (2026-11-24); HF (Hugging Face) H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
       "date": "2026-12-08",
       "verdict": "clean"
     },
     {
       "name": "ReFrameVideo H3 LoRA",
       "url": "https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
-      "version": "v1 (HF lastModified 2026-11-26)",
+      "version": "v1 (HF (Hugging Face) lastModified 2026-11-26)",
       "date": "2026-12-08",
       "verdict": "clean (weights metadata only)"
     },

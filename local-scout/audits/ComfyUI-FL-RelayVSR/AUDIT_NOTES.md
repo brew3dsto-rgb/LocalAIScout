@@ -1,4 +1,5 @@
 # Audit: ComfyUI-FL-RelayVSR
+(VSR = video super-resolution; RelayVSR does streaming 4× video super-resolution.)
 
 Audited 2026-12-06 on the box (static review only; no code executed).
 

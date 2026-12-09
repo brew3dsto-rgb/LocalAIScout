@@ -8,6 +8,6 @@ Audited 2026-12-06 on the box (static review only; no code executed).
 - **licence**: MIT wrapper + tela licence
 - **age**: created 2026-12-05, 0 stars
 - **ci**: docker.yml
-- **notes**: One-day-old Docker/Python wrapper around tela; adds HF auto-download to /tmp and httpx client to local tela serve. No gain over running tela directly.
+- **notes**: One-day-old Docker/Python wrapper around tela; adds HF (Hugging Face) auto-download to /tmp and httpx client to local tela serve. No gain over running tela directly.
 
 Raw grep output: .scan_raw.txt (from ../scan.sh)
