@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:10:00-05:00",
+  "generated": "2026-12-10T08:15:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -138,14 +138,14 @@
     {
       "name": "ComfyUI-KJNodes",
       "url": "https://github.com/kijai/ComfyUI-KJNodes",
-      "version": "7e3db9e (2026-12-08, hotkey + autogrow restore fixes only)",
+      "version": "2a64f59 (2026-12-09, Ideogram 4.6 helper nodes only)",
       "date": "2026-12-05",
       "verdict": "clean"
     },
     {
       "name": "ComfyUI core",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases",
-      "version": "v0.47.0 latest release; main has H3 MLP (multi-layer perceptron) chunking #18298 + spark attention (2026-12-09)",
+      "version": "v0.48.0 (2026-12-09): sequential H3 context windows + Ref2VA ref slicing, Spark sparse attention node; main #18317 sparse attention on H3 references only",
       "date": "2026-12-09",
       "verdict": "not audited (upstream core)"
     },
@@ -386,6 +386,55 @@
       "version": "",
       "date": "2026-12-08",
       "verdict": "skipped (low value vs bake-off set)"
+    },
+    {
+      "name": "tela main (unreleased, post v0.5.18)",
+      "url": "https://github.com/sfumato-ai/tela/commits/main",
+      "version": "d329cc3 (2026-12-10): native RelayVSR + SeedVR2 upscalers (#238), res_2s sampler (#232)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "MiniMax-H3-Image pruned NVFP4/W4A8/INT8 (Comfy-Org)",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main/diffusion_models",
+      "version": "lastModified 2026-12-09",
+      "date": "2026-12-09",
+      "verdict": "clean (weights metadata only; safetensors)"
+    },
+    {
+      "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero)",
+      "url": "https://x.com/JagTheHero/status/2130785771959558431",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (needs ~20 GB VRAM, 24 GB card)"
+    },
+    {
+      "name": "x-half/voice-clone-tts",
+      "url": "https://x.com/onchainnotes_/status/2130993733399417149",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (hosted API, no local GPU)"
+    },
+    {
+      "name": "SANA-Video 2.5 INT4 ComfyUI (WolverBEan)",
+      "url": "https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "Ideogram 4.6 dev (open image model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (image model, off-target)"
+    },
+    {
+      "name": "MiniMax-H3 MLX ComfyUI node (Apple Silicon)",
+      "url": "https://x.com/aiaicreate/status/2130832116439191948",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (Apple only)"
     }
   ]
 }
