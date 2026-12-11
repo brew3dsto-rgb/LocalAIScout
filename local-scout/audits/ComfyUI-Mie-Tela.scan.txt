@@ -1,0 +1,59 @@
+## LICENSE files
+## install hooks
+install.py
+prestartup_script.py
+pyproject.toml
+## requirements
+## network
+./install.py:19:from urllib.request import urlopen
+./runtime_node.py:12:from aiohttp import web
+./residency.py:277:    from aiohttp import web
+## hardcoded URLs (non-doc)
+      1 https://example.test/tela.zip
+## IPs
+## eval/exec/obfuscation
+./install.py:14:import subprocess
+./install.py:414:                   creationflags=subprocess.CREATE_NO_WINDOW if windows else 0)
+./install.py:417:        native = subprocess.run([sys.executable, str(worker), "--verify-abi", str(library)], **options)
+./install.py:422:        cli = subprocess.run([str(exe), "--version"], **options)
+./install.py:423:        help_result = subprocess.run([str(exe), "--help"], **options)
+./install.py:424:    except (OSError, ValueError, subprocess.TimeoutExpired) as error:
+./residency.py:11:import subprocess
+./residency.py:46:        flags = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {"start_new_session": True}
+./residency.py:54:                self.process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=log, stderr=subprocess.STDOUT,
+./residency.py:106:                except (OSError, subprocess.TimeoutExpired):
+./residency.py:304:    from .backend import manual_runtime_identity, prepare_vram_for_subprocess, tela_subprocess_env
+./residency.py:307:    env = tela_subprocess_env(executable, library=library)
+./residency.py:313:        prepare_vram_for_subprocess(model_management)
+./latent_node.py:16:    prepare_vram_for_subprocess, reference_frame_indices, run_output_process, runtime_root, tela_subprocess_env,
+./latent_node.py:198:                prepare_vram_for_subprocess(model_management)
+./latent_node.py:202:                    env=tela_subprocess_env(executable, library=library), cwd=work, **progress,
+./refine_node.py:15:    LoRA, allocate_comfy_task_directory, find_executable, find_h3_library, manual_runtime_identity, prepare_vram_for_subprocess, run_output_process,
+./refine_node.py:16:    tela_subprocess_env,
+./refine_node.py:108:            prepare_vram_for_subprocess(model_management)
+./refine_node.py:110:                               description, env=tela_subprocess_env(executable), cwd=work)
+./tests/test_backend.py:115:                  patch.object(backend.subprocess, "run", return_value=Mock(
+./tests/test_backend.py:124:              patch.object(backend.subprocess, "run", side_effect=[
+./tests/test_backend.py:140:              patch.object(backend.subprocess, "run", side_effect=[
+./tests/test_backend.py:152:              patch.object(backend.subprocess, "run", side_effect=[
+./tests/test_backend.py:170:                patch.object(backend.subprocess, "run", side_effect=[
+./tests/test_backend.py:180:    @patch.object(backend.subprocess, "run")
+./tests/test_backend.py:189:    @patch.object(backend.subprocess, "run")
+./tests/test_backend.py:195:    @patch.object(backend.subprocess, "run")
+./tests/test_sampler_node.py:406:    def test_refinement_keeps_encoder_alive_for_subprocess_vram_cleanup(self):
+./tests/test_latent_worker.py:136:            with Image.open(BytesIO(base64.b64decode(packet["webp"]))) as image:
+./tests/test_residency.py:3:import subprocess
+./tests/test_residency.py:58:            with subprocess.Popen([sys.executable, str(worker), "--worker"], cwd=root, stdin=subprocess.PIPE,
+./tests/test_residency.py:59:                                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, encoding="utf-8",
+./tests/test_residency.py:60:                                  creationflags=subprocess.CREATE_NO_WINDOW) as process:
+./image_node.py:9:through the same subprocess helpers the deprecated `TelaRender` node uses.
+./image_node.py:23:    allocate_comfy_task_directory, find_executable, prepare_vram_for_subprocess,
+./image_node.py:24:    run_output_process, tela_subprocess_env, temporary_inputs,
+./image_node.py:158:            prepare_vram_for_subprocess(model_management)
+./image_node.py:164:                    env=tela_subprocess_env(executable), cwd=task,
+./nodes.py:12:    prepare_vram_for_subprocess, render_command, run_render, runtime_cache_key, temporary_inputs, validate_reference_inputs,
+## pickle/torch.load
+## binary blobs
+## long lines (obfuscation)
+## CI
+publish_action.yml

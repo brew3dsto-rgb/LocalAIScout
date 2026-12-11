@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T08:15:00-05:00",
+  "generated": "2026-12-11T08:30:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -12,8 +12,8 @@
     {
       "name": "tela",
       "url": "https://github.com/sfumato-ai/tela",
-      "version": "v0.5.18 (release 2026-12-09 00:35 UTC); BSL-1.1 (Business Source License 1.1)",
-      "date": "2026-12-09",
+      "version": "v0.5.19 (release 2026-12-10 14:25 UTC); BSL-1.1",
+      "date": "2026-12-10",
       "verdict": "clean"
     },
     {
@@ -435,6 +435,83 @@
       "version": "",
       "date": "2026-12-10",
       "verdict": "skipped (Apple only)"
+    },
+    {
+      "name": "tela main (unreleased, post v0.5.19)",
+      "url": "https://github.com/sfumato-ai/tela/commits/main",
+      "version": "0b029ce (2026-12-11): native 3D-Conv latent upscaler + SelfLift (#259), ControlNet (#277), --dial (#287), RelayVSR x4 (#291)",
+      "date": "2026-12-11",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-PlagueKind-Nodes v1.7.4",
+      "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "version": "v1.7.4 (6f143cb, 2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-Mie-Tela",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.14.0 (46dd09d, 2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-StrataRing",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.2 (03d7044, 2026-12-10)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-Experiment 0.1.1",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "version": "0.1.1 (a38ade0, 2026-12-10)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-H3-Motion-Context 0.9.3",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "v0.9.3 (96cc4d7, 2026-12-10): Chain Upscale keeps model in RAM",
+      "date": "2026-12-10",
+      "verdict": "clean (diff: memory handling only, not re-reported)"
+    },
+    {
+      "name": "MiniMax H3 AnimateDiff LoRAs (kentskooking)",
+      "url": "https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
+      "version": "V2 768 (HF lastModified 2026-12-10); safetensors, MIT",
+      "date": "2026-12-10",
+      "verdict": "skipped (style/motion-effect LoRA, off-target)"
+    },
+    {
+      "name": "SenseNova-Realita",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "version": "a1441c2 (2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "skipped (single-GPU path needs a 32 GB card)"
+    },
+    {
+      "name": "ObjectAnchor (GenuX-Tech)",
+      "url": "https://github.com/GenuX-Tech/ObjectAnchor",
+      "version": "da6ad62 (2026-12-10)",
+      "date": "2026-12-11",
+      "verdict": "skipped (needs two 80 GB GPUs, research code)"
+    },
+    {
+      "name": "Basalt v0.7.3 (Blackwell LLM engine)",
+      "url": "https://x.com/RoUbin1868/status/2131292261497585776",
+      "version": "v0.7.3",
+      "date": "2026-12-11",
+      "verdict": "skipped (not audited; LLM runtime, low priority)"
+    },
+    {
+      "name": "Vidu S3 for ComfyUI (t8star)",
+      "url": "https://huggingface.co/t8star/Vidu-S3-Comfy",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (Vidu S3 too big for 16 GB, see 2026-12-08)"
     }
   ]
 }
