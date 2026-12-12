@@ -1,0 +1,191 @@
+## LICENSE files
+LICENSE
+==> LICENSE <==
+
+                                 Apache License
+                           Version 2.0, January 2004
+## install hooks
+pyproject.toml
+requirements.txt
+## requirements
+
+torch>=2.4.0
+
+diffusers>=0.41.0
+
+transformers>=4.45.0
+
+safetensors>=0.4.3
+
+accelerate>=0.34.0
+
+huggingface_hub>=0.25.0
+
+numpy>=1.24.0
+
+Pillow>=10.0.0
+
+soundfile>=0.12.0
+
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.0
+av>=11.0.0
+## network
+./comfyui/install.py:12:import urllib.parse
+./comfyui/install.py:13:import urllib.request
+./comfyui/install.py:316:        name = Path(urllib.parse.unquote(urllib.parse.urlparse(filename).path)).name
+./comfyui/install.py:358:    request = urllib.request.Request(
+./comfyui/install.py:362:    with urllib.request.urlopen(request, timeout=20) as response:
+./comfyui/install.py:379:    if not urllib.parse.urlparse(url).path.endswith(".zip"):
+./comfyui/install.py:384:        request = urllib.request.Request(url, headers={"User-Agent": "ComfyUI-Spark-H3"})
+./comfyui/install.py:385:        with urllib.request.urlopen(request, timeout=120) as response:
+./FL2VA/video_vae/minimax_h3_video_vae.py:68:    def from_pretrained(cls, pretrained_model_name_or_path: str, **kwargs):
+./FL2VA/video_vae/minimax_h3_video_vae.py:102:        # Mirror diffusers ModelMixin.from_pretrained instantiation semantics
+./FL2VA/video_vae/klvae.py:61:    subclass ``AutoencoderKLLegacy`` via ``from_pretrained`` instead.
+./FL2VA/video_vae/klvae.py:85:    ]  # legacy config keys accepted by from_pretrained for checkpoint compatibility
+./FL2VA/audio_vae/minimax_h3_audio_vae.py:44:    def from_pretrained(cls, pretrained_model_name_or_path: str, **kwargs):
+./tools/spark_release_toolkit/validate.py:62:    subprocess.run([str(python), "-c", "import requests, websocket"], check=True)
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:25:import websocket
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:229:            response = requests.get(f"http://127.0.0.1:{PORT}/system_stats", timeout=3)
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:239:    response = requests.get(f"http://127.0.0.1:{PORT}/history/{prompt_id}", timeout=30)
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:285:    ws = websocket.create_connection(
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:292:        response = requests.post(
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:313:            except websocket.WebSocketTimeoutException:
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:329:                        interrupt = requests.post(
+./tools/spark_release_toolkit/run_lightx2v_three_variants.py:645:            "primary": "ComfyUI websocket SamplerCustomAdvanced node wall interval",
+./h3_lbh/models.py:44:    from huggingface_hub import hf_hub_download
+./h3_lbh/models.py:46:    return hf_hub_download(
+./h3_lbh/models.py:129:    def from_pretrained(
+./Ref2VA/video_vae/minimax_h3_video_vae.py:68:    def from_pretrained(cls, pretrained_model_name_or_path: str, **kwargs):
+./Ref2VA/video_vae/minimax_h3_video_vae.py:102:        # Mirror diffusers ModelMixin.from_pretrained instantiation semantics
+./Ref2VA/video_vae/klvae.py:61:    subclass ``AutoencoderKLLegacy`` via ``from_pretrained`` instead.
+./Ref2VA/video_vae/klvae.py:85:    ]  # legacy config keys accepted by from_pretrained for checkpoint compatibility
+./Ref2VA/audio_vae/minimax_h3_audio_vae.py:44:    def from_pretrained(cls, pretrained_model_name_or_path: str, **kwargs):
+./scripts/comfyui_sol_4way_benchmark_20260923.py:13:import urllib.error
+./scripts/comfyui_sol_4way_benchmark_20260923.py:14:import urllib.request
+./scripts/comfyui_sol_4way_benchmark_20260923.py:20:import websocket
+./scripts/comfyui_sol_4way_benchmark_20260923.py:155:    with urllib.request.urlopen(f"http://127.0.0.1:{port}{endpoint}") as response:
+./scripts/comfyui_sol_4way_benchmark_20260923.py:164:        except (OSError, urllib.error.URLError, json.JSONDecodeError):
+./scripts/comfyui_sol_4way_benchmark_20260923.py:171:    ws = websocket.WebSocket(); ws.settimeout(7200)
+./scripts/comfyui_sol_4way_benchmark_20260923.py:174:    request = urllib.request.Request(f"http://127.0.0.1:{port}/prompt", data=payload,
+./scripts/comfyui_sol_4way_benchmark_20260923.py:176:    with urllib.request.urlopen(request) as response:
+./scripts/run_ref2va_vae_reconstruction_metrics_20261003.py:113:        vae = AutoencoderKLMiniMaxH3.from_pretrained(str(official.MODEL / "vae"), torch_dtype=torch.float32)
+./scripts/minimax_h3_pdd.py:193:    from huggingface_hub import hf_hub_download
+./scripts/minimax_h3_pdd.py:197:        weights = Path(hf_hub_download(path, "pdd.pt"))
+./scripts/minimax_h3_pdd.py:199:        weights = Path(hf_hub_download(path, "pdd.safetensors"))
+./scripts/minimax_h3_pdd.py:201:        config = Path(hf_hub_download(path, "pdd_config.json"))
+./scripts/run_lbh_official_diffusers.py:164:    template = ModularPipeline.from_pretrained(str(model), local_files_only=True)
+./scripts/run_lbh_official_diffusers.py:272:    lifter = LBHMiniMaxH3LatentUpscaler.from_pretrained(
+./scripts/readme/full-2k-ref2va-h3-context-ir.sh:6:  curl --silent --show-error \
+./scripts/readme/full-2k-ref2va-h3-context-ir.sh:40:  curl --silent --show-error \
+./scripts/readme/reproducible-768p-t2va-request.sh:6:  curl --fail-with-body --silent --show-error \
+./scripts/readme/reproducible-768p-t2va-request.sh:27:curl --fail-with-body --silent --show-error \
+./scripts/readme/reproducible-768p-t2va-request.sh:32:curl --fail-with-body --silent --show-error \
+./scripts/readme/full-2k-t2va-h3-regenerate-2k.sh:30:    curl --silent --show-error \
+./scripts/readme/full-2k-t2va-h3-regenerate-2k.sh:40:  curl --silent --show-error \
+./scripts/readme/full-2k-t2va-h3-regenerate-2k.sh:48:curl --location "$video_url" --output t2va_2k.mp4
+./scripts/readme/full-2k-t2va-reference-2k-result-by-directly-calling-open-platform-api.sh:6:  curl --silent --show-error \
+./scripts/readme/full-2k-t2va-reference-2k-result-by-directly-calling-open-platform-api.sh:27:  curl --silent --show-error \
+./scripts/readme/full-2k-t2va-reference-2k-result-by-directly-calling-open-platform-api.sh:35:curl --location "$video_url" --output h3_direct_2k.mp4
+./scripts/readme/full-2k-i2va-h3-context-ir.sh:6:  curl --silent --show-error \
+./scripts/readme/full-2k-i2va-h3-context-ir.sh:33:  curl --silent --show-error \
+./scripts/readme/full-2k-i2va-h3-base.sh:26:    curl --silent --show-error \
+./scripts/readme/full-2k-i2va-h3-base.sh:34:curl --silent --show-error \
+## hardcoded URLs (non-doc)
+      9 http://localhost
+      9 http://127.0.0.1
+      6 https://github.com/junjun3518/alias-free-torch
+      6 https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/f463d523c5ce_01_%E9%9F%B3%E9%A2%911_RSLcbpzJPo_6%E6%9C%885%E6%97%A5
+      6 https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4
+      6 https://cdn.hailuoai.com/prod/hailuo_demo/testsets/H3_AA_I2VA/gallery/sr_v17_variants_seed42_43_20260724/inputs/4a3a90bf9100_KDmcbkhzYo5sjjxr9FqcVmWVnzb.png
+      4 https://github.com/zechengtang/Spark-H3
+      4 https://github.com/jik876/hifi-gan
+      2 https://github.com/EdwardDixon/snake
+      2 https://github.com/Comfy-Org/spark-h3-kitchen
+      2 https://github.com/Comfy-Org/comfy-kitchen.git
+      2 https://example.invalid/release.zip
+      2 https://adefossez.github.io/julius/julius/lowpass.html
+      2 https://adefossez.github.io/julius/julius/core.html
+      2 http://www.w3.org/2000/svg
+      1 https://yang-song.net/assets/img/score/denoise_vp.gif
+      1 https://openvdn.github.io/
+      1 https://github.com/NVIDIA/cutlass/blob/main/examples/python/CuTeDSL/ampere/flash_attention_v2.py
+      1 https://github.com/MiniMax-AI/MiniMax-H3
+      1 https://github.com/Dao-AILab/flash-attention/blob/main/hopper/flash_fwd_kernel_sm90.h
+      1 https://github.com/Dao-AILab/flash-attention/blob/main/hopper/flash_fwd_kernel_sm80.h
+      1 https://github.com/Dao-AILab/flash-attention/blob/main/hopper/flash_fwd_combine_kernel.h
+      1 https://github.com/Comfy-Org/comfy-kitchen
+      1 https://example.invalid/release
+      1 https://example.invalid/comfy-kitchen.git
+      1 https://cdn.jsdelivr.net/npm/katex
+      1 https://cdn.jsdelivr.net/npm/
+      1 https://api.github.com/repos/zechengtang/Spark-H3/releases/tags/
+      1 http://www.apache.org/licenses/LICENSE-2.0
+## IPs
+## eval/exec/obfuscation
+./comfyui/install.py:9:import subprocess
+./comfyui/install.py:213:        result = subprocess.run(
+./comfyui/install.py:221:            stdout=subprocess.DEVNULL,
+./comfyui/install.py:222:            stderr=subprocess.DEVNULL,
+./comfyui/install.py:274:    subprocess.run(command, check=True)
+./comfyui/kernel_builder.py:15:import subprocess
+./comfyui/kernel_builder.py:59:    subprocess.run(command, cwd=cwd, env=env, check=True)
+./comfyui/package_manager.py:7:import subprocess
+./comfyui/package_manager.py:13:        subprocess.run(
+./comfyui/package_manager.py:16:            stdout=subprocess.DEVNULL,
+./comfyui/package_manager.py:17:            stderr=subprocess.DEVNULL,
+./comfyui/package_manager.py:20:    except (OSError, subprocess.SubprocessError):
+./docs/blogs/spark-attn/preview.py:14:import subprocess
+./docs/blogs/spark-attn/preview.py:797:        process = subprocess.run(['node', str(HERE / 'render_math.js'), str(ASSETS / 'katex/katex.min.js')],
+./docs/blogs/spark-attn/demo/build_demo.py:10:import subprocess
+./docs/blogs/spark-attn/demo/build_demo.py:87:    subprocess.run(command, check=True)
+./docs/blogs/spark-attn/demo/build_demo.py:91:    result = subprocess.run(
+./docs/blogs/spark-attn/prepare_gallery.py:14:import subprocess
+./docs/blogs/spark-attn/prepare_gallery.py:55:    subprocess.run(command, check=True)
+./docs/blogs/spark-attn/prepare_gallery.py:56:    probe = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames',
+./docs/blogs/spark-attn/prepare_gallery.py:61:    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-threads', '2', '-i', str(target),
+./docs/blogs/spark-attn/export_github_pages.py:12:import subprocess
+./docs/blogs/spark-attn/export_github_pages.py:76:                'git_head': subprocess.check_output(['git', '-C', str(preview.REPO), 'rev-parse', 'HEAD'], text=True).strip(),
+./FL2VA/video_vae/minimax_h3_video_vae.py:112:        model.eval()
+./FL2VA/audio_vae/minimax_h3_audio_vae.py:77:        return cls(model.eval())
+./tools/sync_hf_release.py:13:import subprocess
+./tools/sync_hf_release.py:25:    result = subprocess.run(
+./tools/sync_hf_release.py:28:        stdout=subprocess.PIPE,
+./tools/sync_hf_release.py:34:    result = subprocess.run(
+./tools/sync_hf_release.py:38:        stdout=subprocess.PIPE,
+./tools/sync_hf_release.py:65:        dirty_source = subprocess.run(
+./tools/sync_hf_release.py:69:            stdout=subprocess.PIPE,
+./tools/sync_hf_release.py:73:        dirty = subprocess.run(
+./tools/sync_hf_release.py:77:            stdout=subprocess.PIPE,
+./tools/spark_release_toolkit/validate.py:10:import subprocess
+./tools/spark_release_toolkit/validate.py:43:    subprocess.run([str(python), str(KIT / "preflight.py"), "--report", str(results / "preflight.json")], check=True)
+./tools/spark_release_toolkit/validate.py:44:    subprocess.run([
+./tools/spark_release_toolkit/validate.py:62:    subprocess.run([str(python), "-c", "import requests, websocket"], check=True)
+./tools/spark_release_toolkit/validate.py:69:    subprocess.run([str(python), str(KIT / "run_lightx2v_three_variants.py")], env=env, check=True)
+./tools/spark_release_toolkit/build.py:9:import subprocess
+## pickle/torch.load
+./tests/test_reweight_summary_numeric_modes.py:100:        for mode in ("full", "weights_only", "bias_only", "none")
+./tests/test_reweight_summary_numeric_modes.py:103:        assert torch.equal(modes["full"][part], modes["weights_only"][part])
+./tests/test_reweight_summary_numeric_modes.py:114:        assert torch.allclose(modes["weights_only"][2][..., block],
+./tests/test_reweight_summary_numeric_modes.py:117:                                  modes["weights_only"][2][..., block], atol=1e-4)
+./tests/test_reweight_summary_numeric_modes.py:130:@pytest.mark.parametrize("reweight_components", ["full", "weights_only", "bias_only", "none"])
+./h3_sparse_attention/sol_numerator_virtual_q.py:313:    if reweight_components not in ('full','weights_only','bias_only','none'):
+./h3_sparse_attention/sol_numerator_virtual_q.py:315:    weighted_kv=reweight_components in ('full','weights_only')
+./h3_sparse_attention/sol_numerator_virtual_q.py:566:                    reweight_components in ('full','weights_only'),
+./h3_sparse_attention/sol_numerator_virtual_q.py:611:    if reweight_components not in ('full','weights_only','bias_only','none'):
+./h3_sparse_attention/processor.py:68:    sol_reweight_components: Literal["full", "weights_only", "bias_only", "none"] = "full"
+./h3_sparse_attention/processor.py:209:        if self.sol_reweight_components not in ("full", "weights_only", "bias_only", "none"):
+./scripts/pytorch_spark_route_execution_10prompt_5s768p_20260925.py:290:                payload = __import__("torch").load(OUT / method / "latents" / f"{stem}.pt", map_location="cpu", weights_only=True)
+./scripts/run_ref2va_video_scope_20261003.py:291:        new_payload = torch.load(current["latent_path"], map_location="cpu", weights_only=True)
+./scripts/run_ref2va_video_scope_20261003.py:295:            baseline_payload = torch.load(baseline_meta["latent_path"], map_location="cpu", weights_only=True)
+./scripts/reblock_priority_10s768p_quality.py:38:    payload = torch.load(latent_path, map_location="cpu", weights_only=True)
+./scripts/ablate_reblock_approx_5s768p_20261002.py:529:                cap = torch.load(path,map_location="cpu",mmap=True,weights_only=False)
+./scripts/ablate_reblock_approx_5s768p_20261002.py:632:    cap = torch.load(path,map_location="cpu",mmap=True,weights_only=False)
+./scripts/comfyui_sol_4way_benchmark_20260923.py:221:        payload = torch.load(path, map_location="cpu", weights_only=False)
+./scripts/benchmark_current_warmup_diffusers_comfyui_2gpu_20261001.py:100:    cached = torch.load(CONDITIONING_FILE, map_location="cpu", weights_only=False)
+./scripts/pytorch_spark_tail_quality_15prompt_5s768p_20260925.py:66:                payload = torch.load(latent, map_location="cpu", weights_only=True)
+## binary blobs
+## long lines (obfuscation)
+## CI
+deploy-blog.yml
+publish-comfy-registry.yml
