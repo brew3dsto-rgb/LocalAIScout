@@ -1,0 +1,15 @@
+Hugging Face artifact format scan, 2026-12-13 (file listings via the public HF API; nothing downloaded or loaded)
+Static audit only: file listings were read, never run. A static audit is not a guarantee.
+
+repo                                                   file types in repo                                   pickle/.bin/.pt  python files
+Qwen/Qwen4-35B-A3B (official)                          safetensors x33, 4 .py (tokenizer/processor helpers)  none             4 (Qwen helper modules, only used with trust_remote_code)
+unsloth/Qwen4-35B-A3B-GGUF                             gguf, MTP/graft_mtp.py                                none             1 (graft_mtp.py, not needed to run the GGUFs)
+ggml-org/Qwen4-35B-A3B-GGUF                            gguf only                                             none             none
+OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF   gguf, LICENSE, NOTICE.txt, README.md                  none             none
+oracomputing/Qwen4-35B-A3B-Ora-GGUF                    gguf, LICENSE, NOTICE, README, png/svg                none             none
+Mia-AiLab/Qwen4-35B-A3B-EXL3-v2-16GB                   safetensors, json, 4 .py                              none             4 (byte-identical to the official Qwen repo's files, same sha256)
+Nanbeige/Nanbeige4.3-3B                                safetensors x2, 2 .py (configuration/modeling)        none             2 (custom architecture code; only runs if loaded with trust_remote_code, which llama.cpp does not need)
+Nanbeige/Nanbeige4.3-3B-GGUF                           gguf only                                             none             none
+openbmb/MiniCPM5-15B-A2.5B-GGUF                        gguf only                                             none             none
+
+Takeaway: every file you would actually load for local use (GGUF, EXL3 safetensors) is a non-pickle format. Prefer the GGUF repos with no .py files; never pass trust_remote_code to a third-party repo you have not read.
