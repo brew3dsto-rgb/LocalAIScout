@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:50:00-05:00",
+ "generated": "2026-12-13T08:30:00-05:00",
  "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
  "candidates": [
   {
@@ -589,6 +589,76 @@
    "version": "2026-12-12",
    "date": "2026-12-12",
    "verdict": "skipped (two 96 GB cards)"
+  },
+  {
+   "name": "ComfyUI-FITQ + MiniMax-H3-FITQ weights (IHaBiS)",
+   "url": "https://github.com/IHaBiS02/ComfyUI-FITQ",
+   "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
+   "date": "2026-12-13",
+   "verdict": "clean"
+  },
+  {
+   "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
+   "url": "https://github.com/QuantFunc/ComfyUI-QuantFunc",
+   "version": "v0.0.21-engine-0.0.27 (2026-12-12)",
+   "date": "2026-12-12",
+   "verdict": "rejected (closed engine binary, key-gated INT4 metadata fetch)"
+  },
+  {
+   "name": "TTS-Audio-Suite v6.1.0 (TADA voice cloning)",
+   "url": "https://github.com/diodiogod/TTS-Audio-Suite",
+   "version": "6.1.0 (8ac86f8, 2026-12-12)",
+   "date": "2026-12-12",
+   "verdict": "rejected (for now)"
+  },
+  {
+   "name": "tela main (unreleased, post v0.5.20)",
+   "url": "https://github.com/sfumato-ai/tela",
+   "version": "5ace00d (2026-12-13): w4a8 spill fix, sm75 GEMM perf, docs",
+   "date": "2026-12-13",
+   "verdict": "no change (minor, not re-audited)"
+  },
+  {
+   "name": "ComfyUI core main (post v0.48.0)",
+   "url": "https://github.com/comfyanonymous/ComfyUI",
+   "version": "6fe8a34 (2026-12-13): avoid useless weight dequantization; SAM3 face fix",
+   "date": "2026-12-13",
+   "verdict": "not audited (upstream core)"
+  },
+  {
+   "name": "Ascend-H3 (aaaaxiaoxu / WillWu111)",
+   "url": "https://huggingface.co/aaaaxiaoxu/Ascend-H3",
+   "version": "HF created 2026-12-08",
+   "date": "2026-12-08",
+   "verdict": "skipped (H3 draft + LTX 2.5 refine; .pt pickle adapters; code targets Ascend NPU)"
+  },
+  {
+   "name": "h3-ncnn-vulkan (nihui)",
+   "url": "",
+   "version": "2026-12-12",
+   "date": "2026-12-12",
+   "verdict": "skipped (Vulkan runtime, not CUDA; low priority)"
+  },
+  {
+   "name": "tela V100 fork (maestro_mu)",
+   "url": "",
+   "version": "2026-12-13",
+   "date": "2026-12-13",
+   "verdict": "skipped (V100 only, no link)"
+  },
+  {
+   "name": "pi2-Flow (1-2 step distillation paper)",
+   "url": "https://x.com/hagsaeng_bag/status/2131796229969293494",
+   "version": "2026-12-12",
+   "date": "2026-12-12",
+   "verdict": "skipped (paper only, no H3 code or weights yet)"
+  },
+  {
+   "name": "DeepBeepMeep/MiniMax-H3 WanGP additions (DWD UltraFrame module, latent upscaler)",
+   "url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
+   "version": "HF modified 2026-12-12",
+   "date": "2026-12-12",
+   "verdict": "skipped (WanGP weights; DWD UltraFrame is 24 GB class, seen 2026-12-12)"
   }
  ]
 }
