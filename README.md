@@ -9,12 +9,18 @@ This repository holds daily, read-only scout reports and static security audits 
 | `local-scout/` | **Local Media Scout** | Local AI **video, image, and audio/voice** tools: video generation models, upscalers, ComfyUI custom nodes, CLI renderers, video quantization, voice/TTS, and lip-sync. |
 | `local-model-scout/` | **Local Model Scout** | Local **LLMs and inference engines** (non-media): open-weight models for chat, coding, reasoning, and tool use, plus inference runtimes and quantization updates (`llama.cpp`, `vLLM`, `Ollama`, `SGLang`, `ExLlamaV3`, GGUF/EXL3/FP4/AWQ, etc.). |
 
-## File Layout (Identical in Both Folders)
+## Hardware Variants (Strictly Separated)
+
+Inside both `local-scout/` and `local-model-scout/`, reports are separated by target hardware so a local agent pulling for one machine never mixes in models sized for the other:
+
+- `reports/SWEEP-YYYY-MM-DD.md` — **Dual-16 GB tier** (two 16 GB GPUs: Ada + Blackwell, 32 GB combined VRAM, 64 GB DDR4).
+- `high-vram/reports/SWEEP-YYYY-MM-DD.md` — **High-VRAM tier** (RTX 5090 32 GB Blackwell + RTX 3090 24 GB Ampere = 56 GB combined VRAM, 192 GB DDR5, high-end Ryzen). Covers 24 GB–56 GB VRAM models, higher-bit quants, and large MoE RAM-offload builds that do not fit the dual-16 GB tier.
+
+## Shared Files (Identical in Both Folders)
 
 Inside both `local-scout/` and `local-model-scout/`:
 
-- `reports/SWEEP-YYYY-MM-DD.md` — Daily report for that date. Each recommended item includes primary source links, release date, VRAM/RAM fit, quantization/licence details, static audit verdict, and offline first-run tips. Also includes a **Checked and not passed on** section for rejected or skipped candidates.
-- `audits/<candidate>/AUDIT_NOTES.md` (and optional `audits/*.scan.txt`) — Read-only static security audit notes per candidate repository or weight pack. Code is inspected only and never executed; a static audit is not a guarantee.
+- `audits/<candidate>/AUDIT_NOTES.md` (and optional `audits/*.scan.txt`) — Read-only static security audit notes shared across both hardware tiers. Code is inspected only and never executed; a static audit is not a guarantee.
   - Verdicts: `clean`, `clean but phones home` (exact endpoints/reasons disclosed), or `rejected` (do not pull).
 - `seen.json` — Machine-readable index of every candidate checked so far (`generated`, `note`, and `candidates` entries with `name`, `url`, `version`, `date`, `verdict`).
 - `README.md` — Brief folder overview.
@@ -25,7 +31,9 @@ Inside both `local-scout/` and `local-model-scout/`:
 - **Recommended pull time:** Pull `main` around **8:30 AM Eastern** to pick up both daily reports cleanly after both pushes finish.
 - **Suggested ingestion flow:**
   1. Run `git pull --ff-only` on `main`.
-  2. Read `local-scout/reports/SWEEP-YYYY-MM-DD.md` for media/video/image/audio candidates and `local-model-scout/reports/SWEEP-YYYY-MM-DD.md` for LLM/inference candidates (or diff each folder's `seen.json` against the last pulled commit).
+  2. Read the report folder matching your machine:
+     - Dual-16 GB rig: `local-scout/reports/SWEEP-YYYY-MM-DD.md` (media) and `local-model-scout/reports/SWEEP-YYYY-MM-DD.md` (LLMs).
+     - High-VRAM rig (5090 + 3090 / 192 GB DDR5): `local-scout/high-vram/reports/SWEEP-YYYY-MM-DD.md` (media) and `local-model-scout/high-vram/reports/SWEEP-YYYY-MM-DD.md` (LLMs).
   3. Skip anything marked `rejected` in `seen.json` or the report.
   4. For items marked `clean but phones home`, read the corresponding `audits/<candidate>/AUDIT_NOTES.md` before pulling.
   5. Test new code offline first (for example, `firejail --net=none` or `unshare -rn`) after pre-downloading weights.
