@@ -18,7 +18,8 @@ Inside both `local-scout/` and `local-model-scout/`, every rig has its own folde
 | `variants/5070ti-4070tisuper-64gb/reports/SWEEP-YYYY-MM-DD.md` | **RTX 5070 Ti (16 GB Blackwell) + RTX 4070 Ti SUPER (16 GB Ada)** = 32 GB VRAM, 64 GB DDR4 | Dual 16 GB cards, mixed Blackwell + Ada. |
 | `variants/5090-3090-192gb/reports/SWEEP-YYYY-MM-DD.md` | **RTX 5090 (32 GB Blackwell) + RTX 3090 (24 GB Ampere)** = 56 GB VRAM, 192 GB DDR5, high-end Ryzen | Multi-GPU high-VRAM + large MoE RAM-offload tier. |
 | `variants/5090/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 5090** (32 GB VRAM, Blackwell `sm_120`, NVFP4) | Single-card 32 GB Blackwell tier. |
-| `variants/5080/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 5080** (16 GB VRAM, Blackwell `sm_120`, NVFP4) | Single-card 16 GB Blackwell tier. |
+| `variants/5080-5070ti/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 5080 or single RTX 5070 Ti** (16 GB VRAM, Blackwell `sm_120`, NVFP4) | Single-card 16 GB Blackwell tier (same fit; 5080 is faster). |
+| `variants/4070tisuper/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 4070 Ti SUPER** (16 GB VRAM, Ada `sm_89`) | Single-card 16 GB Ada tier (FP8 yes, no NVFP4). |
 | `variants/3090/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 3090** (24 GB VRAM, Ampere `sm_86`) | Single-card 24 GB Ampere tier (BF16/INT8/INT4/GGUF; no native FP8/NVFP4 hardware). |
 
 ## Shared Files (Identical in Both Folders)
