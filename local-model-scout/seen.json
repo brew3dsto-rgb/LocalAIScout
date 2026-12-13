@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:45:00-05:00",
+ "generated": "2026-12-13T13:20:00-05:00",
  "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
  "candidates": [
   {
@@ -155,6 +155,83 @@
    "version": "X chatter 2026-12-10 to 12-13",
    "date": "2026-12-13",
    "verdict": "skipped (unverified claims; no primary source found)"
+  },
+  {
+   "name": "gala-6-vllm",
+   "url": "https://github.com/INTERPRETIC/gala-6-vllm",
+   "version": "HEAD 7ed746a (2026-12-11); Apache-2.0; RTX 5090 (sm_120) and RTX 3090 (sm_86) patch sets; variants: 5090, 5090-3090-192gb",
+   "date": "2026-12-13",
+   "verdict": "clean (5090 path); 3090 path depends on unaudited HyperInkling SM86 vLLM build"
+  },
+  {
+   "name": "GALA-6 weights (NVFP4 19.7 GB, W4A16-GPTQ 17.4 GB)",
+   "url": "https://huggingface.co/InterpreticAI/GALA-6-NVFP4",
+   "version": "created 2026-12-10; Apache-2.0; safetensors only",
+   "date": "2026-12-13",
+   "verdict": "clean"
+  },
+  {
+   "name": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "version": "HEAD 61035d0 (2026-12-12); Apache-2.0; repo found this sweep (earlier entry 'Magnitude 0.3.20' had no link); single-GPU only per docs",
+   "date": "2026-12-13",
+   "verdict": "clean but phones home"
+  },
+  {
+   "name": "vLLM PR #73459 (NVFP4 KV on SM80/SM86)",
+   "url": "https://github.com/vllm-project/vllm/pull/73459",
+   "version": "merged 2026-12-10 9:53 PM ET; main only, not in v0.35.0; variants: 3090, 5090-3090-192gb",
+   "date": "2026-12-13",
+   "verdict": "not audited (upstream core); watch item"
+  },
+  {
+   "name": "Qwen3.8-Flash-Next",
+   "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+   "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-192gb",
+   "date": "2026-12-13",
+   "verdict": "not audited (official/large-vendor quants); fits 56 GB VRAM + 192 GB DDR5"
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+   "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-192gb",
+   "date": "2026-12-13",
+   "verdict": "not audited (vendor/Unsloth quants); fits 248 GB with modest context"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1017",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "version": "510.3 GB, MIT; only one-person GGUF uploads found",
+   "date": "2026-12-13",
+   "verdict": "skipped (too big for 248 GB at usable precision; no vetted GGUF)"
+  },
+  {
+   "name": "Qwen3.8-27B",
+   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+   "version": "created 2026-08-05; Apache-2.0; Unsloth GGUF UD-Q6_K_XL 25.3 GB, Q8_0 29.0 GB",
+   "date": "2026-12-13",
+   "verdict": "not audited (official/Unsloth quants); dense fallback for 5090, 3090, 5080"
+  },
+  {
+   "name": "Qwen3.8-Flash-Next-heretic-Magma-GGUF",
+   "url": "https://huggingface.co/darrellbest/Qwen3.8-Flash-Next-heretic-Magma-GGUF",
+   "version": "created 2026-12-09; ships .npy files",
+   "date": "2026-12-13",
+   "verdict": "skipped (unproven; .npy can carry pickles)"
+  },
+  {
+   "name": "Inkling-2-Small / Kimi K3.1-Pro / Amazon Ergo",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+   "version": "Inkling-2-Small 393.5 GB; Ergo ~626 GB MXFP4",
+   "date": "2026-12-13",
+   "verdict": "skipped (server-class size)"
+  },
+  {
+   "name": "Rust Qwen4 NVFP4 engine, ESE, L0xRE, Splash",
+   "url": "",
+   "version": "X claims 2026-12-10 to 12-13",
+   "date": "2026-12-13",
+   "verdict": "skipped (no audited repo; DGX Spark or 10 GB-card targets)"
   }
  ]
 }
