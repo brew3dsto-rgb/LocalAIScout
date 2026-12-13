@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:30:00-05:00",
+ "generated": "2026-12-13T13:40:00-05:00",
  "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
  "candidates": [
   {
@@ -518,14 +518,16 @@
    "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.20",
    "version": "v0.5.20 (181e218, released 2026-12-12 7:42 AM ET); BSL-1.1; includes native latent upscaler, ControlNet-Union v2, RelayVSR x4, --dial, --ref :prompt",
    "date": "2026-12-12",
-   "verdict": "clean"
+   "verdict": "clean",
+   "tiers": "5080, 5090, 5090-3090-192gb"
   },
   {
    "name": "DopeRef (CCP6)",
    "url": "https://huggingface.co/CCP6/DopeRef",
    "version": "LoRA 3.95 GB + merged checkpoints (HF lastModified 2026-12-12); licence other (MiniMax-H3 terms)",
    "date": "2026-12-12",
-   "verdict": "clean (weights metadata only; safetensors)"
+   "verdict": "clean (weights metadata only; safetensors)",
+   "tiers": "5080, 5090, 5090-3090-192gb"
   },
   {
    "name": "MTVEdit-H3 ComfyUI copy (Stableyogi) / lovartai MTVEdit-H3",
@@ -539,21 +541,24 @@
    "url": "https://github.com/zechengtang/Spark-H3",
    "version": "ComfyUI Spark-H3 v0.2.1 (b86a20a HEAD, release 2026-12-11 10:54 PM ET); Apache-2.0; wheels not CI-built; needs PyTorch CUDA 13.0+",
    "date": "2026-12-12",
-   "verdict": "clean but phones home"
+   "verdict": "clean but phones home",
+   "tiers": "5080, 5090, 5090-3090-192gb, 3090 (sm86 wheel listed)"
   },
   {
    "name": "ComfyUI-StrataRing v0.1.4",
    "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
    "version": "v0.1.4 (fa694dc, 2026-12-12 6:51 AM ET): exact-size pinned RAM, starter workflows",
    "date": "2026-12-12",
-   "verdict": "clean"
+   "verdict": "clean",
+   "tiers": "all four variant tiers (BF16 streaming)"
   },
   {
    "name": "ComfyUI-DWD-UltraFrame v1.2.2",
    "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
    "version": "v1.2.2 / HEAD f3eab37 (2026-12-09): 56 s Extend workflow; 24 GB class",
    "date": "2026-12-12",
-   "verdict": "clean but phones home"
+   "verdict": "clean but phones home",
+   "tiers": "5090, 5090-3090-192gb (24 GB class, NVFP4 text encoder)"
   },
   {
    "name": "ComfyUI core v0.48.2 (tag)",
@@ -595,7 +600,8 @@
    "url": "https://github.com/IHaBiS02/ComfyUI-FITQ",
    "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
    "date": "2026-12-13",
-   "verdict": "clean"
+   "verdict": "clean",
+   "tiers": "5080, 5090, 5090-3090-192gb"
   },
   {
    "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
@@ -659,6 +665,94 @@
    "version": "HF modified 2026-12-12",
    "date": "2026-12-12",
    "verdict": "skipped (WanGP weights; DWD UltraFrame is 24 GB class, seen 2026-12-12)"
+  },
+  {
+   "name": "SenseNova-Realita (OpenSenseNova official code)",
+   "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+   "version": "a1441c2 (2026-12-11)",
+   "date": "2026-12-13",
+   "verdict": "clean (official repo code; LightX2V runtime and weights not inspected)",
+   "tiers": "5090, 5090-3090-192gb (single 32 GB card via LightX2V FP8 preset)"
+  },
+  {
+   "name": "Comfyui-SenseNova-Realita-T8 (T8mars)",
+   "url": "https://github.com/T8mars/Comfyui-SenseNova-Realita-T8",
+   "version": "v1.0.0 (99eea04, 2026-12-12)",
+   "date": "2026-12-13",
+   "verdict": "clean but phones home",
+   "tiers": "5090, 5090-3090-192gb, 3090 (GGUF Q4_0, untested on Ampere)"
+  },
+  {
+   "name": "LocAvatar (locraftapp)",
+   "url": "https://github.com/locraftapp/locavatar",
+   "version": "8cf5380 (2026-12-13)",
+   "date": "2026-12-13",
+   "verdict": "clean but phones home (optional user-set LLM endpoint)",
+   "tiers": "5090, 5090-3090-192gb (sm_89/sm_120 build targets only)"
+  },
+  {
+   "name": "gpu-unlock (Zagitta)",
+   "url": "https://github.com/Zagitta/gpu-unlock",
+   "version": "2.0.0 (7eb51bc)",
+   "date": "2026-12-13",
+   "verdict": "rejected (root kernel module + firmware extraction)",
+   "tiers": "would apply to Ampere/Ada; not recommended"
+  },
+  {
+   "name": "ComfyUI-SparkStreamer node (AndreiB180) + SparkStreamer-H3-33B weights",
+   "url": "https://github.com/AndreiB180/ComfyUI-SparkStreamer",
+   "version": "353b302 (2026-12-05)",
+   "date": "2026-12-13",
+   "verdict": "skipped (needs 4-8x 80 GB GPUs; weights repo has pickle .pt files); node itself clean",
+   "tiers": "none"
+  },
+  {
+   "name": "Vidu S3 official code (shengshu-ai) - re-checked",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "version": "c03189a (2026-12-10)",
+   "date": "2026-12-13",
+   "verdict": "rejected for consumer tiers (4-8 GPUs, hosted DashScope key for Studio, licence excludes US/EU/UK/KR)",
+   "tiers": "none"
+  },
+  {
+   "name": "OpenUncensored Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+   "version": "2026-12-04",
+   "date": "2026-12-13",
+   "verdict": "clean (weights metadata only; GGUF only)",
+   "tiers": "5090, 5090-3090-192gb, 3090 (with RAM offload)"
+  },
+  {
+   "name": "AtomicChat Qwen4-35B-A3B-Uncensored-GGUF repo",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "version": "2026-12-11",
+   "date": "2026-12-13",
+   "verdict": "rejected (ships Python files next to weights)",
+   "tiers": "none"
+  },
+  {
+   "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero) - re-checked",
+   "url": "https://x.com/JagTheHero/status/2130785771959558431",
+   "version": "",
+   "date": "2026-12-13",
+   "verdict": "skipped (no repo found on GitHub search; 24 GB Ada guide)",
+   "tiers": "none"
+  },
+  {
+   "name": "HappyWan (Alibaba 45 s video)",
+   "url": "",
+   "version": "",
+   "date": "2026-12-13",
+   "verdict": "skipped (hosted service only, no weights seen)",
+   "tiers": "none"
+  },
+  {
+   "name": "LTX-2.5 uncensored re-uploads",
+   "url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+   "version": "2026-08",
+   "date": "2026-12-13",
+   "verdict": "skipped (months old, many mirrors, licence unknown)",
+   "tiers": "none"
   }
  ]
 }
