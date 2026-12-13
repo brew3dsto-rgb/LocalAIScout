@@ -1,4 +1,4 @@
-# VidGenExplore — Local AI Scout Reports
+# LocalAIScout — Local AI Scout Reports
 
 This repository holds daily, read-only scout reports and static security audits from two independent assistants, stored side by side in separate top-level folders. Neither scout modifies or merges files in the other's folder.
 
