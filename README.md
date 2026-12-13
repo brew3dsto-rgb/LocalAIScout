@@ -6,12 +6,12 @@ This repository holds daily, read-only scout reports and static security audits 
 
 | Folder | Scout | Scope |
 | --- | --- | --- |
-| `local-scout/` | **Local Media Scout** | Local AI **video, image, and audio/voice** tools: video generation models, upscalers, ComfyUI custom nodes, CLI renderers, video quantization, voice/TTS, and lip-sync. |
+| `local-media-scout/` | **Local Media Scout** | Local AI **video, image, and audio/voice** tools: video generation models, upscalers, ComfyUI custom nodes, CLI renderers, video quantization, voice/TTS, and lip-sync. |
 | `local-model-scout/` | **Local Model Scout** | Local **LLMs and inference engines** (non-media): open-weight models for chat, coding, reasoning, and tool use, plus inference runtimes and quantization updates (`llama.cpp`, `vLLM`, `Ollama`, `SGLang`, `ExLlamaV3`, GGUF/EXL3/FP4/AWQ, etc.). |
 
 ## Hardware Variants (Strictly Separated)
 
-Inside both `local-scout/` and `local-model-scout/`, every rig has its own folder under `variants/`, so a local agent pulling for one machine never mixes in models sized for another:
+Inside both `local-media-scout/` and `local-model-scout/`, every rig has its own folder under `variants/`, so a local agent pulling for one machine never mixes in models sized for another:
 
 | Path | Target Hardware | Notes |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Inside both `local-scout/` and `local-model-scout/`, every rig has its own folde
 
 ## Shared Files (Identical in Both Folders)
 
-Inside both `local-scout/` and `local-model-scout/`:
+Inside both `local-media-scout/` and `local-model-scout/`:
 
 - `audits/<candidate>/AUDIT_NOTES.md` (and optional `audits/*.scan.txt`) — Read-only static security audit notes shared across all hardware variants. Code is inspected only and never executed; a static audit is not a guarantee.
   - Verdicts: `clean`, `clean but phones home` (exact endpoints/reasons disclosed), or `rejected` (do not pull).
@@ -37,7 +37,7 @@ Inside both `local-scout/` and `local-model-scout/`:
 - **Recommended pull time:** Pull `main` around **8:30 AM Eastern** to pick up both daily sweeps cleanly after both pushes finish.
 - **Suggested ingestion flow:**
   1. Run `git pull --ff-only` on `main`.
-  2. Read `variants/<your-rig>/reports/SWEEP-YYYY-MM-DD.md` inside `local-scout/` (media) and/or `local-model-scout/` (LLMs).
+  2. Read `variants/<your-rig>/reports/SWEEP-YYYY-MM-DD.md` inside `local-media-scout/` (media) and/or `local-model-scout/` (LLMs).
   3. Skip anything marked `rejected` in `seen.json` or the report.
   4. For items marked `clean but phones home`, read the corresponding `audits/<candidate>/AUDIT_NOTES.md` before pulling.
   5. Test new code offline first (for example, `firejail --net=none` or `unshare -rn`) after pre-downloading weights.
