@@ -519,7 +519,7 @@
    "version": "v0.5.20 (181e218, released 2026-12-12 7:42 AM ET); BSL-1.1; includes native latent upscaler, ControlNet-Union v2, RelayVSR x4, --dial, --ref :prompt",
    "date": "2026-12-12",
    "verdict": "clean",
-   "tiers": "5080, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
   },
   {
    "name": "DopeRef (CCP6)",
@@ -527,7 +527,7 @@
    "version": "LoRA 3.95 GB + merged checkpoints (HF lastModified 2026-12-12); licence other (MiniMax-H3 terms)",
    "date": "2026-12-12",
    "verdict": "clean (weights metadata only; safetensors)",
-   "tiers": "5080, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
   },
   {
    "name": "MTVEdit-H3 ComfyUI copy (Stableyogi) / lovartai MTVEdit-H3",
@@ -542,7 +542,7 @@
    "version": "ComfyUI Spark-H3 v0.2.1 (b86a20a HEAD, release 2026-12-11 10:54 PM ET); Apache-2.0; wheels not CI-built; needs PyTorch CUDA 13.0+",
    "date": "2026-12-12",
    "verdict": "clean but phones home",
-   "tiers": "5080, 5090, 5090-3090-192gb, 3090 (sm86 wheel listed)"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb, 3090 (sm86 wheel listed)"
   },
   {
    "name": "ComfyUI-StrataRing v0.1.4",
@@ -550,7 +550,7 @@
    "version": "v0.1.4 (fa694dc, 2026-12-12 6:51 AM ET): exact-size pinned RAM, starter workflows",
    "date": "2026-12-12",
    "verdict": "clean",
-   "tiers": "all four variant tiers (BF16 streaming)"
+   "tiers": "all six tiers (BF16 streaming)"
   },
   {
    "name": "ComfyUI-DWD-UltraFrame v1.2.2",
@@ -601,7 +601,7 @@
    "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
    "date": "2026-12-13",
    "verdict": "clean",
-   "tiers": "5080, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
   },
   {
    "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
