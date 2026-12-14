@@ -159,7 +159,7 @@
   {
    "name": "gala-6-vllm",
    "url": "https://github.com/INTERPRETIC/gala-6-vllm",
-   "version": "HEAD 7ed746a (2026-12-11); Apache-2.0; RTX 5090 (sm_120) and RTX 3090 (sm_86) patch sets; variants: 5090, 5090-3090-192gb",
+   "version": "HEAD 7ed746a (2026-12-11); Apache-2.0; RTX 5090 (sm_120) and RTX 3090 (sm_86) patch sets; variants: 5090, 5090-3090-96gb",
    "date": "2026-12-13",
    "verdict": "clean (5090 path); 3090 path depends on unaudited HyperInkling SM86 vLLM build"
   },
@@ -180,23 +180,23 @@
   {
    "name": "vLLM PR #73459 (NVFP4 KV on SM80/SM86)",
    "url": "https://github.com/vllm-project/vllm/pull/73459",
-   "version": "merged 2026-12-10 9:53 PM ET; main only, not in v0.35.0; variants: 3090, 5090-3090-192gb",
+   "version": "merged 2026-12-10 9:53 PM ET; main only, not in v0.35.0; variants: 3090, 5090-3090-96gb",
    "date": "2026-12-13",
    "verdict": "not audited (upstream core); watch item"
   },
   {
    "name": "Qwen3.8-Flash-Next",
    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-   "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-192gb",
+   "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-96gb",
    "date": "2026-12-13",
-   "verdict": "not audited (official/large-vendor quants); fits 56 GB VRAM + 192 GB DDR5"
+   "verdict": "not audited (official/large-vendor quants); recommended Q8_0 162.6 GB needed 56 GB VRAM + more than 96 GB DDR5; rig revised to 96 GB DDR5 on 2026-12-13, only smaller quants fit"
   },
   {
    "name": "GLM-5.3-Flash",
    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-   "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-192gb",
+   "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-96gb",
    "date": "2026-12-13",
-   "verdict": "not audited (vendor/Unsloth quants); fits 248 GB with modest context"
+   "verdict": "not audited (vendor/Unsloth quants); quants listed needed ~248 GB of VRAM + DDR5; rig revised to 96 GB DDR5 on 2026-12-13, may not fit"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1017",

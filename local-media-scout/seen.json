@@ -519,7 +519,7 @@
    "version": "v0.5.20 (181e218, released 2026-12-12 7:42 AM ET); BSL-1.1; includes native latent upscaler, ControlNet-Union v2, RelayVSR x4, --dial, --ref :prompt",
    "date": "2026-12-12",
    "verdict": "clean",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
   },
   {
    "name": "DopeRef (CCP6)",
@@ -527,7 +527,7 @@
    "version": "LoRA 3.95 GB + merged checkpoints (HF lastModified 2026-12-12); licence other (MiniMax-H3 terms)",
    "date": "2026-12-12",
    "verdict": "clean (weights metadata only; safetensors)",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
   },
   {
    "name": "MTVEdit-H3 ComfyUI copy (Stableyogi) / lovartai MTVEdit-H3",
@@ -542,7 +542,7 @@
    "version": "ComfyUI Spark-H3 v0.2.1 (b86a20a HEAD, release 2026-12-11 10:54 PM ET); Apache-2.0; wheels not CI-built; needs PyTorch CUDA 13.0+",
    "date": "2026-12-12",
    "verdict": "clean but phones home",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb, 3090 (sm86 wheel listed)"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb, 3090 (sm86 wheel listed)"
   },
   {
    "name": "ComfyUI-StrataRing v0.1.4",
@@ -558,7 +558,7 @@
    "version": "v1.2.2 / HEAD f3eab37 (2026-12-09): 56 s Extend workflow; 24 GB class",
    "date": "2026-12-12",
    "verdict": "clean but phones home",
-   "tiers": "5090, 5090-3090-192gb (24 GB class, NVFP4 text encoder)"
+   "tiers": "5090, 5090-3090-96gb (24 GB class, NVFP4 text encoder)"
   },
   {
    "name": "ComfyUI core v0.48.2 (tag)",
@@ -601,7 +601,7 @@
    "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
    "date": "2026-12-13",
    "verdict": "clean",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-192gb"
+   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
   },
   {
    "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
@@ -672,7 +672,7 @@
    "version": "a1441c2 (2026-12-11)",
    "date": "2026-12-13",
    "verdict": "clean (official repo code; LightX2V runtime and weights not inspected)",
-   "tiers": "5090, 5090-3090-192gb (single 32 GB card via LightX2V FP8 preset)"
+   "tiers": "5090, 5090-3090-96gb (single 32 GB card via LightX2V FP8 preset)"
   },
   {
    "name": "Comfyui-SenseNova-Realita-T8 (T8mars)",
@@ -680,7 +680,7 @@
    "version": "v1.0.0 (99eea04, 2026-12-12)",
    "date": "2026-12-13",
    "verdict": "clean but phones home",
-   "tiers": "5090, 5090-3090-192gb, 3090 (GGUF Q4_0, untested on Ampere)"
+   "tiers": "5090, 5090-3090-96gb, 3090 (GGUF Q4_0, untested on Ampere)"
   },
   {
    "name": "LocAvatar (locraftapp)",
@@ -688,7 +688,7 @@
    "version": "8cf5380 (2026-12-13)",
    "date": "2026-12-13",
    "verdict": "clean but phones home (optional user-set LLM endpoint)",
-   "tiers": "5090, 5090-3090-192gb (sm_89/sm_120 build targets only)"
+   "tiers": "5090, 5090-3090-96gb (sm_89/sm_120 build targets only)"
   },
   {
    "name": "gpu-unlock (Zagitta)",
@@ -720,7 +720,7 @@
    "version": "2026-12-04",
    "date": "2026-12-13",
    "verdict": "clean (weights metadata only; GGUF only)",
-   "tiers": "5090, 5090-3090-192gb, 3090 (with RAM offload)"
+   "tiers": "5090, 5090-3090-96gb, 3090 (with RAM offload)"
   },
   {
    "name": "AtomicChat Qwen4-35B-A3B-Uncensored-GGUF repo",
