@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-13T13:20:00-05:00",
+ "generated": "2026-12-14T08:10:00-05:00",
  "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
  "candidates": [
   {
    "name": "exllamav3",
    "url": "https://github.com/turboderp-org/exllamav3",
-   "version": "v1.7.4 (release 2026-12-13 7:32 AM ET); v1.7.3 2026-12-12; v1.7.2 2026-12-09",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
+   "version": "v1.7.4 still latest (2026-12-13)",
+   "date": "2026-12-14",
+   "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "tabbyAPI",
@@ -19,37 +19,37 @@
   {
    "name": "llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "version": "b13171 (2026-12-11); main has qwen4exp multi-GPU fix #34461 (2026-12-12)",
-   "date": "2026-12-12",
-   "verdict": "not audited (upstream core)"
+   "version": "b13264 (2026-12-14 7:48 AM ET); CUDA q4_0/q8_0 K/V tile kernel #31234, NCCL F16/BF16 AllReduce fix #34659",
+   "date": "2026-12-14",
+   "verdict": "not audited (upstream core); no install/dependency changes seen"
   },
   {
    "name": "ik_llama.cpp",
    "url": "https://github.com/ikawrakow/ik_llama.cpp",
-   "version": "HEAD bc40f75 (2026-12-13): Qwen4 -mtprot, qwen4exp CUDA kernels",
-   "date": "2026-12-13",
+   "version": "HEAD 03a2ac0 (2026-12-14 4:19 AM ET): Kimi-K3 arch, IQ4_NT CUDA quantize speed-up",
+   "date": "2026-12-14",
    "verdict": "not audited (upstream core)"
   },
   {
    "name": "vllm",
    "url": "https://github.com/vllm-project/vllm",
-   "version": "v0.35.0 (2026-12-08)",
-   "date": "2026-12-08",
-   "verdict": "not audited (upstream core); quiet since last release"
+   "version": "v0.35.0 still latest; unreleased commits to 2026-12-14 (GDN decode, Nemotron Shortcut NVFP4, security hardening)",
+   "date": "2026-12-14",
+   "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "ollama",
    "url": "https://github.com/ollama/ollama",
-   "version": "v0.40.22 (2026-12-05)",
-   "date": "2026-12-05",
-   "verdict": "not audited (upstream core); quiet, newest notes Apple-only"
+   "version": "v0.40.22 still latest; unreleased gemma4 Nemotron Bolt commit 6c4c2f5",
+   "date": "2026-12-14",
+   "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "sglang",
    "url": "https://github.com/sgl-project/sglang",
-   "version": "v1.0.0 (2026-12-04); Paged Experts for one 16 GB GPU + 62 GB RAM",
-   "date": "2026-12-04",
-   "verdict": "not audited (upstream core); worth a trial after disk upgrade"
+   "version": "v1.0.0 still latest",
+   "date": "2026-12-14",
+   "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -82,7 +82,7 @@
   {
    "name": "basalt",
    "url": "https://github.com/jesdga95/basalt",
-   "version": "v0.7.3 (2026-12-10 8:54 PM ET); HEAD 10a5f1b (2026-12-13); MIT; Blackwell-only main card",
+   "version": "v0.7.3 (2026-12-10 8:54 PM ET); HEAD 10a5f1b (2026-12-13); MIT; Blackwell-only engine | 2026-12-14: still v0.7.3; 106 commits since audited commit, workflows changed, not re-audited",
    "date": "2026-12-13",
    "verdict": "clean"
   },
@@ -96,7 +96,7 @@
   {
    "name": "localdyno",
    "url": "https://github.com/ZReich/localdyno",
-   "version": "HEAD 8781154 (2026-12-13); licence text unclear",
+   "version": "HEAD 8781154 (2026-12-13); licence text unclear | 2026-12-14 HEAD 2b23b9b, not re-audited",
    "date": "2026-12-13",
    "verdict": "clean but phones home"
   },
@@ -154,7 +154,7 @@
    "url": "",
    "version": "X chatter 2026-12-10 to 12-13",
    "date": "2026-12-13",
-   "verdict": "skipped (unverified claims; no primary source found)"
+   "verdict": "skipped (unverified claims; no original source found)"
   },
   {
    "name": "gala-6-vllm",
@@ -180,7 +180,7 @@
   {
    "name": "vLLM PR #73459 (NVFP4 KV on SM80/SM86)",
    "url": "https://github.com/vllm-project/vllm/pull/73459",
-   "version": "merged 2026-12-10 9:53 PM ET; main only, not in v0.35.0; variants: 3090, 5090-3090-96gb",
+   "version": "merged 2026-12-10 9:53 PM ET; development branch only, not in v0.35.0; variants: 3090, 5090-3090-96gb",
    "date": "2026-12-13",
    "verdict": "not audited (upstream core); watch item"
   },
@@ -189,14 +189,14 @@
    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
    "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-96gb",
    "date": "2026-12-13",
-   "verdict": "not audited (official/large-vendor quants); recommended Q8_0 162.6 GB needed 56 GB VRAM + more than 96 GB DDR5; rig revised to 96 GB DDR5 on 2026-12-13, only smaller quants fit"
+   "verdict": "not audited (official/large-vendor quants); recommended Q8_0 162.6 GB needed 56 GB VRAM + more than 96 GB DDR5; tier revised to 96 GB DDR5 on 2026-12-13, only smaller quants fit"
   },
   {
    "name": "GLM-5.3-Flash",
    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
    "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-96gb",
    "date": "2026-12-13",
-   "verdict": "not audited (vendor/Unsloth quants); quants listed needed ~248 GB of VRAM + DDR5; rig revised to 96 GB DDR5 on 2026-12-13, may not fit"
+   "verdict": "not audited (vendor/Unsloth quants); quants listed needed ~248 GB of VRAM + DDR5; tier revised to 96 GB DDR5 on 2026-12-13, may not fit"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1017",
@@ -232,6 +232,62 @@
    "version": "X claims 2026-12-10 to 12-13",
    "date": "2026-12-13",
    "verdict": "skipped (no audited repo; DGX Spark or 10 GB-card targets)"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "version": "created 2026-12-12 10:40 AM ET; 510.3 GB; MIT",
+   "date": "2026-12-14",
+   "verdict": "not audited (official safetensors); skipped (too big for all six tiers)"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214-NVFP4 (LibertAIDAI)",
+   "url": "https://huggingface.co/LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4",
+   "version": "created 2026-12-14; 429 GB; ships .py and __pycache__ .pyc",
+   "date": "2026-12-14",
+   "verdict": "rejected (not passed on: compiled python + scripts in weights repo; too big)"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214-GGUF (merve)",
+   "url": "https://huggingface.co/merve/DeepSeek-V4.1-Flash-1214-GGUF",
+   "version": "created 2026-12-14; WIP, only mmproj uploaded",
+   "date": "2026-12-14",
+   "verdict": "skipped (no quants yet)"
+  },
+  {
+   "name": "Kimi-K3",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3",
+   "version": "about 1,561 GB; custom licence; ik_llama.cpp support added 2026-12-14",
+   "date": "2026-12-14",
+   "verdict": "skipped (server-class size)"
+  },
+  {
+   "name": "Cloudflare/clef-2",
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "version": "created 2026-12-08; Apache-2.0; decision/classifier model on Qwen4 backbone",
+   "date": "2026-12-14",
+   "verdict": "skipped (not a chat/coding LLM)"
+  },
+  {
+   "name": "Strata v0.2.31",
+   "url": "https://github.com/Niko1221/Strata",
+   "version": "release 2026-12-14; MIT; Windows-first app with prebuilt engine package downloads",
+   "date": "2026-12-14",
+   "verdict": "skipped (not audited; not recommended)"
+  },
+  {
+   "name": "Qwen4-Basalt-NVFP4 recipes",
+   "url": "https://github.com/aktor-lab/Qwen4-Basalt-NVFP4",
+   "version": "created 2026-12-04, pushed 2026-12-13; MIT",
+   "date": "2026-12-14",
+   "verdict": "skipped (not audited)"
+  },
+  {
+   "name": "Qwen4 community uploads 2026-12-14 (Swift/abliterated/EXL3/ContextAware/recipes)",
+   "url": "https://huggingface.co/models?search=Qwen4-35B-A3B&sort=created",
+   "version": "many created hours before sweep",
+   "date": "2026-12-14",
+   "verdict": "skipped (unproven; not evaluated)"
   }
  ]
 }
