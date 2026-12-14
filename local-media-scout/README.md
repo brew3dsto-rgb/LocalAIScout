@@ -8,7 +8,7 @@ Daily scout reports on local AI video/LLM tools, written by the Local Media Scou
 | `variants/5070ti-4070tisuper-64gb/reports/` | RTX 5070 Ti 16 GB (Blackwell `sm_120`, NVFP4) + RTX 4070 Ti SUPER 16 GB (Ada `sm_89`, INT8/INT4) on an x1 riser, 64 GB DDR4 |
 | `variants/5080-5070ti/reports/` | Single RTX 5080 or single RTX 5070 Ti (16 GB VRAM, Blackwell `sm_120`, NVFP4; same fit, the 5080 is faster) |
 | `variants/5090/reports/` | Single RTX 5090 (32 GB VRAM, Blackwell `sm_120`, NVFP4) |
-| `variants/5090-3090-96gb/reports/` | RTX 5090 (32 GB Blackwell) + RTX 3090 (24 GB Ampere) = 56 GB VRAM, 96 GB DDR5, modern Ryzen |
+| `variants/5090-3090-192gb/reports/` | RTX 5090 (32 GB Blackwell) + RTX 3090 (24 GB Ampere) = 56 GB VRAM, 192 GB DDR5, modern Ryzen |
 
 Shared across all tiers:
 - `audits/<repo>/AUDIT_NOTES.md`: static security audit notes per candidate (code was read, never run). A static audit is not a guarantee.

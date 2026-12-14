@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:40:00-05:00",
+ "generated": "2026-12-14T09:30:00-05:00",
  "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
  "candidates": [
   {
@@ -752,6 +752,54 @@
    "version": "2026-08",
    "date": "2026-12-13",
    "verdict": "skipped (months old, many mirrors, licence unknown)",
+   "tiers": "none"
+  },
+  {
+   "name": "Minimax-H3-Temporal-Latent-Upscaler node v2.0.0 (HyRo34) + MinimaxH3_Temporal_Upscaler4x weights (BobMcoy)",
+   "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+   "version": "240ba87",
+   "date": "2026-12-14",
+   "verdict": "clean",
+   "tiers": "all six"
+  },
+  {
+   "name": "geiru_context_suite v1.1.40 (roycho87)",
+   "url": "https://github.com/roycho87/geiru_context_suite",
+   "version": "1.1.40 / 58ebe78",
+   "date": "2026-12-14",
+   "verdict": "clean",
+   "tiers": "all six"
+  },
+  {
+   "name": "tela main (unreleased, f399522, post v0.5.20: --extend, --dub, ComfyUI pack, URL auto-download)",
+   "url": "https://github.com/sfumato-ai/tela",
+   "version": "f399522",
+   "date": "2026-12-14",
+   "verdict": "clean but phones home (downloads from huggingface.co / civitai.com only when a model flag is given a URL)",
+   "tiers": "all six"
+  },
+  {
+   "name": "LiteCa (samynhn)",
+   "url": "https://github.com/samynhn/LiteCa",
+   "version": "1dc8211",
+   "date": "2026-12-14",
+   "verdict": "skipped (ComfyUI node is FLUX-only; H3 via Diffusers research code)",
+   "tiers": "none"
+  },
+  {
+   "name": "Video face restoration workflow (sunbaolong_2001)",
+   "url": "https://x.com/sunbaolong_2001/status/2132311235647730068",
+   "version": "",
+   "date": "2026-12-14",
+   "verdict": "skipped (workflow video only, no repo)",
+   "tiers": "none"
+  },
+  {
+   "name": "ComfyUI-MiniMax-H3-Workflow (shared workflow files)",
+   "url": "https://x.com/Huahuazo/status/2132249708026540042",
+   "version": "",
+   "date": "2026-12-14",
+   "verdict": "skipped (stock T2V/I2V/FL2V workflows, nothing new)",
    "tiers": "none"
   }
  ]
