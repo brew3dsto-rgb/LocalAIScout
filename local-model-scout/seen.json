@@ -1,54 +1,54 @@
 {
- "generated": "2026-12-14T08:10:00-05:00",
+ "generated": "2026-12-15T08:20:00-05:00",
  "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
  "candidates": [
   {
    "name": "exllamav3",
    "url": "https://github.com/turboderp-org/exllamav3",
-   "version": "v1.7.4 still latest (2026-12-13)",
-   "date": "2026-12-14",
+   "version": "v1.7.4 still latest (2026-12-13); no commits since last sweep",
+   "date": "2026-12-15",
    "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "tabbyAPI",
    "url": "https://github.com/theroyallab/tabbyAPI",
-   "version": "HEAD 266dd26 (2026-12-13); no tagged releases",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
+   "version": "HEAD 266dd26; no commits since 2026-12-13",
+   "date": "2026-12-15",
+   "verdict": "not audited (upstream core); quiet"
   },
   {
    "name": "llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "version": "b13264 (2026-12-14 7:48 AM ET); CUDA q4_0/q8_0 K/V tile kernel #31234, NCCL F16/BF16 AllReduce fix #34659",
-   "date": "2026-12-14",
-   "verdict": "not audited (upstream core); no install/dependency changes seen"
+   "version": "b13331 (2026-12-15 6:34 AM ET); qwen35moe last-layer crop #34046, DSV4 hc_pre CUDA fusion #34207",
+   "date": "2026-12-15",
+   "verdict": "not audited (upstream core); CI workflow changes not reviewed, no install/dependency changes seen by name"
   },
   {
    "name": "ik_llama.cpp",
    "url": "https://github.com/ikawrakow/ik_llama.cpp",
-   "version": "HEAD 03a2ac0 (2026-12-14 4:19 AM ET): Kimi-K3 arch, IQ4_NT CUDA quantize speed-up",
-   "date": "2026-12-14",
+   "version": "HEAD 2026-12-15 4:28 AM ET: Qwen4 reasoning_effort fix #3173, IQ3_KS_R16 MMQ_ID, AVX2+VNNI IQ4_NT",
+   "date": "2026-12-15",
    "verdict": "not audited (upstream core)"
   },
   {
    "name": "vllm",
    "url": "https://github.com/vllm-project/vllm",
-   "version": "v0.35.0 still latest; unreleased commits to 2026-12-14 (GDN decode, Nemotron Shortcut NVFP4, security hardening)",
-   "date": "2026-12-14",
-   "verdict": "not audited (upstream core); quiet"
+   "version": "v0.35.0 still latest; unreleased #69031 NVFP4 KV, #63284 FlashInfer GDN prefill SM8.x, #74366 NVFP4 Qwen4 recipe",
+   "date": "2026-12-15",
+   "verdict": "not audited (upstream core); watch items"
   },
   {
    "name": "ollama",
    "url": "https://github.com/ollama/ollama",
-   "version": "v0.40.22 still latest; unreleased gemma4 Nemotron Bolt commit 6c4c2f5",
-   "date": "2026-12-14",
-   "verdict": "not audited (upstream core); quiet"
+   "version": "v0.40.23-rc0 (2026-12-14 3:48 PM ET): llama.cpp b13269 bump, Inkling 2 Small, gemma4 Nemotron Bolt; stable still v0.40.22",
+   "date": "2026-12-15",
+   "verdict": "not audited (upstream core); pre-release"
   },
   {
    "name": "sglang",
    "url": "https://github.com/sgl-project/sglang",
-   "version": "v1.0.0 still latest",
-   "date": "2026-12-14",
+   "version": "v1.0.0 still latest; unreleased Qwen4 FP4 KV #55684, DMTP spec #55468",
+   "date": "2026-12-15",
    "verdict": "not audited (upstream core); quiet"
   },
   {
@@ -82,8 +82,8 @@
   {
    "name": "basalt",
    "url": "https://github.com/jesdga95/basalt",
-   "version": "v0.7.3 (2026-12-10 8:54 PM ET); HEAD 10a5f1b (2026-12-13); MIT; Blackwell-only engine | 2026-12-14: still v0.7.3; 106 commits since audited commit, workflows changed, not re-audited",
-   "date": "2026-12-13",
+   "version": "v0.7.3 (2026-12-10 8:54 PM ET); HEAD 10a5f1b (2026-12-13); MIT; Blackwell-only engine | 2026-12-15: still v0.7.3; 69 more commits (DSV4.1-1214 GGUF packs, NVFP4 MoE tiles), not re-audited",
+   "date": "2026-12-15",
    "verdict": "clean"
   },
   {
@@ -288,6 +288,48 @@
    "version": "many created hours before sweep",
    "date": "2026-12-14",
    "verdict": "skipped (unproven; not evaluated)"
+  },
+  {
+   "name": "SelfForge-35B",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B",
+   "version": "created 2026-12-14 12:45 AM ET; Qwen4-35B-A3B LoRA; Q4_K_M 36.1 GB, IQ2_S ~23 GB, LoRA 888.6 MB; Apache-2.0",
+   "date": "2026-12-15",
+   "verdict": "clean (weights-format scan; unproven, self-reported benchmarks)"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214 GGUFs (unsloth, ggml-org, AtomicChat uncensored, peasantsmith Maya, merve)",
+   "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "version": "created 2026-12-14; smallest UD-IQ1_S 233 GB / AtomicChat IQ1_M ~231 GB; MIT",
+   "date": "2026-12-15",
+   "verdict": "skipped (exceeds every tier incl. ~152 GB); unsloth ships .py, Maya ships .bin"
+  },
+  {
+   "name": "RedHatAI/Ergo-NVFP4",
+   "url": "https://huggingface.co/RedHatAI/Ergo-NVFP4",
+   "version": "created 2026-12-14; several hundred GB; licence other",
+   "date": "2026-12-15",
+   "verdict": "skipped (server-class size)"
+  },
+  {
+   "name": "DavidAU Qwen3.8-40B Ultimate Heretic GGUF",
+   "url": "https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-2.0-50x-NEO-GGUF",
+   "version": "created 2026-11-10; upscaled 27B merge",
+   "date": "2026-12-15",
+   "verdict": "skipped (not new; unproven)"
+  },
+  {
+   "name": "Hermes-4.3-36B / Huihui-Qwen3.8-27B-abliterated",
+   "url": "https://huggingface.co/NousResearch/Hermes-4.3-36B",
+   "version": "Nov 2025 / Aug 2026, re-shared on X 2026-12-15",
+   "date": "2026-12-15",
+   "verdict": "skipped (not new)"
+  },
+  {
+   "name": "oathbreaker-qwen4-35b-a3b-abliterated",
+   "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated",
+   "version": "created 2026-12-06; BF16 only 112 GB",
+   "date": "2026-12-15",
+   "verdict": "skipped (no quants; Heretic v3 GGUF stays the pick)"
   }
  ]
 }
