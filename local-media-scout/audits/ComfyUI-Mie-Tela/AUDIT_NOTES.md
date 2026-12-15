@@ -20,3 +20,13 @@
 - The README links a Quark Drive mirror for offline packages. Don't use the mirror; use the official GitHub release.
 
 ## Verdict: clean but phones home. It contacts github.com (sfumato-ai/tela releases) to download the tela runtime on install or update, with SHA-256 pinning. Pointing it at an existing tela install, or installing offline, avoids the download. A static audit is not a guarantee.
+
+# Update: ComfyUI-Mie-Tela 0.19.3: static diff audit 2026-12-15
+
+- Diff audited: 46dd09d (0.14.0) .. e305161 (0.19.3, 2026-12-15 3:37 AM ET), 12 releases, 66 files.
+- New features: segment sampling, configurable native latent upscaling (M+N steps) and color match, H3 image editing, LoRA Auto and host-memory controls, dynamic multi-LoRA rows (0.19.0), residency and replay fixes (0.19.1), selecting a local tela executable (0.19.2/0.19.3).
+- Network: unchanged. install.py still downloads only official sfumato-ai/tela GitHub release archives over HTTPS with pinned SHA-256. The pinned Linux v0.5.20 hashes (cu128 dab5251d..., cu134 6373b491...) match the official SHA256SUMS.txt. New installs default to tela v0.5.20.
+- Local executable selection: a desktop file picker (tkinter on Linux) runs in a separate process and asks for confirmation; the HTTP route only accepts it from a loopback client with a custom header, and never accepts a program path from the browser. A test fixture contains a private LAN address used to check that remote clients are refused.
+- subprocess calls use argument lists (no shell). aiohttp only adds local ComfyUI routes. No pickle loading, no committed binaries, no hidden model downloads.
+
+## Verdict (0.19.3): clean but phones home (github.com, sfumato-ai/tela releases, on install or "Update Tela" only; SHA-256 pinned). A static audit is not a guarantee.

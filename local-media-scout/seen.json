@@ -1,806 +1,878 @@
 {
- "generated": "2026-12-14T09:30:00-05:00",
- "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
- "candidates": [
-  {
-   "name": "ComfyUI-PlagueKind-Nodes",
-   "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
-   "version": "v1.6.10 (f30339e, 2026-11-30); bundles H3 Video Upsampler 0.7.5 (2026-11-28)",
-   "date": "2026-11-30",
-   "verdict": "clean"
-  },
-  {
-   "name": "tela",
-   "url": "https://github.com/sfumato-ai/tela",
-   "version": "v0.5.19 (release 2026-12-10 14:25 UTC); BSL-1.1",
-   "date": "2026-12-10",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-H3-Motion-Context",
-   "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
-   "version": "v0.9.2 (a2bc959, 2026-12-06)",
-   "date": "2026-12-05",
-   "verdict": "clean"
-  },
-  {
-   "name": "Comfyui-MMH3-UltimateUpscale",
-   "url": "https://github.com/bbaudio-2025/Comfyui-MMH3-UltimateUpscale",
-   "version": "HEAD 2026-11-25",
-   "date": "2026-11-25",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-piFlow",
-   "url": "https://github.com/Lakonik/ComfyUI-piFlow",
-   "version": "1.4.3 (f259c78, 2026-12-02)",
-   "date": "2026-12-02",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-H3-Continuum",
-   "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum",
-   "version": "HEAD 907e728 (2026-12-03)",
-   "date": "2026-12-03",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-FL-RelayVSR",
-   "url": "https://github.com/filliptm/ComfyUI-FL-RelayVSR",
-   "version": "HEAD 7f54237 (2026-11-05)",
-   "date": "2026-11-05",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "RelayVSR",
-   "url": "https://github.com/kopperx/RelayVSR",
-   "version": "HEAD df964c5 (2026-11-20)",
-   "date": "2026-11-20",
-   "verdict": "clean"
-  },
-  {
-   "name": "MiniMax-H3-Flow-Aligned-Regenerate",
-   "url": "https://github.com/xmarre/MiniMax-H3-Flow-Aligned-Regenerate",
-   "version": "v0.3.14 (2026-10-17; HEAD 2026-10-21)",
-   "date": "2026-10-21",
-   "verdict": "clean"
-  },
-  {
-   "name": "voicebox",
-   "url": "https://github.com/jamiepine/voicebox",
-   "version": "HEAD 593f3b4 (2026-12-06)",
-   "date": "2026-12-06",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "VoiceStudio",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "version": "HEAD (2026-12-06)",
-   "date": "2026-12-06",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "talkinghead",
-   "url": "https://github.com/Ampixa/talkinghead",
-   "version": "HEAD 973b8d4 (2026-11-30)",
-   "date": "2026-11-29",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "ComfyUI-H3-CodecOPSD",
-   "url": "https://github.com/DrakenZA/ComfyUI-H3-CodecOPSD",
-   "version": "HEAD 3359a80 (2026-11-29)",
-   "date": "2026-11-29",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "CodecOPSD",
-   "url": "https://github.com/Kiteretsu77/CodecOPSD",
-   "version": "HEAD 8458195 (2026-12-05)",
-   "date": "2026-12-05",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "ComfyUI-H3-piFlow-X2-Stream",
-   "url": "https://github.com/sepiablue-ai/ComfyUI-H3-piFlow-X2-Stream",
-   "version": "HEAD 14d0c4c (2026-11-23)",
-   "date": "2026-11-23",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "ComfyUI-RelayVSR-Chunked",
-   "url": "https://github.com/codeslop55/ComfyUI-RelayVSR-Chunked",
-   "version": "f1fca7c (2026-11-20)",
-   "date": "2026-11-20",
-   "verdict": "rejected"
-  },
-  {
-   "name": "minimax-h3-blackwell",
-   "url": "https://github.com/HectorRguez/minimax-h3-blackwell",
-   "version": "70cc53c (2026-12-06)",
-   "date": "2026-12-06",
-   "verdict": "rejected"
-  },
-  {
-   "name": "h3-side-by-side-chain",
-   "url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
-   "version": "402198e (2026-12-01)",
-   "date": "2026-12-01",
-   "verdict": "rejected"
-  },
-  {
-   "name": "Comfyui-talkinghead",
-   "url": "https://github.com/knishika62/Comfyui-talkinghead",
-   "version": "18f16da (2026-11-29)",
-   "date": "2026-11-29",
-   "verdict": "rejected"
-  },
-  {
-   "name": "ComfyUI-KJNodes",
-   "url": "https://github.com/kijai/ComfyUI-KJNodes",
-   "version": "2a64f59 (2026-12-09, Ideogram 4.6 helper nodes only)",
-   "date": "2026-12-05",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI core",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases",
-   "version": "v0.48.0 (2026-12-09): sequential H3 context windows + Ref2VA ref slicing, Spark sparse attention node; main #18317 sparse attention on H3 references only",
-   "date": "2026-12-09",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "ComfyUI-WanVideoWrapper",
-   "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
-   "version": "no commits since 2026-11-29",
-   "date": "",
-   "verdict": "no change"
-  },
-  {
-   "name": "RES4LYF",
-   "url": "https://github.com/ClownsharkBatwing/RES4LYF",
-   "version": "no commits since 2026-11-29",
-   "date": "",
-   "verdict": "no change"
-  },
-  {
-   "name": "ComfyUI-MultiGPU",
-   "url": "https://github.com/pollockjj/ComfyUI-MultiGPU",
-   "version": "no commits since 2026-11-29",
-   "date": "",
-   "verdict": "no change"
-  },
-  {
-   "name": "rgthree-comfy",
-   "url": "https://github.com/rgthree/rgthree-comfy",
-   "version": "no new release",
-   "date": "",
-   "verdict": "no change"
-  },
-  {
-   "name": "pi-H3 1.5 weights",
-   "url": "https://huggingface.co/Lakonik/pi-H3",
-   "version": "1.5",
-   "date": "2026-12-03",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "Kijai pi-H3 1.5 LoRAs",
-   "url": "https://huggingface.co/Kijai/MiniMax-H3_comfy/tree/main/loras/pi-H3",
-   "version": "2026-12-02",
-   "date": "2026-12-05",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "Sulphur-3 MLP-only LoRA set",
-   "url": "https://huggingface.co/t8star/Minimax-H3-Sulphur3-MLP-Loars-Comfy",
-   "version": "2026-12-04",
-   "date": "2026-12-05",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "H3 Style Transfer LoRA",
-   "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
-   "version": "2026-12-05",
-   "date": "2026-12-02",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "CodecOPSD-H3-Ref2VA weights",
-   "url": "https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA",
-   "version": "2026-11-30",
-   "date": "2026-12-05",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored GGUF (OpenUncensored, AtomicChat, dealignai, others)",
-   "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-   "version": "2026-12-04",
-   "date": "2026-12-05",
-   "verdict": "rejected (for now)"
-  },
-  {
-   "name": "Huihui-Qwen3.5-9B-abliterated-GGUF / Inkling-2-Mini-Uncensored-GGUF by Mir2k",
-   "url": "https://x.com/BigVikDada/status/2127573786018897957",
-   "version": "",
-   "date": "2026-12-01",
-   "verdict": "rejected (reported malicious)"
-  },
-  {
-   "name": "ComfyUI-MiniMax-H3-Workflow (pixelaigc)",
-   "url": "https://x.com/Timojoy713/status/2127589757740065210",
-   "version": "",
-   "date": "2026-12-01",
-   "verdict": "rejected"
-  },
-  {
-   "name": "Comfyui-H3Anim",
-   "url": "https://github.com/Ercelcan/Comfyui-H3Anim",
-   "version": "",
-   "date": "2026-11-29",
-   "verdict": "skipped (off-target)"
-  },
-  {
-   "name": "comfyreel",
-   "url": "https://github.com/jtydhr88/comfyreel",
-   "version": "",
-   "date": "2026-12-01",
-   "verdict": "skipped (off-target)"
-  },
-  {
-   "name": "mimvox",
-   "url": "https://github.com/tarpetos/mimvox",
-   "version": "",
-   "date": "2026-12-06",
-   "verdict": "skipped"
-  },
-  {
-   "name": "AnyFlow 2.0 ComfyUI (NVlabs/AnyFlow anyflow2-comfyui)",
-   "url": "https://github.com/NVlabs/AnyFlow/tree/anyflow2-comfyui",
-   "version": "31a2830 (2026-12-06)",
-   "date": "2026-12-06",
-   "verdict": "clean"
-  },
-  {
-   "name": "AnyFlow2 H3 LoRAs",
-   "url": "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
-   "version": "2026-12-04",
-   "date": "2026-12-04",
-   "verdict": "clean (weights metadata only; pickle .pt)"
-  },
-  {
-   "name": "ComfyUI-DWD-UltraFrame",
-   "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
-   "version": "v1.1.3 (c47ed7c, 2026-12-07)",
-   "date": "2026-12-07",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "Sulphur3-10ErosMax-SingularityV2-TriPrism-TurboFusion merge",
-   "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
-   "version": "lastModified 2026-12-05",
-   "date": "2026-12-05",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "ComfyUI PR 17993 sequential window sampling (kijai)",
-   "url": "https://github.com/Comfy-Org/ComfyUI/pull/17993",
-   "version": "merged 2026-12-06 02:38 UTC",
-   "date": "2026-12-06",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "MiniMini-H3 (OrientLuna) + OrbitX2V runtime",
-   "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
-   "version": "",
-   "date": "2026-12-05",
-   "verdict": "pending (runtime not audited)"
-  },
-  {
-   "name": "DeltaSR",
-   "url": "https://x.com/tarat_211/status/2129207051725189410",
-   "version": "",
-   "date": "2026-12-05",
-   "verdict": "skipped (off-target, low-res VSR (video super-resolution))"
-  },
-  {
-   "name": "MiniMax-H3-Tiny",
-   "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
-   "version": "408d92a (2026-11-24); HF (Hugging Face) H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
-   "date": "2026-12-08",
-   "verdict": "clean"
-  },
-  {
-   "name": "ReFrameVideo H3 LoRA",
-   "url": "https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
-   "version": "v1 (HF (Hugging Face) lastModified 2026-11-26)",
-   "date": "2026-12-08",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "ComfyUI-Banzhang-All",
-   "url": "https://github.com/alinuo666/ComfyUI-Banzhang-All",
-   "version": "00cf410 (2026-12-08)",
-   "date": "2026-12-08",
-   "verdict": "rejected"
-  },
-  {
-   "name": "Vidu S3",
-   "url": "https://github.com/shengshu-ai/Vidu-S3",
-   "version": "open-sourced 2026-12-07",
-   "date": "2026-12-07",
-   "verdict": "skipped (too big for 16 GB)"
-  },
-  {
-   "name": "HyperFlow H3 Flash",
-   "url": "https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash",
-   "version": "2026-11-04",
-   "date": "2026-11-04",
-   "verdict": "skipped (not new, outside window)"
-  },
-  {
-   "name": "SANA-Video 2.5",
-   "url": "",
-   "version": "",
-   "date": "2026-12-08",
-   "verdict": "skipped (off-target)"
-  },
-  {
-   "name": "H3MD Character Sheet Designer (Qwen Image 2.1)",
-   "url": "",
-   "version": "",
-   "date": "2026-12-08",
-   "verdict": "skipped (off-target)"
-  },
-  {
-   "name": "Steppe-H3-Video",
-   "url": "https://huggingface.co/TensorForger/Steppe-H3-Video",
-   "version": "2026-12-08 (259M 4step + base)",
-   "date": "2026-12-08",
-   "verdict": "clean (weights metadata only)"
-  },
-  {
-   "name": "ComfyUI-Steppe",
-   "url": "https://github.com/TensorForger/ComfyUI-Steppe",
-   "version": "1.4.1 (42e290d, 2026-12-08)",
-   "date": "2026-12-08",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "ComfyUI-MiniMaxH3-Experiment",
-   "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
-   "version": "61cc5c5 (2026-12-08)",
-   "date": "2026-12-08",
-   "verdict": "clean"
-  },
-  {
-   "name": "FreeVideo (H3 8GB app)",
-   "url": "",
-   "version": "",
-   "date": "2026-12-09",
-   "verdict": "skipped (no repo link)"
-  },
-  {
-   "name": "Nemotron 3.5 Bolt E4B heretic / MiniCPM5-15B uncensored / Gemma 4 12B heretic / Ternary Bonsai 2.5 27B",
-   "url": "",
-   "version": "",
-   "date": "2026-12-08",
-   "verdict": "skipped (low value vs bake-off set)"
-  },
-  {
-   "name": "tela main (unreleased, post v0.5.18)",
-   "url": "https://github.com/sfumato-ai/tela/commits/main",
-   "version": "d329cc3 (2026-12-10): native RelayVSR + SeedVR2 upscalers (#238), res_2s sampler (#232)",
-   "date": "2026-12-10",
-   "verdict": "clean"
-  },
-  {
-   "name": "MiniMax-H3-Image pruned NVFP4/W4A8/INT8 (Comfy-Org)",
-   "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main/diffusion_models",
-   "version": "lastModified 2026-12-09",
-   "date": "2026-12-09",
-   "verdict": "clean (weights metadata only; safetensors)"
-  },
-  {
-   "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero)",
-   "url": "https://x.com/JagTheHero/status/2130785771959558431",
-   "version": "",
-   "date": "2026-12-09",
-   "verdict": "skipped (needs ~20 GB VRAM, 24 GB card)"
-  },
-  {
-   "name": "x-half/voice-clone-tts",
-   "url": "https://x.com/onchainnotes_/status/2130993733399417149",
-   "version": "",
-   "date": "2026-12-10",
-   "verdict": "skipped (hosted API, no local GPU)"
-  },
-  {
-   "name": "SANA-Video 2.5 INT4 ComfyUI (WolverBEan)",
-   "url": "https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
-   "version": "",
-   "date": "2026-12-10",
-   "verdict": "skipped (off-target)"
-  },
-  {
-   "name": "Ideogram 4.6 dev (open image model)",
-   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-   "version": "",
-   "date": "2026-12-09",
-   "verdict": "skipped (image model, off-target)"
-  },
-  {
-   "name": "MiniMax-H3 MLX ComfyUI node (Apple Silicon)",
-   "url": "https://x.com/aiaicreate/status/2130832116439191948",
-   "version": "",
-   "date": "2026-12-10",
-   "verdict": "skipped (Apple only)"
-  },
-  {
-   "name": "tela main (unreleased, post v0.5.19)",
-   "url": "https://github.com/sfumato-ai/tela/commits/main",
-   "version": "0b029ce (2026-12-11): native 3D-Conv latent upscaler + SelfLift (#259), ControlNet (#277), --dial (#287), RelayVSR x4 (#291)",
-   "date": "2026-12-11",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-PlagueKind-Nodes v1.7.4",
-   "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
-   "version": "v1.7.4 (6f143cb, 2026-12-11)",
-   "date": "2026-12-11",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-Mie-Tela",
-   "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
-   "version": "0.14.0 (46dd09d, 2026-12-11)",
-   "date": "2026-12-11",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "ComfyUI-StrataRing",
-   "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
-   "version": "v0.1.2 (03d7044, 2026-12-10)",
-   "date": "2026-12-10",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-MiniMaxH3-Experiment 0.1.1",
-   "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
-   "version": "0.1.1 (a38ade0, 2026-12-10)",
-   "date": "2026-12-10",
-   "verdict": "clean"
-  },
-  {
-   "name": "ComfyUI-H3-Motion-Context 0.9.3",
-   "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
-   "version": "v0.9.3 (96cc4d7, 2026-12-10): Chain Upscale keeps model in RAM",
-   "date": "2026-12-10",
-   "verdict": "clean (diff: memory handling only, not re-reported)"
-  },
-  {
-   "name": "MiniMax H3 AnimateDiff LoRAs (kentskooking)",
-   "url": "https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
-   "version": "V2 768 (HF lastModified 2026-12-10); safetensors, MIT",
-   "date": "2026-12-10",
-   "verdict": "skipped (style/motion-effect LoRA, off-target)"
-  },
-  {
-   "name": "SenseNova-Realita",
-   "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
-   "version": "a1441c2 (2026-12-11)",
-   "date": "2026-12-11",
-   "verdict": "skipped (single-GPU path needs a 32 GB card)"
-  },
-  {
-   "name": "ObjectAnchor (GenuX-Tech)",
-   "url": "https://github.com/GenuX-Tech/ObjectAnchor",
-   "version": "da6ad62 (2026-12-10)",
-   "date": "2026-12-11",
-   "verdict": "skipped (needs two 80 GB GPUs, research code)"
-  },
-  {
-   "name": "Basalt v0.7.3 (Blackwell LLM engine)",
-   "url": "https://x.com/RoUbin1868/status/2131292261497585776",
-   "version": "v0.7.3",
-   "date": "2026-12-11",
-   "verdict": "skipped (not audited; LLM runtime, low priority)"
-  },
-  {
-   "name": "Vidu S3 for ComfyUI (t8star)",
-   "url": "https://huggingface.co/t8star/Vidu-S3-Comfy",
-   "version": "",
-   "date": "2026-12-10",
-   "verdict": "skipped (Vidu S3 too big for 16 GB, see 2026-12-08)"
-  },
-  {
-   "name": "tela v0.5.20",
-   "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.20",
-   "version": "v0.5.20 (181e218, released 2026-12-12 7:42 AM ET); BSL-1.1; includes native latent upscaler, ControlNet-Union v2, RelayVSR x4, --dial, --ref :prompt",
-   "date": "2026-12-12",
-   "verdict": "clean",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
-  },
-  {
-   "name": "DopeRef (CCP6)",
-   "url": "https://huggingface.co/CCP6/DopeRef",
-   "version": "LoRA 3.95 GB + merged checkpoints (HF lastModified 2026-12-12); licence other (MiniMax-H3 terms)",
-   "date": "2026-12-12",
-   "verdict": "clean (weights metadata only; safetensors)",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
-  },
-  {
-   "name": "MTVEdit-H3 ComfyUI copy (Stableyogi) / lovartai MTVEdit-H3",
-   "url": "https://huggingface.co/Stableyogi/MTVEdit-H3-ComfyUI",
-   "version": "361 MB Ref2VA LoRA (copy created 2026-12-11)",
-   "date": "2026-12-12",
-   "verdict": "clean (weights metadata only; safetensors; lower priority)"
-  },
-  {
-   "name": "Spark-H3 (zechengtang)",
-   "url": "https://github.com/zechengtang/Spark-H3",
-   "version": "ComfyUI Spark-H3 v0.2.1 (b86a20a HEAD, release 2026-12-11 10:54 PM ET); Apache-2.0; wheels not CI-built; needs PyTorch CUDA 13.0+",
-   "date": "2026-12-12",
-   "verdict": "clean but phones home",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb, 3090 (sm86 wheel listed)"
-  },
-  {
-   "name": "ComfyUI-StrataRing v0.1.4",
-   "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
-   "version": "v0.1.4 (fa694dc, 2026-12-12 6:51 AM ET): exact-size pinned RAM, starter workflows",
-   "date": "2026-12-12",
-   "verdict": "clean",
-   "tiers": "all six tiers (BF16 streaming)"
-  },
-  {
-   "name": "ComfyUI-DWD-UltraFrame v1.2.2",
-   "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
-   "version": "v1.2.2 / HEAD f3eab37 (2026-12-09): 56 s Extend workflow; 24 GB class",
-   "date": "2026-12-12",
-   "verdict": "clean but phones home",
-   "tiers": "5090, 5090-3090-96gb (24 GB class, NVFP4 text encoder)"
-  },
-  {
-   "name": "ComfyUI core v0.48.2 (tag)",
-   "url": "https://github.com/Comfy-Org/ComfyUI/tags",
-   "version": "tags v0.48.1 and v0.48.2 (2026-12-10); latest GitHub release still v0.48.0",
-   "date": "2026-12-12",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "SparkStreamer-H3 33B (alibabagroup)",
-   "url": "https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8",
-   "version": "2026-12-11",
-   "date": "2026-12-12",
-   "verdict": "skipped (needs a 32 GB card)"
-  },
-  {
-   "name": "fastforks node pack",
-   "url": "",
-   "version": "2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (frame interpolation / anime upscale, off-target)"
-  },
-  {
-   "name": "Qwen4-35B-A3B abliterated GGUF re-uploads (huihui_ai, Aikimi, ISTA-DASLab GSQ variants)",
-   "url": "",
-   "version": "2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (already on the seen list, no trusted source yet)"
-  },
-  {
-   "name": "Multi-GPU H3 engine (pavel_4_ai)",
-   "url": "",
-   "version": "2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (two 96 GB cards)"
-  },
-  {
-   "name": "ComfyUI-FITQ + MiniMax-H3-FITQ weights (IHaBiS)",
-   "url": "https://github.com/IHaBiS02/ComfyUI-FITQ",
-   "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
-   "date": "2026-12-13",
-   "verdict": "clean",
-   "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
-  },
-  {
-   "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
-   "url": "https://github.com/QuantFunc/ComfyUI-QuantFunc",
-   "version": "v0.0.21-engine-0.0.27 (2026-12-12)",
-   "date": "2026-12-12",
-   "verdict": "rejected (closed engine binary, key-gated INT4 metadata fetch)"
-  },
-  {
-   "name": "TTS-Audio-Suite v6.1.0 (TADA voice cloning)",
-   "url": "https://github.com/diodiogod/TTS-Audio-Suite",
-   "version": "6.1.0 (8ac86f8, 2026-12-12)",
-   "date": "2026-12-12",
-   "verdict": "rejected (for now)"
-  },
-  {
-   "name": "tela main (unreleased, post v0.5.20)",
-   "url": "https://github.com/sfumato-ai/tela",
-   "version": "5ace00d (2026-12-13): w4a8 spill fix, sm75 GEMM perf, docs",
-   "date": "2026-12-13",
-   "verdict": "no change (minor, not re-audited)"
-  },
-  {
-   "name": "ComfyUI core main (post v0.48.0)",
-   "url": "https://github.com/comfyanonymous/ComfyUI",
-   "version": "6fe8a34 (2026-12-13): avoid useless weight dequantization; SAM3 face fix",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "Ascend-H3 (aaaaxiaoxu / WillWu111)",
-   "url": "https://huggingface.co/aaaaxiaoxu/Ascend-H3",
-   "version": "HF created 2026-12-08",
-   "date": "2026-12-08",
-   "verdict": "skipped (H3 draft + LTX 2.5 refine; .pt pickle adapters; code targets Ascend NPU)"
-  },
-  {
-   "name": "h3-ncnn-vulkan (nihui)",
-   "url": "",
-   "version": "2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (Vulkan runtime, not CUDA; low priority)"
-  },
-  {
-   "name": "tela V100 fork (maestro_mu)",
-   "url": "",
-   "version": "2026-12-13",
-   "date": "2026-12-13",
-   "verdict": "skipped (V100 only, no link)"
-  },
-  {
-   "name": "pi2-Flow (1-2 step distillation paper)",
-   "url": "https://x.com/hagsaeng_bag/status/2131796229969293494",
-   "version": "2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (paper only, no H3 code or weights yet)"
-  },
-  {
-   "name": "DeepBeepMeep/MiniMax-H3 WanGP additions (DWD UltraFrame module, latent upscaler)",
-   "url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
-   "version": "HF modified 2026-12-12",
-   "date": "2026-12-12",
-   "verdict": "skipped (WanGP weights; DWD UltraFrame is 24 GB class, seen 2026-12-12)"
-  },
-  {
-   "name": "SenseNova-Realita (OpenSenseNova official code)",
-   "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
-   "version": "a1441c2 (2026-12-11)",
-   "date": "2026-12-13",
-   "verdict": "clean (official repo code; LightX2V runtime and weights not inspected)",
-   "tiers": "5090, 5090-3090-96gb (single 32 GB card via LightX2V FP8 preset)"
-  },
-  {
-   "name": "Comfyui-SenseNova-Realita-T8 (T8mars)",
-   "url": "https://github.com/T8mars/Comfyui-SenseNova-Realita-T8",
-   "version": "v1.0.0 (99eea04, 2026-12-12)",
-   "date": "2026-12-13",
-   "verdict": "clean but phones home",
-   "tiers": "5090, 5090-3090-96gb, 3090 (GGUF Q4_0, untested on Ampere)"
-  },
-  {
-   "name": "LocAvatar (locraftapp)",
-   "url": "https://github.com/locraftapp/locavatar",
-   "version": "8cf5380 (2026-12-13)",
-   "date": "2026-12-13",
-   "verdict": "clean but phones home (optional user-set LLM endpoint)",
-   "tiers": "5090, 5090-3090-96gb (sm_89/sm_120 build targets only)"
-  },
-  {
-   "name": "gpu-unlock (Zagitta)",
-   "url": "https://github.com/Zagitta/gpu-unlock",
-   "version": "2.0.0 (7eb51bc)",
-   "date": "2026-12-13",
-   "verdict": "rejected (root kernel module + firmware extraction)",
-   "tiers": "would apply to Ampere/Ada; not recommended"
-  },
-  {
-   "name": "ComfyUI-SparkStreamer node (AndreiB180) + SparkStreamer-H3-33B weights",
-   "url": "https://github.com/AndreiB180/ComfyUI-SparkStreamer",
-   "version": "353b302 (2026-12-05)",
-   "date": "2026-12-13",
-   "verdict": "skipped (needs 4-8x 80 GB GPUs; weights repo has pickle .pt files); node itself clean",
-   "tiers": "none"
-  },
-  {
-   "name": "Vidu S3 official code (shengshu-ai) - re-checked",
-   "url": "https://github.com/shengshu-ai/Vidu-S3",
-   "version": "c03189a (2026-12-10)",
-   "date": "2026-12-13",
-   "verdict": "rejected for consumer tiers (4-8 GPUs, hosted DashScope key for Studio, licence excludes US/EU/UK/KR)",
-   "tiers": "none"
-  },
-  {
-   "name": "OpenUncensored Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-   "version": "2026-12-04",
-   "date": "2026-12-13",
-   "verdict": "clean (weights metadata only; GGUF only)",
-   "tiers": "5090, 5090-3090-96gb, 3090 (with RAM offload)"
-  },
-  {
-   "name": "AtomicChat Qwen4-35B-A3B-Uncensored-GGUF repo",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "version": "2026-12-11",
-   "date": "2026-12-13",
-   "verdict": "rejected (ships Python files next to weights)",
-   "tiers": "none"
-  },
-  {
-   "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero) - re-checked",
-   "url": "https://x.com/JagTheHero/status/2130785771959558431",
-   "version": "",
-   "date": "2026-12-13",
-   "verdict": "skipped (no repo found on GitHub search; 24 GB Ada guide)",
-   "tiers": "none"
-  },
-  {
-   "name": "HappyWan (Alibaba 45 s video)",
-   "url": "",
-   "version": "",
-   "date": "2026-12-13",
-   "verdict": "skipped (hosted service only, no weights seen)",
-   "tiers": "none"
-  },
-  {
-   "name": "LTX-2.5 uncensored re-uploads",
-   "url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
-   "version": "2026-08",
-   "date": "2026-12-13",
-   "verdict": "skipped (months old, many mirrors, licence unknown)",
-   "tiers": "none"
-  },
-  {
-   "name": "Minimax-H3-Temporal-Latent-Upscaler node v2.0.0 (HyRo34) + MinimaxH3_Temporal_Upscaler4x weights (BobMcoy)",
-   "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
-   "version": "240ba87",
-   "date": "2026-12-14",
-   "verdict": "clean",
-   "tiers": "all six"
-  },
-  {
-   "name": "geiru_context_suite v1.1.40 (roycho87)",
-   "url": "https://github.com/roycho87/geiru_context_suite",
-   "version": "1.1.40 / 58ebe78",
-   "date": "2026-12-14",
-   "verdict": "clean",
-   "tiers": "all six"
-  },
-  {
-   "name": "tela main (unreleased, f399522, post v0.5.20: --extend, --dub, ComfyUI pack, URL auto-download)",
-   "url": "https://github.com/sfumato-ai/tela",
-   "version": "f399522",
-   "date": "2026-12-14",
-   "verdict": "clean but phones home (downloads from huggingface.co / civitai.com only when a model flag is given a URL)",
-   "tiers": "all six"
-  },
-  {
-   "name": "LiteCa (samynhn)",
-   "url": "https://github.com/samynhn/LiteCa",
-   "version": "1dc8211",
-   "date": "2026-12-14",
-   "verdict": "skipped (ComfyUI node is FLUX-only; H3 via Diffusers research code)",
-   "tiers": "none"
-  },
-  {
-   "name": "Video face restoration workflow (sunbaolong_2001)",
-   "url": "https://x.com/sunbaolong_2001/status/2132311235647730068",
-   "version": "",
-   "date": "2026-12-14",
-   "verdict": "skipped (workflow video only, no repo)",
-   "tiers": "none"
-  },
-  {
-   "name": "ComfyUI-MiniMax-H3-Workflow (shared workflow files)",
-   "url": "https://x.com/Huahuazo/status/2132249708026540042",
-   "version": "",
-   "date": "2026-12-14",
-   "verdict": "skipped (stock T2V/I2V/FL2V workflows, nothing new)",
-   "tiers": "none"
-  }
- ]
+  "generated": "2026-12-15T09:30:00-05:00",
+  "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
+  "candidates": [
+    {
+      "name": "ComfyUI-PlagueKind-Nodes",
+      "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "version": "v1.6.10 (f30339e, 2026-11-30); bundles H3 Video Upsampler 0.7.5 (2026-11-28)",
+      "date": "2026-11-30",
+      "verdict": "clean"
+    },
+    {
+      "name": "tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "version": "v0.5.19 (release 2026-12-10 14:25 UTC); BSL-1.1",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-H3-Motion-Context",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "v0.9.2 (a2bc959, 2026-12-06)",
+      "date": "2026-12-05",
+      "verdict": "clean"
+    },
+    {
+      "name": "Comfyui-MMH3-UltimateUpscale",
+      "url": "https://github.com/bbaudio-2025/Comfyui-MMH3-UltimateUpscale",
+      "version": "HEAD 2026-11-25",
+      "date": "2026-11-25",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-piFlow",
+      "url": "https://github.com/Lakonik/ComfyUI-piFlow",
+      "version": "1.4.3 (f259c78, 2026-12-02)",
+      "date": "2026-12-02",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-H3-Continuum",
+      "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum",
+      "version": "HEAD 907e728 (2026-12-03)",
+      "date": "2026-12-03",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-FL-RelayVSR",
+      "url": "https://github.com/filliptm/ComfyUI-FL-RelayVSR",
+      "version": "HEAD 7f54237 (2026-11-05)",
+      "date": "2026-11-05",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "RelayVSR",
+      "url": "https://github.com/kopperx/RelayVSR",
+      "version": "HEAD df964c5 (2026-11-20)",
+      "date": "2026-11-20",
+      "verdict": "clean"
+    },
+    {
+      "name": "MiniMax-H3-Flow-Aligned-Regenerate",
+      "url": "https://github.com/xmarre/MiniMax-H3-Flow-Aligned-Regenerate",
+      "version": "v0.3.14 (2026-10-17; HEAD 2026-10-21)",
+      "date": "2026-10-21",
+      "verdict": "clean"
+    },
+    {
+      "name": "voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "version": "HEAD 593f3b4 (2026-12-06)",
+      "date": "2026-12-06",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "version": "HEAD (2026-12-06)",
+      "date": "2026-12-06",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "talkinghead",
+      "url": "https://github.com/Ampixa/talkinghead",
+      "version": "HEAD 973b8d4 (2026-11-30)",
+      "date": "2026-11-29",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-H3-CodecOPSD",
+      "url": "https://github.com/DrakenZA/ComfyUI-H3-CodecOPSD",
+      "version": "HEAD 3359a80 (2026-11-29)",
+      "date": "2026-11-29",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "CodecOPSD",
+      "url": "https://github.com/Kiteretsu77/CodecOPSD",
+      "version": "HEAD 8458195 (2026-12-05)",
+      "date": "2026-12-05",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-H3-piFlow-X2-Stream",
+      "url": "https://github.com/sepiablue-ai/ComfyUI-H3-piFlow-X2-Stream",
+      "version": "HEAD 14d0c4c (2026-11-23)",
+      "date": "2026-11-23",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-RelayVSR-Chunked",
+      "url": "https://github.com/codeslop55/ComfyUI-RelayVSR-Chunked",
+      "version": "f1fca7c (2026-11-20)",
+      "date": "2026-11-20",
+      "verdict": "rejected"
+    },
+    {
+      "name": "minimax-h3-blackwell",
+      "url": "https://github.com/HectorRguez/minimax-h3-blackwell",
+      "version": "70cc53c (2026-12-06)",
+      "date": "2026-12-06",
+      "verdict": "rejected"
+    },
+    {
+      "name": "h3-side-by-side-chain",
+      "url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
+      "version": "402198e (2026-12-01)",
+      "date": "2026-12-01",
+      "verdict": "rejected"
+    },
+    {
+      "name": "Comfyui-talkinghead",
+      "url": "https://github.com/knishika62/Comfyui-talkinghead",
+      "version": "18f16da (2026-11-29)",
+      "date": "2026-11-29",
+      "verdict": "rejected"
+    },
+    {
+      "name": "ComfyUI-KJNodes",
+      "url": "https://github.com/kijai/ComfyUI-KJNodes",
+      "version": "2a64f59 (2026-12-09, Ideogram 4.6 helper nodes only)",
+      "date": "2026-12-05",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI core",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases",
+      "version": "v0.48.0 (2026-12-09): sequential H3 context windows + Ref2VA ref slicing, Spark sparse attention node; main #18317 sparse attention on H3 references only",
+      "date": "2026-12-09",
+      "verdict": "not audited (upstream core)"
+    },
+    {
+      "name": "ComfyUI-WanVideoWrapper",
+      "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+      "version": "no commits since 2026-11-29",
+      "date": "",
+      "verdict": "no change"
+    },
+    {
+      "name": "RES4LYF",
+      "url": "https://github.com/ClownsharkBatwing/RES4LYF",
+      "version": "no commits since 2026-11-29",
+      "date": "",
+      "verdict": "no change"
+    },
+    {
+      "name": "ComfyUI-MultiGPU",
+      "url": "https://github.com/pollockjj/ComfyUI-MultiGPU",
+      "version": "no commits since 2026-11-29",
+      "date": "",
+      "verdict": "no change"
+    },
+    {
+      "name": "rgthree-comfy",
+      "url": "https://github.com/rgthree/rgthree-comfy",
+      "version": "no new release",
+      "date": "",
+      "verdict": "no change"
+    },
+    {
+      "name": "pi-H3 1.5 weights",
+      "url": "https://huggingface.co/Lakonik/pi-H3",
+      "version": "1.5",
+      "date": "2026-12-03",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "Kijai pi-H3 1.5 LoRAs",
+      "url": "https://huggingface.co/Kijai/MiniMax-H3_comfy/tree/main/loras/pi-H3",
+      "version": "2026-12-02",
+      "date": "2026-12-05",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "Sulphur-3 MLP-only LoRA set",
+      "url": "https://huggingface.co/t8star/Minimax-H3-Sulphur3-MLP-Loars-Comfy",
+      "version": "2026-12-04",
+      "date": "2026-12-05",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "H3 Style Transfer LoRA",
+      "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
+      "version": "2026-12-05",
+      "date": "2026-12-02",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "CodecOPSD-H3-Ref2VA weights",
+      "url": "https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA",
+      "version": "2026-11-30",
+      "date": "2026-12-05",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored GGUF (OpenUncensored, AtomicChat, dealignai, others)",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "version": "2026-12-04",
+      "date": "2026-12-05",
+      "verdict": "rejected (for now)"
+    },
+    {
+      "name": "Huihui-Qwen3.5-9B-abliterated-GGUF / Inkling-2-Mini-Uncensored-GGUF by Mir2k",
+      "url": "https://x.com/BigVikDada/status/2127573786018897957",
+      "version": "",
+      "date": "2026-12-01",
+      "verdict": "rejected (reported malicious)"
+    },
+    {
+      "name": "ComfyUI-MiniMax-H3-Workflow (pixelaigc)",
+      "url": "https://x.com/Timojoy713/status/2127589757740065210",
+      "version": "",
+      "date": "2026-12-01",
+      "verdict": "rejected"
+    },
+    {
+      "name": "Comfyui-H3Anim",
+      "url": "https://github.com/Ercelcan/Comfyui-H3Anim",
+      "version": "",
+      "date": "2026-11-29",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "comfyreel",
+      "url": "https://github.com/jtydhr88/comfyreel",
+      "version": "",
+      "date": "2026-12-01",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "mimvox",
+      "url": "https://github.com/tarpetos/mimvox",
+      "version": "",
+      "date": "2026-12-06",
+      "verdict": "skipped"
+    },
+    {
+      "name": "AnyFlow 2.0 ComfyUI (NVlabs/AnyFlow anyflow2-comfyui)",
+      "url": "https://github.com/NVlabs/AnyFlow/tree/anyflow2-comfyui",
+      "version": "31a2830 (2026-12-06)",
+      "date": "2026-12-06",
+      "verdict": "clean"
+    },
+    {
+      "name": "AnyFlow2 H3 LoRAs",
+      "url": "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
+      "version": "2026-12-04",
+      "date": "2026-12-04",
+      "verdict": "clean (weights metadata only; pickle .pt)"
+    },
+    {
+      "name": "ComfyUI-DWD-UltraFrame",
+      "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
+      "version": "v1.1.3 (c47ed7c, 2026-12-07)",
+      "date": "2026-12-07",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "Sulphur3-10ErosMax-SingularityV2-TriPrism-TurboFusion merge",
+      "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+      "version": "lastModified 2026-12-05",
+      "date": "2026-12-05",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "ComfyUI PR 17993 sequential window sampling (kijai)",
+      "url": "https://github.com/Comfy-Org/ComfyUI/pull/17993",
+      "version": "merged 2026-12-06 02:38 UTC",
+      "date": "2026-12-06",
+      "verdict": "not audited (upstream core)"
+    },
+    {
+      "name": "MiniMini-H3 (OrientLuna) + OrbitX2V runtime",
+      "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
+      "version": "",
+      "date": "2026-12-05",
+      "verdict": "pending (runtime not audited)"
+    },
+    {
+      "name": "DeltaSR",
+      "url": "https://x.com/tarat_211/status/2129207051725189410",
+      "version": "",
+      "date": "2026-12-05",
+      "verdict": "skipped (off-target, low-res VSR (video super-resolution))"
+    },
+    {
+      "name": "MiniMax-H3-Tiny",
+      "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
+      "version": "408d92a (2026-11-24); HF (Hugging Face) H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+      "date": "2026-12-08",
+      "verdict": "clean"
+    },
+    {
+      "name": "ReFrameVideo H3 LoRA",
+      "url": "https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
+      "version": "v1 (HF (Hugging Face) lastModified 2026-11-26)",
+      "date": "2026-12-08",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "ComfyUI-Banzhang-All",
+      "url": "https://github.com/alinuo666/ComfyUI-Banzhang-All",
+      "version": "00cf410 (2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "rejected"
+    },
+    {
+      "name": "Vidu S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "version": "open-sourced 2026-12-07",
+      "date": "2026-12-07",
+      "verdict": "skipped (too big for 16 GB)"
+    },
+    {
+      "name": "HyperFlow H3 Flash",
+      "url": "https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash",
+      "version": "2026-11-04",
+      "date": "2026-11-04",
+      "verdict": "skipped (not new, outside window)"
+    },
+    {
+      "name": "SANA-Video 2.5",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "H3MD Character Sheet Designer (Qwen Image 2.1)",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "Steppe-H3-Video",
+      "url": "https://huggingface.co/TensorForger/Steppe-H3-Video",
+      "version": "2026-12-08 (259M 4step + base)",
+      "date": "2026-12-08",
+      "verdict": "clean (weights metadata only)"
+    },
+    {
+      "name": "ComfyUI-Steppe",
+      "url": "https://github.com/TensorForger/ComfyUI-Steppe",
+      "version": "1.4.1 (42e290d, 2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-Experiment",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "version": "61cc5c5 (2026-12-08)",
+      "date": "2026-12-08",
+      "verdict": "clean"
+    },
+    {
+      "name": "FreeVideo (H3 8GB app)",
+      "url": "",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (no repo link)"
+    },
+    {
+      "name": "Nemotron 3.5 Bolt E4B heretic / MiniCPM5-15B uncensored / Gemma 4 12B heretic / Ternary Bonsai 2.5 27B",
+      "url": "",
+      "version": "",
+      "date": "2026-12-08",
+      "verdict": "skipped (low value vs bake-off set)"
+    },
+    {
+      "name": "tela main (unreleased, post v0.5.18)",
+      "url": "https://github.com/sfumato-ai/tela/commits/main",
+      "version": "d329cc3 (2026-12-10): native RelayVSR + SeedVR2 upscalers (#238), res_2s sampler (#232)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "MiniMax-H3-Image pruned NVFP4/W4A8/INT8 (Comfy-Org)",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main/diffusion_models",
+      "version": "lastModified 2026-12-09",
+      "date": "2026-12-09",
+      "verdict": "clean (weights metadata only; safetensors)"
+    },
+    {
+      "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero)",
+      "url": "https://x.com/JagTheHero/status/2130785771959558431",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (needs ~20 GB VRAM, 24 GB card)"
+    },
+    {
+      "name": "x-half/voice-clone-tts",
+      "url": "https://x.com/onchainnotes_/status/2130993733399417149",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (hosted API, no local GPU)"
+    },
+    {
+      "name": "SANA-Video 2.5 INT4 ComfyUI (WolverBEan)",
+      "url": "https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (off-target)"
+    },
+    {
+      "name": "Ideogram 4.6 dev (open image model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "version": "",
+      "date": "2026-12-09",
+      "verdict": "skipped (image model, off-target)"
+    },
+    {
+      "name": "MiniMax-H3 MLX ComfyUI node (Apple Silicon)",
+      "url": "https://x.com/aiaicreate/status/2130832116439191948",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (Apple only)"
+    },
+    {
+      "name": "tela main (unreleased, post v0.5.19)",
+      "url": "https://github.com/sfumato-ai/tela/commits/main",
+      "version": "0b029ce (2026-12-11): native 3D-Conv latent upscaler + SelfLift (#259), ControlNet (#277), --dial (#287), RelayVSR x4 (#291)",
+      "date": "2026-12-11",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-PlagueKind-Nodes v1.7.4",
+      "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "version": "v1.7.4 (6f143cb, 2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-Mie-Tela",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.14.0 (46dd09d, 2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "ComfyUI-StrataRing",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.2 (03d7044, 2026-12-10)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-Experiment 0.1.1",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "version": "0.1.1 (a38ade0, 2026-12-10)",
+      "date": "2026-12-10",
+      "verdict": "clean"
+    },
+    {
+      "name": "ComfyUI-H3-Motion-Context 0.9.3",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "v0.9.3 (96cc4d7, 2026-12-10): Chain Upscale keeps model in RAM",
+      "date": "2026-12-10",
+      "verdict": "clean (diff: memory handling only, not re-reported)"
+    },
+    {
+      "name": "MiniMax H3 AnimateDiff LoRAs (kentskooking)",
+      "url": "https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
+      "version": "V2 768 (HF lastModified 2026-12-10); safetensors, MIT",
+      "date": "2026-12-10",
+      "verdict": "skipped (style/motion-effect LoRA, off-target)"
+    },
+    {
+      "name": "SenseNova-Realita",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "version": "a1441c2 (2026-12-11)",
+      "date": "2026-12-11",
+      "verdict": "skipped (single-GPU path needs a 32 GB card)"
+    },
+    {
+      "name": "ObjectAnchor (GenuX-Tech)",
+      "url": "https://github.com/GenuX-Tech/ObjectAnchor",
+      "version": "da6ad62 (2026-12-10)",
+      "date": "2026-12-11",
+      "verdict": "skipped (needs two 80 GB GPUs, research code)"
+    },
+    {
+      "name": "Basalt v0.7.3 (Blackwell LLM engine)",
+      "url": "https://x.com/RoUbin1868/status/2131292261497585776",
+      "version": "v0.7.3",
+      "date": "2026-12-11",
+      "verdict": "skipped (not audited; LLM runtime, low priority)"
+    },
+    {
+      "name": "Vidu S3 for ComfyUI (t8star)",
+      "url": "https://huggingface.co/t8star/Vidu-S3-Comfy",
+      "version": "",
+      "date": "2026-12-10",
+      "verdict": "skipped (Vidu S3 too big for 16 GB, see 2026-12-08)"
+    },
+    {
+      "name": "tela v0.5.20",
+      "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.20",
+      "version": "v0.5.20 (181e218, released 2026-12-12 7:42 AM ET); BSL-1.1; includes native latent upscaler, ControlNet-Union v2, RelayVSR x4, --dial, --ref :prompt",
+      "date": "2026-12-12",
+      "verdict": "clean",
+      "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "DopeRef (CCP6)",
+      "url": "https://huggingface.co/CCP6/DopeRef",
+      "version": "LoRA 3.95 GB + merged checkpoints (HF lastModified 2026-12-12); licence other (MiniMax-H3 terms)",
+      "date": "2026-12-12",
+      "verdict": "clean (weights metadata only; safetensors)",
+      "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "MTVEdit-H3 ComfyUI copy (Stableyogi) / lovartai MTVEdit-H3",
+      "url": "https://huggingface.co/Stableyogi/MTVEdit-H3-ComfyUI",
+      "version": "361 MB Ref2VA LoRA (copy created 2026-12-11)",
+      "date": "2026-12-12",
+      "verdict": "clean (weights metadata only; safetensors; lower priority)"
+    },
+    {
+      "name": "Spark-H3 (zechengtang)",
+      "url": "https://github.com/zechengtang/Spark-H3",
+      "version": "ComfyUI Spark-H3 v0.2.1 (b86a20a HEAD, release 2026-12-11 10:54 PM ET); Apache-2.0; wheels not CI-built; needs PyTorch CUDA 13.0+",
+      "date": "2026-12-12",
+      "verdict": "clean but phones home",
+      "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb, 3090 (sm86 wheel listed)"
+    },
+    {
+      "name": "ComfyUI-StrataRing v0.1.4",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.4 (fa694dc, 2026-12-12 6:51 AM ET): exact-size pinned RAM, starter workflows",
+      "date": "2026-12-12",
+      "verdict": "clean",
+      "tiers": "all six tiers (BF16 streaming)"
+    },
+    {
+      "name": "ComfyUI-DWD-UltraFrame v1.2.2",
+      "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
+      "version": "v1.2.2 / HEAD f3eab37 (2026-12-09): 56 s Extend workflow; 24 GB class",
+      "date": "2026-12-12",
+      "verdict": "clean but phones home",
+      "tiers": "5090, 5090-3090-96gb (24 GB class, NVFP4 text encoder)"
+    },
+    {
+      "name": "ComfyUI core v0.48.2 (tag)",
+      "url": "https://github.com/Comfy-Org/ComfyUI/tags",
+      "version": "tags v0.48.1 and v0.48.2 (2026-12-10); latest GitHub release still v0.48.0",
+      "date": "2026-12-12",
+      "verdict": "not audited (upstream core)"
+    },
+    {
+      "name": "SparkStreamer-H3 33B (alibabagroup)",
+      "url": "https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8",
+      "version": "2026-12-11",
+      "date": "2026-12-12",
+      "verdict": "skipped (needs a 32 GB card)"
+    },
+    {
+      "name": "fastforks node pack",
+      "url": "",
+      "version": "2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (frame interpolation / anime upscale, off-target)"
+    },
+    {
+      "name": "Qwen4-35B-A3B abliterated GGUF re-uploads (huihui_ai, Aikimi, ISTA-DASLab GSQ variants)",
+      "url": "",
+      "version": "2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (already on the seen list, no trusted source yet)"
+    },
+    {
+      "name": "Multi-GPU H3 engine (pavel_4_ai)",
+      "url": "",
+      "version": "2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (two 96 GB cards)"
+    },
+    {
+      "name": "ComfyUI-FITQ + MiniMax-H3-FITQ weights (IHaBiS)",
+      "url": "https://github.com/IHaBiS02/ComfyUI-FITQ",
+      "version": "69132c8 (2026-12-13); HF IHaBiS/MiniMax-H3-FITQ modified 2026-12-13",
+      "date": "2026-12-13",
+      "verdict": "clean",
+      "tiers": "4070tisuper, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "ComfyUI-QuantFunc + Minimax-H3-Quantfunc-4bit",
+      "url": "https://github.com/QuantFunc/ComfyUI-QuantFunc",
+      "version": "v0.0.21-engine-0.0.27 (2026-12-12)",
+      "date": "2026-12-12",
+      "verdict": "rejected (closed engine binary, key-gated INT4 metadata fetch)"
+    },
+    {
+      "name": "TTS-Audio-Suite v6.1.0 (TADA voice cloning)",
+      "url": "https://github.com/diodiogod/TTS-Audio-Suite",
+      "version": "6.1.0 (8ac86f8, 2026-12-12)",
+      "date": "2026-12-12",
+      "verdict": "rejected (for now)"
+    },
+    {
+      "name": "tela main (unreleased, post v0.5.20)",
+      "url": "https://github.com/sfumato-ai/tela",
+      "version": "5ace00d (2026-12-13): w4a8 spill fix, sm75 GEMM perf, docs",
+      "date": "2026-12-13",
+      "verdict": "no change (minor, not re-audited)"
+    },
+    {
+      "name": "ComfyUI core main (post v0.48.0)",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "version": "6fe8a34 (2026-12-13): avoid useless weight dequantization; SAM3 face fix",
+      "date": "2026-12-13",
+      "verdict": "not audited (upstream core)"
+    },
+    {
+      "name": "Ascend-H3 (aaaaxiaoxu / WillWu111)",
+      "url": "https://huggingface.co/aaaaxiaoxu/Ascend-H3",
+      "version": "HF created 2026-12-08",
+      "date": "2026-12-08",
+      "verdict": "skipped (H3 draft + LTX 2.5 refine; .pt pickle adapters; code targets Ascend NPU)"
+    },
+    {
+      "name": "h3-ncnn-vulkan (nihui)",
+      "url": "",
+      "version": "2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (Vulkan runtime, not CUDA; low priority)"
+    },
+    {
+      "name": "tela V100 fork (maestro_mu)",
+      "url": "",
+      "version": "2026-12-13",
+      "date": "2026-12-13",
+      "verdict": "skipped (V100 only, no link)"
+    },
+    {
+      "name": "pi2-Flow (1-2 step distillation paper)",
+      "url": "https://x.com/hagsaeng_bag/status/2131796229969293494",
+      "version": "2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (paper only, no H3 code or weights yet)"
+    },
+    {
+      "name": "DeepBeepMeep/MiniMax-H3 WanGP additions (DWD UltraFrame module, latent upscaler)",
+      "url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
+      "version": "HF modified 2026-12-12",
+      "date": "2026-12-12",
+      "verdict": "skipped (WanGP weights; DWD UltraFrame is 24 GB class, seen 2026-12-12)"
+    },
+    {
+      "name": "SenseNova-Realita (OpenSenseNova official code)",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "version": "a1441c2 (2026-12-11)",
+      "date": "2026-12-13",
+      "verdict": "clean (official repo code; LightX2V runtime and weights not inspected)",
+      "tiers": "5090, 5090-3090-96gb (single 32 GB card via LightX2V FP8 preset)"
+    },
+    {
+      "name": "Comfyui-SenseNova-Realita-T8 (T8mars)",
+      "url": "https://github.com/T8mars/Comfyui-SenseNova-Realita-T8",
+      "version": "v1.0.0 (99eea04, 2026-12-12)",
+      "date": "2026-12-13",
+      "verdict": "clean but phones home",
+      "tiers": "5090, 5090-3090-96gb, 3090 (GGUF Q4_0, untested on Ampere)"
+    },
+    {
+      "name": "LocAvatar (locraftapp)",
+      "url": "https://github.com/locraftapp/locavatar",
+      "version": "8cf5380 (2026-12-13)",
+      "date": "2026-12-13",
+      "verdict": "clean but phones home (optional user-set LLM endpoint)",
+      "tiers": "5090, 5090-3090-96gb (sm_89/sm_120 build targets only)"
+    },
+    {
+      "name": "gpu-unlock (Zagitta)",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "version": "2.0.0 (7eb51bc)",
+      "date": "2026-12-13",
+      "verdict": "rejected (root kernel module + firmware extraction)",
+      "tiers": "would apply to Ampere/Ada; not recommended"
+    },
+    {
+      "name": "ComfyUI-SparkStreamer node (AndreiB180) + SparkStreamer-H3-33B weights",
+      "url": "https://github.com/AndreiB180/ComfyUI-SparkStreamer",
+      "version": "353b302 (2026-12-05)",
+      "date": "2026-12-13",
+      "verdict": "skipped (needs 4-8x 80 GB GPUs; weights repo has pickle .pt files); node itself clean",
+      "tiers": "none"
+    },
+    {
+      "name": "Vidu S3 official code (shengshu-ai) - re-checked",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "version": "c03189a (2026-12-10)",
+      "date": "2026-12-13",
+      "verdict": "rejected for consumer tiers (4-8 GPUs, hosted DashScope key for Studio, licence excludes US/EU/UK/KR)",
+      "tiers": "none"
+    },
+    {
+      "name": "OpenUncensored Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "version": "2026-12-04",
+      "date": "2026-12-13",
+      "verdict": "clean (weights metadata only; GGUF only)",
+      "tiers": "5090, 5090-3090-96gb, 3090 (with RAM offload)"
+    },
+    {
+      "name": "AtomicChat Qwen4-35B-A3B-Uncensored-GGUF repo",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "version": "2026-12-11",
+      "date": "2026-12-13",
+      "verdict": "rejected (ships Python files next to weights)",
+      "tiers": "none"
+    },
+    {
+      "name": "ComfyUI-H3-ZeroDeg-Turbo (JagTheHero) - re-checked",
+      "url": "https://x.com/JagTheHero/status/2130785771959558431",
+      "version": "",
+      "date": "2026-12-13",
+      "verdict": "skipped (no repo found on GitHub search; 24 GB Ada guide)",
+      "tiers": "none"
+    },
+    {
+      "name": "HappyWan (Alibaba 45 s video)",
+      "url": "",
+      "version": "",
+      "date": "2026-12-13",
+      "verdict": "skipped (hosted service only, no weights seen)",
+      "tiers": "none"
+    },
+    {
+      "name": "LTX-2.5 uncensored re-uploads",
+      "url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+      "version": "2026-08",
+      "date": "2026-12-13",
+      "verdict": "skipped (months old, many mirrors, licence unknown)",
+      "tiers": "none"
+    },
+    {
+      "name": "Minimax-H3-Temporal-Latent-Upscaler node v2.0.0 (HyRo34) + MinimaxH3_Temporal_Upscaler4x weights (BobMcoy)",
+      "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "version": "240ba87",
+      "date": "2026-12-14",
+      "verdict": "clean",
+      "tiers": "all six"
+    },
+    {
+      "name": "geiru_context_suite v1.1.40 (roycho87)",
+      "url": "https://github.com/roycho87/geiru_context_suite",
+      "version": "1.1.40 / 58ebe78",
+      "date": "2026-12-14",
+      "verdict": "clean",
+      "tiers": "all six"
+    },
+    {
+      "name": "tela main (unreleased, f399522, post v0.5.20: --extend, --dub, ComfyUI pack, URL auto-download)",
+      "url": "https://github.com/sfumato-ai/tela",
+      "version": "f399522",
+      "date": "2026-12-14",
+      "verdict": "clean but phones home (downloads from huggingface.co / civitai.com only when a model flag is given a URL)",
+      "tiers": "all six"
+    },
+    {
+      "name": "LiteCa (samynhn)",
+      "url": "https://github.com/samynhn/LiteCa",
+      "version": "1dc8211",
+      "date": "2026-12-14",
+      "verdict": "skipped (ComfyUI node is FLUX-only; H3 via Diffusers research code)",
+      "tiers": "none"
+    },
+    {
+      "name": "Video face restoration workflow (sunbaolong_2001)",
+      "url": "https://x.com/sunbaolong_2001/status/2132311235647730068",
+      "version": "",
+      "date": "2026-12-14",
+      "verdict": "skipped (workflow video only, no repo)",
+      "tiers": "none"
+    },
+    {
+      "name": "ComfyUI-MiniMax-H3-Workflow (shared workflow files)",
+      "url": "https://x.com/Huahuazo/status/2132249708026540042",
+      "version": "",
+      "date": "2026-12-14",
+      "verdict": "skipped (stock T2V/I2V/FL2V workflows, nothing new)",
+      "tiers": "none"
+    },
+    {
+      "name": "tela v0.5.21",
+      "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.21",
+      "version": "v0.5.21 (fae3a5f, released 2026-12-14 11:36 AM ET); diff audit f399522..v0.5.21; BSL-1.1; CI-built",
+      "date": "2026-12-15",
+      "verdict": "clean but phones home (only when a model flag is given a URL; huggingface.co / civitai.com)",
+      "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.19.3",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.19.3 (e305161, 2026-12-15); diff audit from 0.14.0",
+      "date": "2026-12-15",
+      "verdict": "clean but phones home (github.com sfumato-ai/tela release download on install/update, SHA-256 pinned)",
+      "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "Loxi-Edit (Soul-AILab)",
+      "url": "https://github.com/Soul-AILab/Loxi-Edit",
+      "version": "94e91ee (2026-12-09); HF weights modified 2026-12-12; Apache-2.0",
+      "date": "2026-12-15",
+      "verdict": "clean",
+      "tiers": "4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "Natural Facial Motion LoRA (MiniMax-H3, Civitai 3076053)",
+      "url": "https://civitai.com/models/3076053/natural-facial-motion",
+      "version": "v1 (published 2026-12-08)",
+      "date": "2026-12-15",
+      "verdict": "clean (weights metadata only; safetensors)",
+      "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+    },
+    {
+      "name": "FrameAttention (sparse attention kernels)",
+      "url": "https://github.com/JusenD/FrameAttention",
+      "version": "045b949 / 0.2.3 (2026-12-14)",
+      "date": "2026-12-15",
+      "verdict": "skipped (code clean, but no licence, no calibration files, no Wan/H3/ComfyUI integration yet)",
+      "tiers": "none"
+    },
+    {
+      "name": "ComfyUI core v0.49.0",
+      "url": "https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.49.0",
+      "version": "v0.49.0 (2026-12-14)",
+      "date": "2026-12-15",
+      "verdict": "not audited (upstream core)",
+      "tiers": "none"
+    },
+    {
+      "name": "geiru_context_suite 1.1.41-1.1.43",
+      "url": "https://github.com/roycho87/geiru_context_suite",
+      "version": "a4a74cc (2026-12-15)",
+      "date": "2026-12-15",
+      "verdict": "no change (minor UI/combiner fixes, not re-audited)",
+      "tiers": "none"
+    },
+    {
+      "name": "akatz-ai MiniMax-H3 Character Swap LoRA (re-shared on X)",
+      "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
+      "version": "created 2026-09-25",
+      "date": "2026-12-15",
+      "verdict": "skipped (months old, not new)",
+      "tiers": "none"
+    },
+    {
+      "name": "chroma-h3 / H3 Image Heretic prompt enhancer",
+      "url": "",
+      "version": "",
+      "date": "2026-12-15",
+      "verdict": "skipped (image model / image prompt tool, off-target)",
+      "tiers": "none"
+    }
+  ]
 }
