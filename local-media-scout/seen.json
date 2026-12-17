@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:45:00-05:00",
+ "generated": "2026-12-17T08:45:00-05:00",
  "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
  "candidates": [
   {
@@ -937,6 +937,96 @@
    "date": "2026-12-16",
    "verdict": "other (warning only; uploader not named in the post; earlier GGUF checks read metadata but did not inspect chat_template text)",
    "tiers": ""
+  },
+  {
+   "name": "tela v0.5.23",
+   "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.23",
+   "version": "v0.5.23 (b834b2b, released 2026-12-16 10:08 AM ET); diff audit from v0.5.22; --spectral",
+   "date": "2026-12-16",
+   "verdict": "clean but phones home (unchanged: TAEH3 preview decoder and URL model flags; huggingface.co / civitai.com)",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "ComfyUI-Mie-Tela 0.22.0",
+   "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+   "version": "0.22.0 (1785c3e, 2026-12-17); diff from b742d37",
+   "date": "2026-12-17",
+   "verdict": "clean but phones home (SHA-256-pinned tela release from github.com; optional pinned FFmpeg download from github.com/FFmpeg-Builds)",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "ComfyUI_MiniMax_H3_Extender 3.2.1",
+   "url": "https://github.com/tritant/ComfyUI_MiniMax_H3_Extender",
+   "version": "3.2.1 (7e65c00, 2026-12-15)",
+   "date": "2026-12-15",
+   "verdict": "clean but phones home (face_yolov8m.pt pickle from huggingface.co/Bingsu/adetailer, RelayVSR weights from huggingface.co/Comfy-Org/RelayVSR)",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "comfyui-minimax-h3-pro v0.8.3",
+   "url": "https://github.com/bardisty/comfyui-minimax-h3-pro",
+   "version": "v0.8.3 (3eb3d16, 2026-12-16)",
+   "date": "2026-12-16",
+   "verdict": "clean but phones home (optional Anthropic API for prompt nodes; pinned text downloads). Fast Sampling node local",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "MiniMax-H3-Singularity v1.3 INT4/NVFP4 (sfumato-ai)",
+   "url": "https://huggingface.co/sfumato-ai/MiniMax-H3-Singularity",
+   "version": "v1.3 (HF created 2026-12-16 01:06 UTC)",
+   "date": "2026-12-15",
+   "verdict": "clean (weights metadata only; safetensors)",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "Silent-Acting-MiniMax-H3 LoRA (SOLRICKS)",
+   "url": "https://huggingface.co/SOLRICKS/Silent-Acting-MiniMax-H3",
+   "version": "v1 (HF created 2026-12-16)",
+   "date": "2026-12-16",
+   "verdict": "clean (weights metadata only; safetensors; gated)",
+   "tiers": "3090, 4070tisuper, 5070ti-4070tisuper-64gb, 5080-5070ti, 5090, 5090-3090-96gb"
+  },
+  {
+   "name": "ComfyUI-Tela (6xiaowu9)",
+   "url": "https://github.com/6xiaowu9/ComfyUI-Tela",
+   "version": "v0.7.0 (2026-12-16)",
+   "date": "2026-12-16",
+   "verdict": "skipped (no licence file; Mie-Tela covers the same tela 0.5.23 spectral option)"
+  },
+  {
+   "name": "Filmworkbench (Mithoslol)",
+   "url": "https://github.com/Mithoslol/Filmworkbench",
+   "version": "v0.4.0 (2026-12-16)",
+   "date": "2026-12-16",
+   "verdict": "skipped (planning front-end, low priority; not audited)"
+  },
+  {
+   "name": "HMNSFW MiniMax-H3 LoRA (Sentinel7 re-upload)",
+   "url": "https://huggingface.co/Sentinel7/h3",
+   "version": "2026-12-16",
+   "date": "2026-12-16",
+   "verdict": "skipped (adult-content LoRA re-upload of unclear origin and licence)"
+  },
+  {
+   "name": "H3-IMAGE-PE-HERETIC-NVFP4 (tuanlai001)",
+   "url": "https://huggingface.co/tuanlai001/H3-IMAGE-PE-HERETIC-NVFP4-COMFYUI",
+   "version": "2026-12",
+   "date": "2026-12-17",
+   "verdict": "skipped (image prompt expander, off-target; already covered by chroma-h3 skip)"
+  },
+  {
+   "name": "Kimi Linear 48B-A3B abliterated GGUF",
+   "url": "",
+   "version": "2026-12-17",
+   "date": "2026-12-17",
+   "verdict": "skipped (no direct repo link checked; low value vs bake-off set)"
+  },
+  {
+   "name": "CasualExo2Ego (first-person video from third-person clip)",
+   "url": "https://www.reddit.com/r/StableDiffusion/comments/1yikyur/",
+   "version": "2026-12-16",
+   "date": "2026-12-16",
+   "verdict": "skipped (off-target research demo)"
   }
  ]
 }
