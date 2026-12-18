@@ -1,18 +1,16 @@
-# Audit: Minimax-H3-Temporal-Latent-Upscaler node pack + BobMcoy/MinimaxH3_Temporal_Upscaler4x weights (2026-12-14)
+# Audit: HyRo34/Minimax-H3-Temporal-Latent-Upscaler (2026-12-18 update)
 
-Static audit only: code was read on an isolated box, never run, built or installed. A static audit is not a guarantee.
+Static diff audit on an isolated box (code read, never executed). **A static audit is not a guarantee.**
 
-- Node repo: https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler (HEAD 240ba87, 2026-12-14 2:35 AM ET; README says v2.0.0)
-- Weights: https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x (created 2026-12-08 4:06 PM ET, updated 2026-12-14 2:40 AM ET), fine-tuned from George0667/MiniMax_Temporal_Upscaler
-- Licence: node code MIT (LICENSES/LBH-MIT.txt, adapted from LBH-123-AI's H3 latent upscaler); weights CC-BY-NC-4.0 (non-commercial).
-- Repo age / author: node repo first commit 2026-11-20 (about 3 weeks old), 9 commits, one maintainer (HyRo34). Weights repo has 4 commits by one uploader. Young, single-maintainer projects.
-- Release binaries: none. Pure Python node pack, no compiled code.
+- **Repo:** https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler (HEAD `115f43b`, 2026-12-17 3:56 PM ET)
+- **Diff range:** `240ba87..115f43b` (15 commits)
+- **Licence:** `LICENSES/LBH-MIT.txt` (MIT notice for adapted LBH upscaler; no separate top-level LICENSE file for wrapper)
+- **Repo age / author:** created 2026-11-21, 50 stars
+- **Release binaries:** none (pure Python ComfyUI node pack)
 
 ## Findings
-- Network: none. No requests/urllib/httpx/aiohttp/socket, no hardcoded URLs or IPs (only the repo link in pyproject.toml), no telemetry.
-- Hidden downloads: none. Weights must be placed by hand in models/h3_temporal_models/ (and the optional LBH spatial upscaler in models/latent_upscale_models/).
-- Install-time: pyproject.toml with a single dependency (safetensors), no build hooks, no setup.py, no install.py.
-- eval/exec/base64/subprocess/pickle: none (only torch .eval() on the model).
-- Weights: two .safetensors files (V1 and V2, about 659 MB each, bf16). No .pt/.ckpt/.bin pickle files. Safetensors headers not inspected beyond the published metadata.
+- **Changes:** Adds native Pass-3 OpenRegenerate-IC + temporal upscale workflow (`04_MiniMax_H3_Temporal_OpenRegenerate_IC.json`), native TaoMate-RefVSR spatial upsampler loader up to `4.0x` `spatial_scale` with area-aware tiling and `taomate_2step` schedule, Pass-1 dense quality guard, Pass-3 HD I2V/FL2V/Ref2V re-encoding, 1st-order forecasting cache, BF16 per-pass Bypass LoRA, and 8 GB–16 GB VRAM out-of-memory guards.
+- **Network / install / code safety:** Zero network calls, zero auto-downloads, zero `subprocess`/`os.system`, zero `eval`/`exec`/base64, zero pickle loads. Single dependency in `requirements.txt` and `pyproject.toml`: `safetensors`.
 
 ## Verdict: clean
+Pre-place the `safetensors` upscaler/LoRA weights locally and start ComfyUI offline with `unshare -rn` or `firejail --net=none`.
