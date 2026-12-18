@@ -1,55 +1,55 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
       "name": "exllamav3",
       "url": "https://github.com/turboderp-org/exllamav3",
       "version": "v1.7.4 still latest (2026-12-13); no commits in window",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "verdict": "not audited (upstream core); quiet"
     },
     {
       "name": "tabbyAPI",
       "url": "https://github.com/theroyallab/tabbyAPI",
       "version": "no commits in window",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "verdict": "not audited (upstream core); quiet"
     },
     {
       "name": "llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "version": "v1.2.0 stable (2026-12-16 5:52 AM ET), builds to b13372; MoE cache work #33473 #33963 #34805, server disk cache #32303, service mode",
-      "date": "2026-12-17",
-      "verdict": "not audited (upstream core); builds b13373-b13415 MoE cache follow-ups, no install/dependency changes"
+      "version": "b13435 pre-release (2026-12-17 2:03 PM ET); main post-8142a9c adds NemoChonk #35028, MTP #35052, --moe-cache-fit #34318, CUDA small-k MMVQ #33019",
+      "date": "2026-12-18",
+      "verdict": "not audited (upstream core); notable NemoChonk + MoE cache + CUDA MMVQ updates, no install/dependency changes"
     },
     {
       "name": "ik_llama.cpp",
       "url": "https://github.com/ikawrakow/ik_llama.cpp",
-      "version": "HEAD 2026-12-16: Qwen4 indexer top_k CUDA #3177, QSA-FA CPU #3187, NT quants split mode #3167",
-      "date": "2026-12-17",
+      "version": "HEAD 2026-12-18: CUDA Pascal FA #2991/#3213, MoE LoRA routing speed #3212, OOM recovery #3191",
+      "date": "2026-12-18",
       "verdict": "not audited (upstream core); small commits"
     },
     {
       "name": "vllm",
       "url": "https://github.com/vllm-project/vllm",
-      "version": "v0.35.0 still latest; unreleased GPTQ MoE Marlin repack perf #68819, Kimi-K3 tool fixes",
-      "date": "2026-12-17",
+      "version": "v0.35.0 still latest; unreleased Rust frontend, DeepSeek V4/V4.1 renderer, MiniMax-M3 swiglu fix",
+      "date": "2026-12-18",
       "verdict": "not audited (upstream core); quiet, no release"
     },
     {
       "name": "ollama",
       "url": "https://github.com/ollama/ollama",
-      "version": "v0.40.23-rc2 tag created 2026-12-16 1:11 AM ET, same changelog as rc0; stable still v0.40.22",
-      "date": "2026-12-17",
-      "verdict": "not audited (upstream core); quiet, no new tag"
+      "version": "v0.40.24 stable (2026-12-17 5:05 PM ET): molmoweb2, Clef 2 Linux/Windows, Qwen tool-call fix #20597; main bumped llama.cpp to b13448 (#20648)",
+      "date": "2026-12-18",
+      "verdict": "not audited (upstream core); stable release"
     },
     {
       "name": "sglang",
       "url": "https://github.com/sgl-project/sglang",
-      "version": "v1.0.0 still latest; cookbook NVFP4 Qwen4 checkpoint #58546, GGUF draft checkpoints #45229",
-      "date": "2026-12-17",
-      "verdict": "not audited (upstream core); quiet"
+      "version": "v1.0.0 still latest; unreleased Hopper/SM107 Ergo, DeepSeek-V4.1 VLM, AMD commits",
+      "date": "2026-12-18",
+      "verdict": "not audited (upstream core); quiet, no release"
     },
     {
       "name": "Qwen4-35B-A3B",
@@ -82,9 +82,9 @@
     {
       "name": "basalt",
       "url": "https://github.com/jesdga95/basalt",
-      "version": "v0.8.0 (2026-12-15 12:17 PM ET, bb70ebe); re-audited diff from 10a5f1b; v0.8.0-test.vmm1/2 pre-releases skipped",
-      "date": "2026-12-17",
-      "verdict": "clean but phones home (unchanged; only a Windows test pre-release v0.8.0-test.vmm3 in window, skipped)"
+      "version": "v0.8.0-test.vmm3 still latest; unreleased Qwen4 expert-cache #3076, Linux CPU L3 affinity #2094/#3007, DFlash 2 NVFP4 #2981",
+      "date": "2026-12-18",
+      "verdict": "clean (audits/basalt); no new release"
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -306,8 +306,8 @@
     {
       "name": "RedHatAI/Ergo-NVFP4",
       "url": "https://huggingface.co/RedHatAI/Ergo-NVFP4",
-      "version": "created 2026-12-14; several hundred GB; licence other",
-      "date": "2026-12-15",
+      "version": "2026-12-18; 33 shards (~650+ GB)",
+      "date": "2026-12-18",
       "verdict": "skipped (server-class size)"
     },
     {
@@ -406,6 +406,76 @@
       "verdict": "skipped (not new; small community distill)",
       "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
       "date": "2026-12-17"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "version": "Preview (2026-12-17); ggml-org MXFP4 59.90 GB / IQ2_M 37.04 GB; unsloth UD-Q4_K_XL 53.38 GB / UD-Q8_K_XL 58.02 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (upstream Mistral + NVIDIA, ggml-org/Unsloth GGUFs); recommended on 5090-3090-96gb and 5070ti-4070tisuper-64gb; exceeds single-card VRAM on 5090/3090/5080-5070ti/4070tisuper"
+    },
+    {
+      "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "version": "Preview (2026-12-17); ggml-org MXFP4 255.12 GB / IQ2_M 157.71 GB",
+      "date": "2026-12-18",
+      "verdict": "skipped (beyond all six tiers' combined memory, even IQ2_M > 152 GB)"
+    },
+    {
+      "name": "bartowski/ManniX-ITA_Qwen4-27B-A3B-Coder-GGUF",
+      "url": "https://huggingface.co/bartowski/ManniX-ITA_Qwen4-27B-A3B-Coder-GGUF",
+      "version": "imatrix GGUF (2026-12-17); IQ1_M 19.71 GB, IQ2_XS 20.90 GB, IQ3_M 25.97 GB, IQ4_XS 27.39 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (bartowski GGUF + Apache-2.0 safetensors base); fits 5070ti-4070tisuper-64gb, 5090, and tight on 3090; exceeds 16 GB tiers"
+    },
+    {
+      "name": "Xylolabs/hydra-1-flash-GGUF",
+      "url": "https://huggingface.co/Xylolabs/hydra-1-flash-GGUF",
+      "version": "MIT GGUFs (2026-12-17); IQ2_XXS 99.55 GB, Q2_K_XL 106.43 GB, IQ3_XXS 118.06 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (community GGUF weights only, no scripts); fits 5090-3090-96gb via MoE offload; exceeds all other tiers"
+    },
+    {
+      "name": "RedHatAI/ZAYA1.5-8B-Diffusion-NVFP4 and FP8-BLOCK",
+      "url": "https://huggingface.co/RedHatAI/ZAYA1.5-8B-Diffusion-NVFP4",
+      "version": "2026-12-17; NVFP4 5.90 GB (Blackwell), FP8-BLOCK 9.42 GB (Ada/Blackwell)",
+      "date": "2026-12-18",
+      "verdict": "not audited (RedHatAI compressed-tensors/safetensors for vLLM); NVFP4 fits Blackwell tiers, FP8-BLOCK fits 4070tisuper, skipped on 3090"
+    },
+    {
+      "name": "huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "version": "2026-12-18; Q4_K_M 39.02 GB, Q8_0 59.99 GB",
+      "date": "2026-12-18",
+      "verdict": "skipped (unverified abliterated merge; Heretic v3 stays the pick)"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B uncensored community builds (aimlapi, WaveCut)",
+      "url": "https://huggingface.co/aimlapi/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+      "version": "2026-12-18",
+      "date": "2026-12-18",
+      "verdict": "skipped (day-one unverified uncensored builds; wait for quality checks)"
+    },
+    {
+      "name": "ibm-granite/granite-switch-4.1-30b and 8b / LiquidAI LFM3",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b",
+      "version": "2026-12-17/18 metadata updates",
+      "date": "2026-12-18",
+      "verdict": "skipped (not new releases; metadata/card updates only)"
+    },
+    {
+      "name": "google/embeddinggemma-biomed",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "version": "2026-12-17",
+      "date": "2026-12-18",
+      "verdict": "skipped (biomedical embedding model, not chat LLM)"
+    },
+    {
+      "name": "purrject maya v1.2.24",
+      "url": "https://x.com/0xironyAditya/status/2133887021689328021",
+      "version": "v1.2.24 (mentioned on X 2026-12-18)",
+      "date": "2026-12-18",
+      "verdict": "skipped (no public GitHub repository found to audit)"
     }
   ]
 }
