@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
       "name": "exllamav3",
       "url": "https://github.com/turboderp-org/exllamav3",
-      "version": "v1.7.4 still latest (2026-12-13); no commits in window",
-      "date": "2026-12-18",
+      "version": "v1.7.4 still latest (2026-12-13); zero commits in window",
+      "date": "2026-12-19",
       "verdict": "not audited (upstream core); quiet"
     },
     {
       "name": "tabbyAPI",
       "url": "https://github.com/theroyallab/tabbyAPI",
-      "version": "no commits in window",
-      "date": "2026-12-18",
+      "version": "one config doc commit (993867f); no release",
+      "date": "2026-12-19",
       "verdict": "not audited (upstream core); quiet"
     },
     {
       "name": "llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "version": "b13435 pre-release (2026-12-17 2:03 PM ET); main post-8142a9c adds NemoChonk #35028, MTP #35052, --moe-cache-fit #34318, CUDA small-k MMVQ #33019",
-      "date": "2026-12-18",
-      "verdict": "not audited (upstream core); notable NemoChonk + MoE cache + CUDA MMVQ updates, no install/dependency changes"
+      "version": "b13509 pre-release (2026-12-19 7:38 AM ET): Muse Glimmer 1.5 mtmd/vision/video (#35153/#35170/#35195), CUDA few-row MMQ for MXFP4 (#34768), CUDA TQ1_0/TQ2_0 (#31512), moe-cache pin fix (#34577), KV preemption (#33562), FA-disabled KV fix (#26460)",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream core); notable Muse Glimmer 1.5 + CUDA MXFP4 MMQ + MoE cache updates, no install/dependency changes"
     },
     {
       "name": "ik_llama.cpp",
       "url": "https://github.com/ikawrakow/ik_llama.cpp",
-      "version": "HEAD 2026-12-18: CUDA Pascal FA #2991/#3213, MoE LoRA routing speed #3212, OOM recovery #3191",
-      "date": "2026-12-18",
-      "verdict": "not audited (upstream core); small commits"
+      "version": "HEAD bd8c4cd (2026-12-19 6:28 AM ET): Mistral 5 Nano (NemoChonk) support (#3229), CPU parallel ReLU/SQR (#3233), faster CUDA builds (#3223)",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream core); notable NemoChonk support"
     },
     {
       "name": "vllm",
       "url": "https://github.com/vllm-project/vllm",
-      "version": "v0.35.0 still latest; unreleased Rust frontend, DeepSeek V4/V4.1 renderer, MiniMax-M3 swiglu fix",
-      "date": "2026-12-18",
+      "version": "v0.35.0 still latest; upstream commits add PrimeIntellect/INTELLECT-4 recipe (#75484) and Cloudflare/clef-2 (#74504)",
+      "date": "2026-12-19",
       "verdict": "not audited (upstream core); quiet, no release"
     },
     {
       "name": "ollama",
       "url": "https://github.com/ollama/ollama",
-      "version": "v0.40.24 stable (2026-12-17 5:05 PM ET): molmoweb2, Clef 2 Linux/Windows, Qwen tool-call fix #20597; main bumped llama.cpp to b13448 (#20648)",
-      "date": "2026-12-18",
-      "verdict": "not audited (upstream core); stable release"
+      "version": "v0.40.25-rc0 pre-release (2026-12-19 4:09 AM ET): muse-glimmer-1.5 (#20680), llama.cpp b13494 (#20676), headless Linux signin fix (#20662)",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream core); pre-release with Muse Glimmer 1.5"
     },
     {
       "name": "sglang",
       "url": "https://github.com/sgl-project/sglang",
-      "version": "v1.0.0 still latest; unreleased Hopper/SM107 Ergo, DeepSeek-V4.1 VLM, AMD commits",
-      "date": "2026-12-18",
+      "version": "v1.0.0 still latest; CUDA graph and NPU/AMD hicache fixes",
+      "date": "2026-12-19",
       "verdict": "not audited (upstream core); quiet, no release"
     },
     {
@@ -82,9 +82,9 @@
     {
       "name": "basalt",
       "url": "https://github.com/jesdga95/basalt",
-      "version": "v0.8.0-test.vmm3 still latest; unreleased Qwen4 expert-cache #3076, Linux CPU L3 affinity #2094/#3007, DFlash 2 NVFP4 #2981",
-      "date": "2026-12-18",
-      "verdict": "clean (audits/basalt); no new release"
+      "version": "no new release; jesdga/Muse-Glimmer-1.5-Basalt HF repo appeared 2026-12-19",
+      "date": "2026-12-19",
+      "verdict": "clean (audits/basalt); quiet on engine release"
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -476,6 +476,55 @@
       "version": "v1.2.24 (mentioned on X 2026-12-18)",
       "date": "2026-12-18",
       "verdict": "skipped (no public GitHub repository found to audit)"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "version": "29.6B dense multimodal (Apache-2.0); official INT4-Q4_K GGUF (15.69 GB), NVFP4 (17.40 GB), DFlash-2 drafter (1.57-1.88 GB), plus unsloth/ggml-org GGUFs",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream Meta Superintelligence Labs + ggml-org/unsloth weights-only); recommended across all six tiers (NVFP4 on Blackwell tiers, Q5_K_XL/Q6_K_XL/Q8_0 on 32-56 GB, INT4-Q4_K on 3090, UD-Q3_K_XL/UD-IQ3_M on 16 GB)"
+    },
+    {
+      "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "version": "31.6B total / 3B active nemotron_h MoE (OpenMDW-1.1); community GGUFs by Jpluethe (18.90 GB Q4_0-experts-Q8_0, 24.52 GB Q4_K_M)",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream NVIDIA safetensors + weights-only community GGUF); recommended full-VRAM on 3090/5090/dual-GPU tiers and via MoE CPU offload on 16 GB tiers"
+    },
+    {
+      "name": "tetherto/qvac-grid",
+      "url": "https://github.com/tetherto/qvac-grid",
+      "version": "initial open-source release (2026-12-18, Apache-2.0)",
+      "date": "2026-12-19",
+      "verdict": "skipped (datacenter 4-8x H100/B300 target, not 16-56 GB workstation GPUs)"
+    },
+    {
+      "name": "PrimeIntellect/INTELLECT-4",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "version": "284B total params, 296 GB FP8 safetensors (2026-12-18); no GGUF yet",
+      "date": "2026-12-19",
+      "verdict": "skipped (exceeds all six tiers' combined memory; watch for 2-3-bit GGUFs)"
+    },
+    {
+      "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "version": "20.4B dense Qwen3 point-in-time Dec 31, 1999 model (Apache-2.0); ngxson GGUF 2026-12-18",
+      "date": "2026-12-19",
+      "verdict": "skipped (specialized historical forecasting niche, not general coding/chat)"
+    },
+    {
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "version": "day-one refusal-direction edit + rank-1 LoRA GGUF (2026-12-18, Apache-2.0, weights-only)",
+      "date": "2026-12-19",
+      "verdict": "skipped (day-one experimental uncensored build; watch for coding/coherence checks)"
+    },
+    {
+      "name": "burn-gguf",
+      "url": "https://x.com/fuzziphy/status/2134005872645009691",
+      "version": "X benchmark post (2026-12-18)",
+      "date": "2026-12-19",
+      "verdict": "skipped (early single-author X post without tagged release or repo link)"
     }
   ]
 }
