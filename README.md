@@ -16,7 +16,7 @@ Inside both `local-media-scout/` and `local-model-scout/`, every rig has its own
 | Path | Target Hardware | Notes |
 | --- | --- | --- |
 | `variants/5070ti-4070tisuper-64gb/reports/SWEEP-YYYY-MM-DD.md` | **RTX 5070 Ti (16 GB Blackwell) + RTX 4070 Ti SUPER (16 GB Ada)** = 32 GB VRAM, 64 GB DDR4 | Dual 16 GB cards, mixed Blackwell + Ada. |
-| `variants/5090-3090-192gb/reports/SWEEP-YYYY-MM-DD.md` | **RTX 5090 (32 GB Blackwell) + RTX 3090 (24 GB Ampere)** = 56 GB VRAM, 192 GB DDR5, high-end Ryzen | Multi-GPU high-VRAM + large MoE RAM-offload tier. |
+| `variants/5090-3090-96gb/reports/SWEEP-YYYY-MM-DD.md` | **RTX 5090 (32 GB Blackwell) + RTX 3090 (24 GB Ampere)** = 56 GB VRAM, 96 GB DDR5, high-end Ryzen | Multi-GPU high-VRAM + large MoE RAM-offload tier. |
 | `variants/5090/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 5090** (32 GB VRAM, Blackwell `sm_120`, NVFP4) | Single-card 32 GB Blackwell tier. |
 | `variants/5080-5070ti/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 5080 or single RTX 5070 Ti** (16 GB VRAM, Blackwell `sm_120`, NVFP4) | Single-card 16 GB Blackwell tier (same fit; 5080 is faster). |
 | `variants/4070tisuper/reports/SWEEP-YYYY-MM-DD.md` | **Single RTX 4070 Ti SUPER** (16 GB VRAM, Ada `sm_89`) | Single-card 16 GB Ada tier (FP8 yes, no NVFP4). |

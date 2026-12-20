@@ -1,237 +1,614 @@
 {
- "generated": "2026-12-13T13:20:00-05:00",
- "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
- "candidates": [
-  {
-   "name": "exllamav3",
-   "url": "https://github.com/turboderp-org/exllamav3",
-   "version": "v1.7.4 (release 2026-12-13 7:32 AM ET); v1.7.3 2026-12-12; v1.7.2 2026-12-09",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "tabbyAPI",
-   "url": "https://github.com/theroyallab/tabbyAPI",
-   "version": "HEAD 266dd26 (2026-12-13); no tagged releases",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "llama.cpp",
-   "url": "https://github.com/ggml-org/llama.cpp",
-   "version": "b13171 (2026-12-11); main has qwen4exp multi-GPU fix #34461 (2026-12-12)",
-   "date": "2026-12-12",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "ik_llama.cpp",
-   "url": "https://github.com/ikawrakow/ik_llama.cpp",
-   "version": "HEAD bc40f75 (2026-12-13): Qwen4 -mtprot, qwen4exp CUDA kernels",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core)"
-  },
-  {
-   "name": "vllm",
-   "url": "https://github.com/vllm-project/vllm",
-   "version": "v0.35.0 (2026-12-08)",
-   "date": "2026-12-08",
-   "verdict": "not audited (upstream core); quiet since last release"
-  },
-  {
-   "name": "ollama",
-   "url": "https://github.com/ollama/ollama",
-   "version": "v0.40.22 (2026-12-05)",
-   "date": "2026-12-05",
-   "verdict": "not audited (upstream core); quiet, newest notes Apple-only"
-  },
-  {
-   "name": "sglang",
-   "url": "https://github.com/sgl-project/sglang",
-   "version": "v1.0.0 (2026-12-04); Paged Experts for one 16 GB GPU + 62 GB RAM",
-   "date": "2026-12-04",
-   "verdict": "not audited (upstream core); worth a trial after disk upgrade"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "version": "released 2026-12-03, MTP update 2026-12-07; Apache-2.0",
-   "date": "2026-12-03",
-   "verdict": "clean (official safetensors, no pickle)"
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-   "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-   "version": "updated 2026-12-11; UD-Q4_K_XL 36.2 GB total; Apache-2.0",
-   "date": "2026-12-11",
-   "verdict": "clean"
-  },
-  {
-   "name": "Qwen4-35B-A3B-EXL3-v2-16GB",
-   "url": "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-v2-16GB",
-   "version": "created 2026-12-09; 12.03 GiB GPU + 9.84 GiB RAM table; Apache-2.0",
-   "date": "2026-12-09",
-   "verdict": "clean"
-  },
-  {
-   "name": "Qwen4-35B-A3B-Ora-GGUF",
-   "url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-   "version": "created 2026-12-09; 2.6 bpw 11.9 GB, 3.5 bpw 15.5 GB (+11.5 GB table); Apache-2.0",
-   "date": "2026-12-09",
-   "verdict": "clean"
-  },
-  {
-   "name": "basalt",
-   "url": "https://github.com/jesdga95/basalt",
-   "version": "v0.7.3 (2026-12-10 8:54 PM ET); HEAD 10a5f1b (2026-12-13); MIT; Blackwell-only main card",
-   "date": "2026-12-13",
-   "verdict": "clean"
-  },
-  {
-   "name": "Nanbeige4.3-3B",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "version": "created 2026-12-08; GGUF Q4_K_M 2.8 GB; Apache-2.0",
-   "date": "2026-12-09",
-   "verdict": "clean"
-  },
-  {
-   "name": "localdyno",
-   "url": "https://github.com/ZReich/localdyno",
-   "version": "HEAD 8781154 (2026-12-13); licence text unclear",
-   "date": "2026-12-13",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "MiniCPM5-15B-A2.5B",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-   "version": "released 2026-11-18; Q4_K_M 9.1 GB; Apache-2.0",
-   "date": "2026-11-18",
-   "verdict": "skipped (not new; known good, GGUF-only repo clean)"
-  },
-  {
-   "name": "Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "version": "released 2026-11-17; IQ4_NL GGUF 17.6 GB; Apache-2.0",
-   "date": "2026-11-17",
-   "verdict": "skipped (not new; fits dual 32 GB split)"
-  },
-  {
-   "name": "Magnitude 0.3.20",
-   "url": "",
-   "version": "X claim 2026-12-11 (710 tok/s Qwen4 on a 32 GB flagship GPU)",
-   "date": "2026-12-11",
-   "verdict": "skipped (no repo or link found; numbers unverifiable)"
-  },
-  {
-   "name": "Strata v0.2.29 + DFlash2",
-   "url": "",
-   "version": "X claim 2026-12-10",
-   "date": "2026-12-10",
-   "verdict": "skipped (no repo or link found)"
-  },
-  {
-   "name": "DeepSeek-V4.1-Flash 41 tok/s on 24 GB card engine",
-   "url": "https://x.com/Forhanvv/status/2131992334044926343",
-   "version": "X claim 2026-12-13",
-   "date": "2026-12-13",
-   "verdict": "skipped (no repo or link; 300 GB class model)"
-  },
-  {
-   "name": "Muse Glimmer 30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-   "version": "weights dated 2026-08",
-   "date": "2026-08-09",
-   "verdict": "skipped (repost of an old release)"
-  },
-  {
-   "name": "Community Qwen4 variants (Swift, Unbound, DACAN, WarpBit 1-bit, merged builds)",
-   "url": "",
-   "version": "many created 2026-12-12 to 12-13",
-   "date": "2026-12-13",
-   "verdict": "skipped (unproven; not evaluated)"
-  },
-  {
-   "name": "TRACE Act / download-before-ban posts",
-   "url": "",
-   "version": "X chatter 2026-12-10 to 12-13",
-   "date": "2026-12-13",
-   "verdict": "skipped (unverified claims; no primary source found)"
-  },
-  {
-   "name": "gala-6-vllm",
-   "url": "https://github.com/INTERPRETIC/gala-6-vllm",
-   "version": "HEAD 7ed746a (2026-12-11); Apache-2.0; RTX 5090 (sm_120) and RTX 3090 (sm_86) patch sets; variants: 5090, 5090-3090-192gb",
-   "date": "2026-12-13",
-   "verdict": "clean (5090 path); 3090 path depends on unaudited HyperInkling SM86 vLLM build"
-  },
-  {
-   "name": "GALA-6 weights (NVFP4 19.7 GB, W4A16-GPTQ 17.4 GB)",
-   "url": "https://huggingface.co/InterpreticAI/GALA-6-NVFP4",
-   "version": "created 2026-12-10; Apache-2.0; safetensors only",
-   "date": "2026-12-13",
-   "verdict": "clean"
-  },
-  {
-   "name": "magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "version": "HEAD 61035d0 (2026-12-12); Apache-2.0; repo found this sweep (earlier entry 'Magnitude 0.3.20' had no link); single-GPU only per docs",
-   "date": "2026-12-13",
-   "verdict": "clean but phones home"
-  },
-  {
-   "name": "vLLM PR #73459 (NVFP4 KV on SM80/SM86)",
-   "url": "https://github.com/vllm-project/vllm/pull/73459",
-   "version": "merged 2026-12-10 9:53 PM ET; main only, not in v0.35.0; variants: 3090, 5090-3090-192gb",
-   "date": "2026-12-13",
-   "verdict": "not audited (upstream core); watch item"
-  },
-  {
-   "name": "Qwen3.8-Flash-Next",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-   "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-192gb",
-   "date": "2026-12-13",
-   "verdict": "not audited (official/large-vendor quants); fits 56 GB VRAM + 192 GB DDR5"
-  },
-  {
-   "name": "GLM-5.3-Flash",
-   "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-   "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-192gb",
-   "date": "2026-12-13",
-   "verdict": "not audited (vendor/Unsloth quants); fits 248 GB with modest context"
-  },
-  {
-   "name": "DeepSeek-V4.1-Flash-1017",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "version": "510.3 GB, MIT; only one-person GGUF uploads found",
-   "date": "2026-12-13",
-   "verdict": "skipped (too big for 248 GB at usable precision; no vetted GGUF)"
-  },
-  {
-   "name": "Qwen3.8-27B",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "version": "created 2026-08-05; Apache-2.0; Unsloth GGUF UD-Q6_K_XL 25.3 GB, Q8_0 29.0 GB",
-   "date": "2026-12-13",
-   "verdict": "not audited (official/Unsloth quants); dense fallback for 5090, 3090, 5080"
-  },
-  {
-   "name": "Qwen3.8-Flash-Next-heretic-Magma-GGUF",
-   "url": "https://huggingface.co/darrellbest/Qwen3.8-Flash-Next-heretic-Magma-GGUF",
-   "version": "created 2026-12-09; ships .npy files",
-   "date": "2026-12-13",
-   "verdict": "skipped (unproven; .npy can carry pickles)"
-  },
-  {
-   "name": "Inkling-2-Small / Kimi K3.1-Pro / Amazon Ergo",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-   "version": "Inkling-2-Small 393.5 GB; Ergo ~626 GB MXFP4",
-   "date": "2026-12-13",
-   "verdict": "skipped (server-class size)"
-  },
-  {
-   "name": "Rust Qwen4 NVFP4 engine, ESE, L0xRE, Splash",
-   "url": "",
-   "version": "X claims 2026-12-10 to 12-13",
-   "date": "2026-12-13",
-   "verdict": "skipped (no audited repo; DGX Spark or 10 GB-card targets)"
-  }
- ]
+  "generated": "2026-12-20",
+  "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
+  "candidates": [
+    {
+      "name": "exllamav3",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "version": "v1.7.5 (2026-12-19 6:00 PM ET): NemoChonkForConditionalGeneration, SoloSpec drafts, sysmem K/V offload for sparse-MLA, LoRA fix, DFlash2 fixes",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); notable stable release"
+    },
+    {
+      "name": "tabbyAPI",
+      "url": "https://github.com/theroyallab/tabbyAPI",
+      "version": "commits d6c644d/6c24cb5 (2026-12-19/20): exllamav3 dep bump + Muse Glimmer commentary parser",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); minor compatibility update"
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "version": "b13546 pre-release (2026-12-20 7:40 AM ET): CUDA Q2_K/Q3_K MMQ MMA upcast-to-Q8_0 (#35103/#35144), CUDA MMA FA Q-head grouping (#33995), CUDA rms_norm_f32 launch_bounds (#34667), DFlash draft device check (#35226), NemoChonk recurrent rollback (#35206)",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); notable CUDA quant/FA updates, no install/dependency changes"
+    },
+    {
+      "name": "ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "version": "HEAD a053ff8 (2026-12-20 5:04 AM ET): Muse Glimmer 1.5 text chat (#3235), server RAM prompt cache hotswap fix (#3231)",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); notable Muse Glimmer 1.5 support"
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "version": "v0.35.0 still latest; upstream git adds SM12x Humming over Marlin for int4 g128 (#65676) & NVFP4 W4A16 on SM121 (#70823), hybrid Mamba KV offload preemption (#75456)",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); notable SM12x & Mamba KV commits, no release"
+    },
+    {
+      "name": "ollama",
+      "url": "https://github.com/ollama/ollama",
+      "version": "v0.40.25 stable (promoted from rc0): muse-glimmer-1.5, llama.cpp b13494, headless Linux signin fix",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); stable release"
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "version": "v1.0.0 still latest; upstream git adds SM120 FA4 relative bias with ldmatrix (#55118)",
+      "date": "2026-12-20",
+      "verdict": "not audited (upstream core); SM120 FA4 commit, no release"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "version": "released 2026-12-03, MTP update 2026-12-07; Apache-2.0",
+      "date": "2026-12-03",
+      "verdict": "clean (official safetensors, no pickle)"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "version": "updated 2026-12-11; UD-Q4_K_XL 36.2 GB total; Apache-2.0",
+      "date": "2026-12-11",
+      "verdict": "clean"
+    },
+    {
+      "name": "Qwen4-35B-A3B-EXL3-v2-16GB",
+      "url": "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-v2-16GB",
+      "version": "created 2026-12-09; 12.03 GiB GPU + 9.84 GiB RAM table; Apache-2.0",
+      "date": "2026-12-09",
+      "verdict": "clean"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Ora-GGUF",
+      "url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+      "version": "created 2026-12-09; 2.6 bpw 11.9 GB, 3.5 bpw 15.5 GB (+11.5 GB table); Apache-2.0",
+      "date": "2026-12-09",
+      "verdict": "clean"
+    },
+    {
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "version": "no new release; jesdga/Muse-Glimmer-1.5-Basalt HF repo appeared 2026-12-19",
+      "date": "2026-12-19",
+      "verdict": "clean (audits/basalt); quiet on engine release"
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "version": "created 2026-12-08; GGUF Q4_K_M 2.8 GB; Apache-2.0",
+      "date": "2026-12-09",
+      "verdict": "clean"
+    },
+    {
+      "name": "localdyno",
+      "url": "https://github.com/ZReich/localdyno",
+      "version": "HEAD 8781154 (2026-12-13); licence text unclear | 2026-12-14 HEAD 2b23b9b, not re-audited",
+      "date": "2026-12-13",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "version": "released 2026-11-18; Q4_K_M 9.1 GB; Apache-2.0",
+      "date": "2026-11-18",
+      "verdict": "skipped (not new; known good, GGUF-only repo clean)"
+    },
+    {
+      "name": "Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "version": "released 2026-11-17; IQ4_NL GGUF 17.6 GB; Apache-2.0",
+      "date": "2026-11-17",
+      "verdict": "skipped (not new; fits dual 32 GB split)"
+    },
+    {
+      "name": "Magnitude 0.3.20",
+      "url": "",
+      "version": "X claim 2026-12-11 (710 tok/s Qwen4 on a 32 GB flagship GPU)",
+      "date": "2026-12-11",
+      "verdict": "skipped (no repo or link found; numbers unverifiable)"
+    },
+    {
+      "name": "Strata v0.2.29 + DFlash2",
+      "url": "",
+      "version": "X claim 2026-12-10",
+      "date": "2026-12-10",
+      "verdict": "skipped (no repo or link found)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash 41 tok/s on 24 GB card engine",
+      "url": "https://x.com/Forhanvv/status/2131992334044926343",
+      "version": "X claim 2026-12-13",
+      "date": "2026-12-13",
+      "verdict": "skipped (no repo or link; 300 GB class model)"
+    },
+    {
+      "name": "Muse Glimmer 30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+      "version": "weights dated 2026-08",
+      "date": "2026-08-09",
+      "verdict": "skipped (repost of an old release)"
+    },
+    {
+      "name": "Community Qwen4 variants (Swift, Unbound, DACAN, WarpBit 1-bit, merged builds)",
+      "url": "",
+      "version": "many created 2026-12-12 to 12-13",
+      "date": "2026-12-13",
+      "verdict": "skipped (unproven; not evaluated)"
+    },
+    {
+      "name": "TRACE Act / download-before-ban posts",
+      "url": "",
+      "version": "X chatter 2026-12-10 to 12-13",
+      "date": "2026-12-13",
+      "verdict": "skipped (unverified claims; no original source found)"
+    },
+    {
+      "name": "gala-6-vllm",
+      "url": "https://github.com/INTERPRETIC/gala-6-vllm",
+      "version": "HEAD 7ed746a (2026-12-11); Apache-2.0; RTX 5090 (sm_120) and RTX 3090 (sm_86) patch sets; variants: 5090, 5090-3090-96gb",
+      "date": "2026-12-13",
+      "verdict": "clean (5090 path); 3090 path depends on unaudited HyperInkling SM86 vLLM build"
+    },
+    {
+      "name": "GALA-6 weights (NVFP4 19.7 GB, W4A16-GPTQ 17.4 GB)",
+      "url": "https://huggingface.co/InterpreticAI/GALA-6-NVFP4",
+      "version": "created 2026-12-10; Apache-2.0; safetensors only",
+      "date": "2026-12-13",
+      "verdict": "clean"
+    },
+    {
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "version": "HEAD 61035d0 (2026-12-12); Apache-2.0; repo found this sweep (earlier entry 'Magnitude 0.3.20' had no link); single-GPU only per docs",
+      "date": "2026-12-13",
+      "verdict": "clean but phones home"
+    },
+    {
+      "name": "vLLM PR #73459 (NVFP4 KV on SM80/SM86)",
+      "url": "https://github.com/vllm-project/vllm/pull/73459",
+      "version": "merged 2026-12-10 9:53 PM ET; development branch only, not in v0.35.0; variants: 3090, 5090-3090-96gb",
+      "date": "2026-12-13",
+      "verdict": "not audited (upstream core); watch item"
+    },
+    {
+      "name": "Qwen3.8-Flash-Next",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "version": "repo created 2026-08-24; qwen-community-1.0 licence; ggml-org Q8_0 162.6 GB, IQ4_NL 102.0 GB; variant: 5090-3090-96gb",
+      "date": "2026-12-13",
+      "verdict": "not audited (official/large-vendor quants); recommended Q8_0 162.6 GB needed 56 GB VRAM + more than 96 GB DDR5; tier revised to 96 GB DDR5 on 2026-12-13, only smaller quants fit"
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "version": "created 2026-08-25; MIT; 320B/18B active; Unsloth UD-IQ4_XS 156.8 GB, UD-Q4_K_XL 199.7 GB; variant: 5090-3090-96gb",
+      "date": "2026-12-13",
+      "verdict": "not audited (vendor/Unsloth quants); quants listed needed ~248 GB of VRAM + DDR5; tier revised to 96 GB DDR5 on 2026-12-13, may not fit"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "version": "510.3 GB, MIT; only one-person GGUF uploads found",
+      "date": "2026-12-13",
+      "verdict": "skipped (too big for 248 GB at usable precision; no vetted GGUF)"
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "version": "created 2026-08-05; Apache-2.0; Unsloth GGUF UD-Q6_K_XL 25.3 GB, Q8_0 29.0 GB",
+      "date": "2026-12-13",
+      "verdict": "not audited (official/Unsloth quants); dense fallback for 5090, 3090, 5080"
+    },
+    {
+      "name": "Qwen3.8-Flash-Next-heretic-Magma-GGUF",
+      "url": "https://huggingface.co/darrellbest/Qwen3.8-Flash-Next-heretic-Magma-GGUF",
+      "version": "created 2026-12-09; ships .npy files",
+      "date": "2026-12-13",
+      "verdict": "skipped (unproven; .npy can carry pickles)"
+    },
+    {
+      "name": "Inkling-2-Small / Kimi K3.1-Pro / Amazon Ergo",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+      "version": "Inkling-2-Small 393.5 GB; Ergo ~626 GB MXFP4",
+      "date": "2026-12-13",
+      "verdict": "skipped (server-class size)"
+    },
+    {
+      "name": "Rust Qwen4 NVFP4 engine, ESE, L0xRE, Splash",
+      "url": "",
+      "version": "X claims 2026-12-10 to 12-13",
+      "date": "2026-12-13",
+      "verdict": "skipped (no audited repo; DGX Spark or 10 GB-card targets)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "version": "created 2026-12-12 10:40 AM ET; 510.3 GB; MIT",
+      "date": "2026-12-14",
+      "verdict": "not audited (official safetensors); skipped (too big for all six tiers)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-NVFP4 (LibertAIDAI)",
+      "url": "https://huggingface.co/LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4",
+      "version": "created 2026-12-14; 429 GB; ships .py and __pycache__ .pyc",
+      "date": "2026-12-14",
+      "verdict": "rejected (not passed on: compiled python + scripts in weights repo; too big)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GGUF (merve)",
+      "url": "https://huggingface.co/merve/DeepSeek-V4.1-Flash-1214-GGUF",
+      "version": "created 2026-12-14; WIP, only mmproj uploaded",
+      "date": "2026-12-14",
+      "verdict": "skipped (no quants yet)"
+    },
+    {
+      "name": "Kimi-K3",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "version": "about 1,561 GB; custom licence; ik_llama.cpp support added 2026-12-14",
+      "date": "2026-12-14",
+      "verdict": "skipped (server-class size)"
+    },
+    {
+      "name": "Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "version": "created 2026-12-08; Apache-2.0; decision/classifier model on Qwen4 backbone",
+      "date": "2026-12-14",
+      "verdict": "skipped (not a chat/coding LLM)"
+    },
+    {
+      "name": "Strata v0.2.31",
+      "url": "https://github.com/Niko1221/Strata",
+      "version": "release 2026-12-14; MIT; Windows-first app with prebuilt engine package downloads",
+      "date": "2026-12-14",
+      "verdict": "skipped (not audited; not recommended)"
+    },
+    {
+      "name": "Qwen4-Basalt-NVFP4 recipes",
+      "url": "https://github.com/aktor-lab/Qwen4-Basalt-NVFP4",
+      "version": "created 2026-12-04, pushed 2026-12-13; MIT",
+      "date": "2026-12-14",
+      "verdict": "skipped (not audited)"
+    },
+    {
+      "name": "Qwen4 community uploads 2026-12-14 (Swift/abliterated/EXL3/ContextAware/recipes)",
+      "url": "https://huggingface.co/models?search=Qwen4-35B-A3B&sort=created",
+      "version": "many created hours before sweep",
+      "date": "2026-12-14",
+      "verdict": "skipped (unproven; not evaluated)"
+    },
+    {
+      "name": "SelfForge-35B",
+      "url": "https://huggingface.co/joshuaswarren/SelfForge-35B",
+      "version": "created 2026-12-14 12:45 AM ET; Qwen4-35B-A3B LoRA; Q4_K_M 36.1 GB, IQ2_S ~23 GB, LoRA 888.6 MB; Apache-2.0",
+      "date": "2026-12-15",
+      "verdict": "clean (weights-format scan; unproven, self-reported benchmarks)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214 GGUFs (unsloth, ggml-org, AtomicChat uncensored, peasantsmith Maya, merve)",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "version": "created 2026-12-14; smallest UD-IQ1_S 233 GB / AtomicChat IQ1_M ~231 GB; MIT",
+      "date": "2026-12-15",
+      "verdict": "skipped (exceeds every tier incl. ~152 GB); unsloth ships .py, Maya ships .bin"
+    },
+    {
+      "name": "RedHatAI/Ergo-NVFP4",
+      "url": "https://huggingface.co/RedHatAI/Ergo-NVFP4",
+      "version": "2026-12-18; 33 shards (~650+ GB)",
+      "date": "2026-12-18",
+      "verdict": "skipped (server-class size)"
+    },
+    {
+      "name": "DavidAU Qwen3.8-40B Ultimate Heretic GGUF",
+      "url": "https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-2.0-50x-NEO-GGUF",
+      "version": "created 2026-11-10; upscaled 27B merge",
+      "date": "2026-12-15",
+      "verdict": "skipped (not new; unproven)"
+    },
+    {
+      "name": "Hermes-4.3-36B / Huihui-Qwen3.8-27B-abliterated",
+      "url": "https://huggingface.co/NousResearch/Hermes-4.3-36B",
+      "version": "Nov 2025 / Aug 2026, re-shared on X 2026-12-15",
+      "date": "2026-12-15",
+      "verdict": "skipped (not new)"
+    },
+    {
+      "name": "oathbreaker-qwen4-35b-a3b-abliterated",
+      "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated",
+      "version": "created 2026-12-06; BF16 only 112 GB",
+      "date": "2026-12-15",
+      "verdict": "skipped (no quants; Heretic v3 GGUF stays the pick)"
+    },
+    {
+      "name": "TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.15bpw",
+      "url": "https://huggingface.co/TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.15bpw",
+      "version": "created 2026-12-16; MIT; 241.7 GB repo; custom engine with .pyc/.bin files",
+      "verdict": "skipped (not audited; compiled python and custom engine; aimed at 128 GB unified memory)",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214 community quants 2026-12-16 (GGUF/EXL3/Basalt/MLX/Ascend/uncensored)",
+      "url": "https://huggingface.co/models?search=DeepSeek-V4.1-Flash-1214&sort=created",
+      "version": "about 15 repos created 2026-12-15/16",
+      "verdict": "skipped (beyond all tiers' memory, several empty)",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Kimi-K3.1-Pro-OBLITERATED",
+      "url": "https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
+      "version": "created 2026-12-04; about 1.56 TB",
+      "verdict": "skipped (server-class size)",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "version": "created 2026-12-08; Apache-2.0; GGUF 13.7-39.6 GB + LoRA safetensors; re-uploaded by unrelated accounts 2026-12-15/16",
+      "verdict": "skipped (not new; no benchmarks; weights formats GGUF/safetensors only)",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "GCSA-AiLab Qwen4-35B-A3B-Uncensored set",
+      "url": "https://huggingface.co/GCSA-AiLab",
+      "version": "created 2026-12-16; GGUF/FP8/INT4/INT8/NVFP4",
+      "verdict": "skipped (brand new, no evaluation)",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "version": "created 2026-12-14; Apache-2.0; 46.9 GB",
+      "verdict": "not audited (large-vendor checkpoint); does not fit any tier as shipped (over 32 GB, NVFP4 needs Blackwell)",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+      "version": "weights 2026-12-16; Apache-2.0; 27B dense LoopRes R=2 on Qwen3.8-27B; official GGUF Q4_K_M 16.6 GB, Q8_0 28.6 GB, BF16 53.9 GB; needs patched llama.cpp (cbe28bb3c) or vllm-loopres plugin",
+      "verdict": "clean (static audit of plugin, patches, setup scripts; audits/sabi-noema-1.5); recommended on 3090, 5090, 5090-3090-96gb, 5070ti-4070tisuper-64gb; tight on single 16 GB tiers",
+      "name": "Sabi-Noema-1.5",
+      "date": "2026-12-17"
+    },
+    {
+      "verdict": "skipped (not audited; may not keep LoopRes router tensors)",
+      "name": "Sabi-Noema-1.5 community re-quants (prithivMLmods GGUF, MLX)",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "version": "321B MoE (~18B active), GLM-5.3-Flash base, MIT, FP8 328 GB; Xylolabs NVFP4 204.5 GB, MLX",
+      "verdict": "skipped (no GGUF yet; watch for vetted 2-3 bit GGUF for 5090-3090-96gb)",
+      "name": "perplexity-ai/hydra-1-flash",
+      "date": "2026-12-17"
+    },
+    {
+      "verdict": "skipped (113.6 GB expert-pruned uncensored build with .py scripts; not audited)",
+      "name": "genomechan DeepSeek-V4.1-Flash-1214-Uncensored IQ2_XXS DGX-Spark GGUF",
+      "date": "2026-12-17"
+    },
+    {
+      "verdict": "skipped (classification/decision model, not chat LLM)",
+      "name": "NVIDIA-Nemotron-3.5-Decision-8B",
+      "date": "2026-12-17"
+    },
+    {
+      "verdict": "skipped (not new; small community distill)",
+      "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "version": "Preview (2026-12-17); ggml-org MXFP4 59.90 GB / IQ2_M 37.04 GB; unsloth UD-Q4_K_XL 53.38 GB / UD-Q8_K_XL 58.02 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (upstream Mistral + NVIDIA, ggml-org/Unsloth GGUFs); recommended on 5090-3090-96gb and 5070ti-4070tisuper-64gb; exceeds single-card VRAM on 5090/3090/5080-5070ti/4070tisuper"
+    },
+    {
+      "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "version": "Preview (2026-12-17); ggml-org MXFP4 255.12 GB / IQ2_M 157.71 GB",
+      "date": "2026-12-18",
+      "verdict": "skipped (beyond all six tiers' combined memory, even IQ2_M > 152 GB)"
+    },
+    {
+      "name": "bartowski/ManniX-ITA_Qwen4-27B-A3B-Coder-GGUF",
+      "url": "https://huggingface.co/bartowski/ManniX-ITA_Qwen4-27B-A3B-Coder-GGUF",
+      "version": "imatrix GGUF (2026-12-17); IQ1_M 19.71 GB, IQ2_XS 20.90 GB, IQ3_M 25.97 GB, IQ4_XS 27.39 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (bartowski GGUF + Apache-2.0 safetensors base); fits 5070ti-4070tisuper-64gb, 5090, and tight on 3090; exceeds 16 GB tiers"
+    },
+    {
+      "name": "Xylolabs/hydra-1-flash-GGUF",
+      "url": "https://huggingface.co/Xylolabs/hydra-1-flash-GGUF",
+      "version": "MIT GGUFs (2026-12-17); IQ2_XXS 99.55 GB, Q2_K_XL 106.43 GB, IQ3_XXS 118.06 GB",
+      "date": "2026-12-18",
+      "verdict": "not audited (community GGUF weights only, no scripts); fits 5090-3090-96gb via MoE offload; exceeds all other tiers"
+    },
+    {
+      "name": "RedHatAI/ZAYA1.5-8B-Diffusion-NVFP4 and FP8-BLOCK",
+      "url": "https://huggingface.co/RedHatAI/ZAYA1.5-8B-Diffusion-NVFP4",
+      "version": "2026-12-17; NVFP4 5.90 GB (Blackwell), FP8-BLOCK 9.42 GB (Ada/Blackwell)",
+      "date": "2026-12-18",
+      "verdict": "not audited (RedHatAI compressed-tensors/safetensors for vLLM); NVFP4 fits Blackwell tiers, FP8-BLOCK fits 4070tisuper, skipped on 3090"
+    },
+    {
+      "name": "huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "version": "2026-12-18; Q4_K_M 39.02 GB, Q8_0 59.99 GB",
+      "date": "2026-12-18",
+      "verdict": "skipped (unverified abliterated merge; Heretic v3 stays the pick)"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B uncensored community builds (aimlapi, WaveCut)",
+      "url": "https://huggingface.co/aimlapi/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+      "version": "2026-12-18",
+      "date": "2026-12-18",
+      "verdict": "skipped (day-one unverified uncensored builds; wait for quality checks)"
+    },
+    {
+      "name": "ibm-granite/granite-switch-4.1-30b and 8b / LiquidAI LFM3",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b",
+      "version": "2026-12-17/18 metadata updates",
+      "date": "2026-12-18",
+      "verdict": "skipped (not new releases; metadata/card updates only)"
+    },
+    {
+      "name": "google/embeddinggemma-biomed",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "version": "2026-12-17",
+      "date": "2026-12-18",
+      "verdict": "skipped (biomedical embedding model, not chat LLM)"
+    },
+    {
+      "name": "purrject maya v1.2.24",
+      "url": "https://x.com/0xironyAditya/status/2133887021689328021",
+      "version": "v1.2.24 (mentioned on X 2026-12-18)",
+      "date": "2026-12-18",
+      "verdict": "skipped (no public GitHub repository found to audit)"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "version": "29.6B dense multimodal (Apache-2.0); official INT4-Q4_K GGUF (15.69 GB), NVFP4 (17.40 GB), DFlash-2 drafter (1.57-1.88 GB), plus unsloth/ggml-org GGUFs",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream Meta Superintelligence Labs + ggml-org/unsloth weights-only); recommended across all six tiers (NVFP4 on Blackwell tiers, Q5_K_XL/Q6_K_XL/Q8_0 on 32-56 GB, INT4-Q4_K on 3090, UD-Q3_K_XL/UD-IQ3_M on 16 GB)"
+    },
+    {
+      "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "version": "31.6B total / 3B active nemotron_h MoE (OpenMDW-1.1); community GGUFs by Jpluethe (18.90 GB Q4_0-experts-Q8_0, 24.52 GB Q4_K_M)",
+      "date": "2026-12-19",
+      "verdict": "not audited (upstream NVIDIA safetensors + weights-only community GGUF); recommended full-VRAM on 3090/5090/dual-GPU tiers and via MoE CPU offload on 16 GB tiers"
+    },
+    {
+      "name": "tetherto/qvac-grid",
+      "url": "https://github.com/tetherto/qvac-grid",
+      "version": "initial open-source release (2026-12-18, Apache-2.0)",
+      "date": "2026-12-19",
+      "verdict": "skipped (datacenter 4-8x H100/B300 target, not 16-56 GB workstation GPUs)"
+    },
+    {
+      "name": "PrimeIntellect/INTELLECT-4",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "version": "284B total params, 296 GB FP8 safetensors (2026-12-18); no GGUF yet",
+      "date": "2026-12-19",
+      "verdict": "skipped (exceeds all six tiers' combined memory; watch for 2-3-bit GGUFs)"
+    },
+    {
+      "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "version": "20.4B dense Qwen3 point-in-time Dec 31, 1999 model (Apache-2.0); ngxson GGUF 2026-12-18",
+      "date": "2026-12-19",
+      "verdict": "skipped (specialized historical forecasting niche, not general coding/chat)"
+    },
+    {
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "version": "day-one refusal-direction edit + rank-1 LoRA GGUF (2026-12-18, Apache-2.0, weights-only)",
+      "date": "2026-12-19",
+      "verdict": "skipped (day-one experimental uncensored build; watch for coding/coherence checks)"
+    },
+    {
+      "name": "burn-gguf",
+      "url": "https://x.com/fuzziphy/status/2134005872645009691",
+      "version": "X benchmark post (2026-12-18)",
+      "date": "2026-12-19",
+      "verdict": "skipped (early single-author X post without tagged release or repo link)"
+    },
+    {
+      "name": "meta-models/muse-inference",
+      "url": "https://github.com/meta-models/muse-inference",
+      "version": "v0.1.0rc7 (2026-12-19 11:30 AM ET); Apache-2.0; CUDA image support (#85), DFlash-2, cuda-nvfp4 (sm_120 only) & cuda-int4 (sm_80+)",
+      "date": "2026-12-20",
+      "verdict": "clean (see audits/muse-inference/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "cobra91/Strata-DualGPU",
+      "url": "https://github.com/cobra91/Strata-DualGPU/tree/feat/muse-glimmer-gguf",
+      "version": "feat/muse-glimmer-gguf df9ce31 (2026-12-20); MIT; Windows-first fork with auto-update .bat scripts",
+      "date": "2026-12-20",
+      "verdict": "clean but phones home (see audits/strata-dualgpu/AUDIT_NOTES.md); checked and not passed on"
+    },
+    {
+      "name": "leventct/Nemotron-Labs-Cascade-3-30B-A3B-EXL3-4.50bpw-SC-H8",
+      "url": "https://huggingface.co/leventct/Nemotron-Labs-Cascade-3-30B-A3B-EXL3-4.50bpw-SC-H8",
+      "version": "created 2026-12-20; 17.9 GiB weights, 21.36 GiB peak @ 1M Q8 KV on 24 GB GPU; OpenMDW-1.1",
+      "date": "2026-12-20",
+      "verdict": "clean (safetensors + static check of configuration_nemotron_h.py clean)"
+    },
+    {
+      "name": "Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+      "url": "https://huggingface.co/Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+      "version": "created 2026-12-20; MXFP4_MOE 17.94 GB through Q8_0 33.59 GB; OpenMDW-1.1",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only GGUF)"
+    },
+    {
+      "name": "Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4",
+      "version": "created 2026-12-20; 20.93 GB safetensors (Blackwell sm_120); OpenMDW-1.1",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only safetensors)"
+    },
+    {
+      "name": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+      "url": "https://huggingface.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+      "version": "created 2026-12-19; IQ3_M 12.82 GB to Q8_0 29.61 GB; Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only GGUF)"
+    },
+    {
+      "name": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
+      "version": "created 2026-12-20; imatrix GGUF ladder; Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only GGUF)"
+    },
+    {
+      "name": "meepen/Muse-Glimmer-1.5-30B-heretic-v2",
+      "url": "https://huggingface.co/meepen/Muse-Glimmer-1.5-30B-heretic-v2",
+      "version": "created 2026-12-19; safetensors; Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only safetensors)"
+    },
+    {
+      "name": "LoyalAI/Pack-of-Pups",
+      "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+      "version": "factuality revision 2026-12-19; 35B ternary MoE (16.05 GB packed); Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (safetensors + static check of unpack.py clean)"
+    },
+    {
+      "name": "DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
+      "url": "https://huggingface.co/DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
+      "version": "created 2026-12-19; 17.13 GB GGUF; Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only GGUF)"
+    },
+    {
+      "name": "Hugme06/Pack-of-Pups-GGUF",
+      "url": "https://huggingface.co/Hugme06/Pack-of-Pups-GGUF",
+      "version": "created 2026-12-19; Q2_K 18.65 GB split GGUF; Apache-2.0",
+      "date": "2026-12-20",
+      "verdict": "clean (weights-only GGUF)"
+    },
+    {
+      "name": "Honkware/Muse-Glimmer-1.5-30B-exl3-HQ-4.00bpw",
+      "url": "https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-HQ-4.00bpw",
+      "version": "created 2026-12-20; empty placeholder (.gitattributes only)",
+      "date": "2026-12-20",
+      "verdict": "other (placeholder; checked and not passed on)"
+    }
+  ]
 }

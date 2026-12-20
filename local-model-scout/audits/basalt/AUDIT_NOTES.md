@@ -1,3 +1,26 @@
+# jesdga95/basalt v0.8.0 (bb70ebe, 2026-12-15 12:17 PM ET) static re-audit
+
+Static audit only: code was read on the box, never run. A static audit is not a guarantee.
+
+**Verdict: clean but phones home** (only the optional API-docs pages; see below)
+
+## Scope read
+Blobless clone with hooks disabled; full diff from the previously audited commit 10a5f1b to tag v0.8.0 (569 files, +30,790/-5,386 lines). Targeted greps over every added line for network, process, download, deserialization and obfuscation patterns, plus reads of the new release workflow, the doctor build file and the files those greps flagged. Clone deleted afterward.
+
+## Checks
+- **Dependencies / install hooks:** `pyproject.toml` and `uv.lock` unchanged. No setup.py, install.py or build.rs added. No FetchContent/ExternalProject/file(DOWNLOAD) added; no curl|sh or wget|sh.
+- **Prebuilt binaries / pickle in the repo:** none added. The new `release.yml` builds release archives in CI (CUDA 13.0.2, actions pinned by SHA, read-only token); those archives are prebuilt binaries and were not inspected. Build from source.
+- **Network at run time:** new Python urllib code only requests the server's own `/health` on loopback (wildcard binds are mapped to 127.0.0.1/::1 for the probe). New `sys/socket.h` use is an AF_UNIX socket for local shared memory. **Outbound:** `serve/api/openapi.py` serves `/docs` and `/redoc` pages that load Swagger UI (`swagger-ui-dist@5`) and ReDoc (`redoc@2`) from unpkg.com, unpinned major versions, when a browser opens them. Nothing else outbound was found.
+- **Telemetry/analytics:** none. "Telemetry" in the diff is local GPU/throughput stats and the `/metrics` endpoint. CI posts a Discord release announcement from GitHub Actions only, never from a user's machine.
+- **Obfuscation:** no eval/exec of strings, no base64-decoded payloads; base64 mentions are API field descriptions.
+- **Subprocess:** no new os.system or shell=True found in added lines.
+
+## Caveats
+- About 30k new lines were grep-reviewed, not read line by line.
+- `basalt doctor` checks the local driver, cuBLAS and packages and only links to the uv install page; it was not seen to download anything.
+- Avoid the `v0.8.0-test.*` pre-release tags.
+
+---
 # jesdga95/basalt v0.7.3 / HEAD 10a5f1b (2026-12-13 6:58 AM ET) static audit
 
 Static audit only: code was read on the box, never run. A static audit is not a guarantee.

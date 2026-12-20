@@ -1,22 +1,18 @@
-# ComfyUI-Mie-Tela 0.14.0: static audit 2026-12-11
+# ComfyUI-Mie-Tela 0.19.4 / 0.19.5: static diff audit 2026-12-16
 
-- Repo: https://github.com/MieMieeeee/ComfyUI-Mie-Tela (created 2026-12-05; HEAD 46dd09d, 2026-12-10 10:40 PM ET; 103 stars)
-- Licence: MIT in pyproject.toml; no LICENSE file in the repo.
-- Author: GitHub account created 2020, 20 public repos, mostly ComfyUI node packs (ComfyUI-MieNodes, ComfyUI-Mie-H3-Engine, and others). Three commit authors.
-- Release binaries: the plugin ships no binaries. It downloads the official tela release archives, which are CI-built by sfumato-ai.
-- What it does: runs tela (FL2VA, Ref2VA, H3 Image) from ComfyUI nodes, with stacked acceleration LoRAs, a two-stage AV latent upscale (ComfyUI "MiniMax H3 Latent Upscale With Model" then a tela FL2VA refine pass), Ref2VA first/last-frame locks, and model residency.
-- Method: static read only. Nothing was installed or run.
+- Repo: https://github.com/MieMieeeee/ComfyUI-Mie-Tela (MIT in pyproject.toml). Earlier audits: 0.14.0 (2026-12-11), 0.19.3 (2026-12-15).
+- 0.19.4 (e46b464) 2026-12-15 11:25 PM ET: tela 0.5.22 support. 0.19.5 (b742d37) 2026-12-16 2:27 AM ET: Linux runtime recovery fix. Diff e305161..b742d37: 26 files, about 2,560 lines added (mostly an example workflow and tests).
+- Method: static read of the diff. Nothing was installed or run.
 
 ## Findings
-- Network: install.py downloads the tela runtime with urllib from https://github.com/sfumato-ai/tela/releases/download/... and checks a pinned SHA-256. The pinned Linux v0.5.19 hashes (cu128 7fd1f117..., cu134 2e72f61a...) and v0.5.18 hashes match the official SHA256SUMS.txt.
-  - When it downloads: on a fresh install when install.py runs (for example through ComfyUI Manager), and when "Update Tela" is clicked (runtime_node.py endpoints under /mie/tela/).
-  - prestartup_script.py runs install.py with offline_only=True, so ComfyUI startup never downloads; it only unpacks a local archive if one was placed there.
-  - Offline install is supported: put the official archive next to install.py.
-- It can reuse an existing tela install through TELA_EXECUTABLE or TELA_HOME, but it only accepts versions listed in runtime_release.json (v0.4.8, v0.5.1, v0.5.8, v0.5.16, v0.5.18, v0.5.19).
-- aiohttp is used only for local ComfyUI server routes.
-- subprocess runs the downloaded tela binary and the ABI check worker. No shell=True.
-- base64 decoding is for latent/preview payloads exchanged with the tela subprocess. JS ".exec" hits are regex matches.
-- numpy save/load uses allow_pickle=False. No committed binaries or weights. No hidden model auto-downloads; models come from ComfyUI folders.
-- The README links a Quark Drive mirror for offline packages. Don't use the mirror; use the official GitHub release.
+- New runtime_release.json lists tela v0.5.22 archives from github.com/sfumato-ai/tela/releases, each with a pinned SHA-256; install.py checks the hash before use and can install from a local offline archive.
+- install.py loads the local NVIDIA driver library with ctypes only to read the driver CUDA version. Worker code uses ctypes to read preview frames from the tela library in-process. base64 is used for preview images.
+- No new HTTP clients, sockets, eval/exec or hidden downloads.
 
-## Verdict: clean but phones home. It contacts github.com (sfumato-ai/tela releases) to download the tela runtime on install or update, with SHA-256 pinning. Pointing it at an existing tela install, or installing offline, avoids the download. A static audit is not a guarantee.
+## Verdict: clean but phones home (downloads the SHA-256-pinned tela release from github.com on install/update unless a local archive or trusted local tela binary is used). A static audit is not a guarantee.
+
+## Diff Audit: 0.24.4 (a3477dc) -> 0.24.7 (d2436dd) (2026-12-20)
+
+- **url**: https://github.com/MieMieeeee/ComfyUI-Mie-Tela/commit/d2436dd
+- **verdict**: clean but phones home (unchanged from 0.24.4)
+- **changes**: Adds `plato.py` (132 lines, local PyTorch Ridge/Procrustes affine projection for optional H3 Plato Keys with Qwen3-VL 2B/4B/8B donor encoders), `output_latent.py` + `js/output_latent.js` (direct `.latent` file loader from ComfyUI output with symlink and path-traversal guards), and workflow paste fixes. Zero new network endpoints, zero `eval`/`exec`, zero pickle files. Unchanged phones-home behaviour: downloads SHA-256-pinned `tela` archives from `github.com/sfumato-ai/tela` when `TELA_EXECUTABLE` is unset.
