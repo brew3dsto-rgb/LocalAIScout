@@ -10,3 +10,9 @@
 - No new HTTP clients, sockets, eval/exec or hidden downloads.
 
 ## Verdict: clean but phones home (downloads the SHA-256-pinned tela release from github.com on install/update unless a local archive or trusted local tela binary is used). A static audit is not a guarantee.
+
+## Diff Audit: 0.24.4 (a3477dc) -> 0.24.7 (d2436dd) (2026-12-20)
+
+- **url**: https://github.com/MieMieeeee/ComfyUI-Mie-Tela/commit/d2436dd
+- **verdict**: clean but phones home (unchanged from 0.24.4)
+- **changes**: Adds `plato.py` (132 lines, local PyTorch Ridge/Procrustes affine projection for optional H3 Plato Keys with Qwen3-VL 2B/4B/8B donor encoders), `output_latent.py` + `js/output_latent.js` (direct `.latent` file loader from ComfyUI output with symlink and path-traversal guards), and workflow paste fixes. Zero new network endpoints, zero `eval`/`exec`, zero pickle files. Unchanged phones-home behaviour: downloads SHA-256-pinned `tela` archives from `github.com/sfumato-ai/tela` when `TELA_EXECUTABLE` is unset.

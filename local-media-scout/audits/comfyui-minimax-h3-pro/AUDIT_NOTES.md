@@ -15,3 +15,9 @@ Static diff audit on an isolated box (code read, never executed). **A static aud
 
 ## Verdict: clean but phones home
 Select `local LLM (llm input)` (never Claude) and start ComfyUI offline with `unshare -rn` or `firejail --net=none`.
+
+## Diff Audit: v0.9.0 -> v0.10.1 (2026-12-20)
+
+- **url**: https://github.com/bardisty/comfyui-minimax-h3-pro/releases/tag/v0.10.1
+- **verdict**: clean but phones home (unchanged from v0.9.0)
+- **changes**: Adds bundled offline prompts (`minimax_h3_pro/example_prompt.py`) for all 12 example workflows (moved to `example_workflows/`), fixes run-report conflict with KJNodes `MiniMax H3 Prompt Weight`, and updates frontend settings/tests. Zero new network endpoints, zero `eval`/`exec`, zero pickle files. Optional Anthropic Claude API remains opt-in; local LLM and bundled-prompt modes are fully offline.

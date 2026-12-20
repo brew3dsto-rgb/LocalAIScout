@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T08:15:00-05:00",
+  "generated": "2026-12-20T08:25:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1179,6 +1179,109 @@
       "date": "2026-12-19",
       "verdict": "skipped (0-download unverified preview upload under modified MIT license; wait for established quantizer release)",
       "tiers": ""
+    },
+    {
+      "name": "Minimax-h3_Singularity_V3 (DataifyResearch)",
+      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+      "version": "V3 (2026-12-19/20; pruned_int8 20.97 GB, int8 34 GB, bf16 66.28 GB safetensors)",
+      "date": "2026-12-20",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "comfyui-minimax-h3-pro v0.10.1",
+      "url": "https://github.com/bardisty/comfyui-minimax-h3-pro/releases/tag/v0.10.1",
+      "version": "v0.10.1 (ff115a1, 2026-12-20); diff from v0.9.0; offline bundled prompts for all 12 examples + KJNodes fix",
+      "date": "2026-12-20",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.24.7",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.24.7 (d2436dd, 2026-12-20); diff from 0.24.4; H3 Plato Key projection, direct output .latent loader, paste fixes",
+      "date": "2026-12-20",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "SparkDiffusion (AlibabaResearch)",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "version": "HEAD (2026-12-17); Apache-2.0; RoLA sparse attention + 4-step distillation for Wan 2.1/2.2 + SparkStreamer H3",
+      "date": "2026-12-20",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "Clapboard (ratneshjha)",
+      "url": "https://github.com/ratneshjha/Clapboard",
+      "version": "v7u (HEAD 2026-12-20); MIT; local Flask story-to-storyboard-to-MiniMax-H3 ComfyUI orchestrator with Ollama",
+      "date": "2026-12-20",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Uncensored-W4A16 (felledsequoia)",
+      "url": "https://huggingface.co/felledsequoia/Muse-Glimmer-1.5-30B-Uncensored-W4A16",
+      "version": "2026-12-19/20 (21 GB GPTQ W4A16 compressed-tensors safetensors for stock vLLM Marlin, BF16 vision tower)",
+      "date": "2026-12-20",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B-Preview-liberated-GGUF (mrsirg97-rgb)",
+      "url": "https://huggingface.co/mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-GGUF",
+      "version": "2026-12-19/20 (IQ1_M QAT ~31 GB + MXFP4 ~58.5 GB GGUF + 3.34 GB Pixtral mmproj; requires unaudited libosmos v0.32.2+)",
+      "date": "2026-12-20",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090"
+      ]
+    },
+    {
+      "name": "ComfyUI-TelaBridge 1.0.1 (strayly)",
+      "url": "https://github.com/strayly/ComfyUI-TelaBridge",
+      "version": "1.0.1 (5098752, 2026-12-19); minor FPS sync fix and segment demo off by default",
+      "date": "2026-12-20",
+      "verdict": "clean",
+      "tiers": []
     }
   ]
 }
