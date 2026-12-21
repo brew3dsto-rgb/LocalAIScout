@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T08:25:00-05:00",
+  "generated": "2026-12-21T08:30:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1281,6 +1281,174 @@
       "version": "1.0.1 (5098752, 2026-12-19); minor FPS sync fix and segment demo off by default",
       "date": "2026-12-20",
       "verdict": "clean",
+      "tiers": []
+    },
+    {
+      "name": "sfumato-ai/tela v0.5.26",
+      "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.5.26",
+      "version": "v0.5.26 (2026-12-20); diff audit from v0.5.25; lossless speed-ups, unified --latent-upscaler refine, RelayVSR low-RAM streaming, opt-in tela pull",
+      "date": "2026-12-21",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA (OliviaRossi)",
+      "url": "https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
+      "version": "2026-12-19/20; pruned INT8 ConvRot 21.05 GB + pruned BF16 40.31 GB, base and TurboFusion 8-step baked",
+      "date": "2026-12-21",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Singularity V3 LoRA extracts (WAS + t8star)",
+      "url": "https://huggingface.co/WAS/Minimax-h3_Singularity_v3_lora",
+      "version": "2026-12-20; WAS r16/r32/r64 + block extracts; t8star Enhance R32 0.31 GB + Ref2VA R32-256 1.35 GB",
+      "date": "2026-12-21",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Minimax-H3-Temporal-Latent-Upscaler v2.1.0 (HyRo34)",
+      "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "version": "v2.1.0 (84f4245, 2026-12-20); diff from 115f43b; workflow 05 FlashGen + de-smear + TaoMate 1088p",
+      "date": "2026-12-21",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-StrataRing v0.1.7",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.7 (a0c7abb, 2026-12-19); diff from v0.1.4 (fa694dc); FP8 LoRA cast-time fix; deploy/ cloud scripts excluded from Registry package",
+      "date": "2026-12-21",
+      "verdict": "clean (node pack)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-OrbitX2V v0.9.0 + OrbitX2V engine 0.9.0 (OrientLuna)",
+      "url": "https://github.com/OrientLuna/ComfyUI-OrbitX2V/releases/tag/v0.9.0",
+      "version": "v0.9.0 (7b5a3f9, 2026-12-20); sparse attention controls; resolves earlier pending MiniMini-H3/OrbitX2V entry",
+      "date": "2026-12-21",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "MiniMini-H3-Realita-4-bit (OrientLuna)",
+      "url": "https://huggingface.co/OrientLuna/MiniMini-H3-Realita-4-bit",
+      "version": "2026-12-20; 11.68 GiB W4A8 LDLQ safetensors",
+      "date": "2026-12-21",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF (SC117)",
+      "url": "https://huggingface.co/SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+      "version": "2026-12-20/21; FIT GGUF 4.5-15.93 GB; llama.cpp b12847+",
+      "date": "2026-12-21",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "comfyui-minimax-h3-audio-T8 v1.113.0 (T8mars)",
+      "url": "https://github.com/T8mars/comfyui-minimax-h3-audio-T8",
+      "version": "v1.112.0 / v1.113.0 (6e71cd6, 2026-12-21)",
+      "date": "2026-12-21",
+      "verdict": "rejected (vendored auto-download of pickle .pth, torch.load weights_only=False, exec of adapter source)",
+      "tiers": []
+    },
+    {
+      "name": "H3LiveChat (dragonsn)",
+      "url": "https://github.com/dragonsn/H3LiveChat",
+      "version": "v0.6.1 portable (2026-12-19/20)",
+      "date": "2026-12-21",
+      "verdict": "skipped (Windows-only launchers; hosted DeepSeek LLM default)",
+      "tiers": []
+    },
+    {
+      "name": "Minimax-H3-mixed-nvfp4-3step-fused (EveX3X)",
+      "url": "https://huggingface.co/EveX3X/Minimax-H3-mixed-nvfp4-3step-fused",
+      "version": "2026-12-20; 15.18 GB mixed NVFP4 safetensors, no README or licence",
+      "date": "2026-12-21",
+      "verdict": "skipped (undocumented, unverified)",
+      "tiers": []
+    },
+    {
+      "name": "MiniMax-H3 E8-E2M1 H-SVD LDLQ alpha (MATLOWAI)",
+      "url": "https://huggingface.co/MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha",
+      "version": "alpha v0.2 (2026-12-19); 7.65 GB custom format, standalone PyTorch/Triton sm_120",
+      "date": "2026-12-21",
+      "verdict": "skipped (alpha, no ComfyUI path; code scan clean)",
+      "tiers": []
+    },
+    {
+      "name": "LuxTTS (ysharma3501)",
+      "url": "https://github.com/ysharma3501/LuxTTS",
+      "version": "created 2026-01-23",
+      "date": "2026-12-21",
+      "verdict": "skipped (not new)",
+      "tiers": []
+    },
+    {
+      "name": "MiniMax-H3-Longvideos (Smite79)",
+      "url": "https://huggingface.co/Smite79/MiniMax-H3-Longvideos",
+      "version": "README update 2026-12-20; author says no longer maintained",
+      "date": "2026-12-21",
+      "verdict": "skipped (unmaintained)",
       "tiers": []
     }
   ]
