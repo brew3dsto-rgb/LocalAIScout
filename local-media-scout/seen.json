@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:30:00-05:00",
+  "generated": "2026-12-22T08:10:00-05:00",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1449,6 +1449,127 @@
       "version": "README update 2026-12-20; author says no longer maintained",
       "date": "2026-12-21",
       "verdict": "skipped (unmaintained)",
+      "tiers": []
+    },
+    {
+      "name": "sfumato-ai/tela main (PRs #499 & #500: lossless latent --extend, tela decode, --prefix-noise-aug)",
+      "url": "https://github.com/sfumato-ai/tela/pull/500",
+      "version": "main 1e3c35d (2026-12-21, post-v0.5.26)",
+      "date": "2026-12-22",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Comfy-Org/ComfyUI ForecastCache (PR #18626)",
+      "url": "https://github.com/Comfy-Org/ComfyUI/pull/18626",
+      "version": "dd235f0 (2026-12-22)",
+      "date": "2026-12-22",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-piFlow v1.4.4 (Lakonik)",
+      "url": "https://github.com/Lakonik/ComfyUI-piFlow",
+      "version": "1.4.4 / d36494a (2026-12-21; built-in Spark-Attn workflows + scalar weight fix)",
+      "date": "2026-12-22",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "anyMODE/minimax-h3-fl2va-turbo-8step",
+      "url": "https://huggingface.co/anyMODE/minimax-h3-fl2va-turbo-8step",
+      "version": "bb4f596 (2026-12-21; 4 turbo LoRAs + degrid FP16 video VAE, all safetensors)",
+      "date": "2026-12-22",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-Omnichar v0.2.3 (omnichar)",
+      "url": "https://github.com/omnichar/ComfyUI-Omnichar",
+      "version": "0.2.3 / 64acd23 (2026-12-21)",
+      "date": "2026-12-22",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-Experiment v0.4.0 (Kentskooking)",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment/releases/tag/v0.4.0",
+      "version": "v0.4.0 / e5d518a (2026-12-21)",
+      "date": "2026-12-22",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Lightricks/LTX-Desktop v1.3.4",
+      "url": "https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.3.4",
+      "version": "v1.3.4 (2026-12-21; Multiple Subject Reference IC-LoRA + 12-18s local clips)",
+      "date": "2026-12-22",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-Tela v0.8.1 (6xiaowu9)",
+      "url": "https://github.com/6xiaowu9/ComfyUI-Tela/releases/tag/v0.8.1",
+      "version": "v0.8.1 (2026-12-21)",
+      "date": "2026-12-22",
+      "verdict": "skipped (minor UI/timing update; prior licence omission)",
+      "tiers": []
+    },
+    {
+      "name": "Gryphe-Gemma-4-31B-StyleTune-GGUF",
+      "url": "https://huggingface.co/bartowski/Gryphe_Gemma-4-31B-StyleTune-GGUF",
+      "version": "2026-06-13 / 2026-10-30",
+      "date": "2026-12-22",
+      "verdict": "skipped (not new)",
       "tiers": []
     }
   ]
