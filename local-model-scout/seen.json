@@ -1,7 +1,98 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
+    {
+      "name": "LoyalAI/Loyal-Puli-30B",
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+      "version": "first checkpoint (2026-12-22 6:06 PM ET): 27.85B ternary (-1/0/+1) Muse-Glimmer-1.5-30B, 6.9 GB (6.43 GiB) packed .st safetensors + chat.py CUDA runner, 131K ctx; No Anthropic License v1.0",
+      "date": "2026-12-23",
+      "verdict": "clean (see audits/loyal-puli-30b/AUDIT_NOTES.md; .st safetensors + SHA256SUMS)"
+    },
+    {
+      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (+ NVFP4)",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "version": "GGUF BF16 created 2026-12-22 11:14 AM ET (8.24 GB / 7.68 GiB) + NVFP4 (3.52 GB / 3.28 GiB, Blackwell only); 4B looped hybrid GDP + attention (k=1..4, 256K ctx, last-loop KV, loop_draft); OpenMDW-1.1",
+      "date": "2026-12-23",
+      "verdict": "not audited (upstream NVIDIA weights-only .gguf/.safetensors; requires pending PR branches llama.cpp#32766 or vllm#69214)"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt/releases/tag/v0.11.0",
+      "version": "v0.11.0 (2026-12-22 11:11 PM ET): +40% single-card Mistral 5 Nano (377 tok/s 5090, 153.9 tok/s 16 GiB Blackwell), dual-Blackwell --gpu-mode tensor, --kv-disk, Qwen4 --spec 32, Muse Glimmer 1.5 8-bit packs",
+      "date": "2026-12-23",
+      "verdict": "clean but phones home (optional /docs & /redoc load unpkg.com; build from source; see audits/basalt/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp/commit/025ea70",
+      "version": "HEAD 025ea70 (2026-12-23 2:19 AM ET): NemoChonk sparse attention (#3274), CPU expert/mixer overlap (#3282), MoE TG fusion (#3269), CUDA graphs (#3271), opt-in -cuda oom-recovery=1 (#3249)",
+      "date": "2026-12-23",
+      "verdict": "not audited (upstream core); notable NemoChonk MoE & CUDA updates"
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+      "version": "b13656 pre-release (2026-12-23 7:29 AM ET, 44 commits since b13604): CUDA grouped MMVQ (#34307), cuBLAS alignment fixes (#35567, #35572), jinja str.isalnum() (#35654)",
+      "date": "2026-12-23",
+      "verdict": "not audited (upstream core); notable CUDA & Jinja tool-calling updates"
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm/commits/2a092f0",
+      "version": "v0.35.0 still latest; upstream 2a092f0 (2026-12-23): CPU KV-offload fixes (#76556, #76968, #77006, #77085), MoE op consolidation (#77128), Muse Glimmer EPD (#76016)",
+      "date": "2026-12-23",
+      "verdict": "not audited (upstream core); notable KV-offload & MoE upstream commits"
+    },
+    {
+      "name": "ollama",
+      "url": "https://github.com/ollama/ollama/commits/4594b8a",
+      "version": "v0.40.25 still latest; upstream 4594b8a (2026-12-22/23): native agent runtime (#20443) and JSON chat save/load in ollama run -x (#20819)",
+      "date": "2026-12-23",
+      "verdict": "not audited (upstream core); notable upstream commits ahead of next release"
+    },
+    {
+      "name": "omko-ai/Nemotron-Labs-Cascade-3-30B-A3B-llama_cpp-GGUF",
+      "url": "https://huggingface.co/omko-ai/Nemotron-Labs-Cascade-3-30B-A3B-llama_cpp-GGUF",
+      "version": "created 2026-12-22 6:26 AM ET; OM-Q2_0 (9.7–12.8 GB) and OM-Q4_0 (19.2 GB); 0 likes, no evals",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: unverified community GGUF; upstream NVIDIA & Xylolabs GGUF already covered Dec 19–20)"
+    },
+    {
+      "name": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-GGUF (UD-IQ2_XXS..UD-Q4_K_XL update)",
+      "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-GGUF",
+      "version": "updated 2026-12-23 4:05 AM ET with full unsloth quant ladder; DeepSeek-V4.1-Flash exceeds 152 GB combined memory",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: exceeds 152 GB combined memory ceiling of all six tiers)"
+    },
+    {
+      "name": "benoitc 3.5 bpw EXL3 NemoChonk-Flash-422B (+ MTP)",
+      "url": "https://x.com/benoitc/status/2135361971902185674",
+      "version": "2026-12-22 8:09 AM ET; ~185+ GB EXL3 quant",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: exceeds all six hardware tiers' combined memory)"
+    },
+    {
+      "name": "TensorFold v1.4.9",
+      "url": "https://x.com/ashxhart/status/2135708449971298395",
+      "version": "2026-12-23 7:05 AM ET; split Myelin Hive into standalone tf-myelin",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: custom compiled Python runtime targeting unified memory; not audited)"
+    },
+    {
+      "name": "Falcon (Shekswess Rust + CUDA Gemma engine demo)",
+      "url": "https://x.com/Shekswess/status/2135439586121650328",
+      "version": "2026-12-22 1:17 PM ET; 216.4 tok/s video demo on RTX 5060 Ti, no public repo link",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: no public repository link posted yet)"
+    },
+    {
+      "name": "Gemma 4-31B Heretic repost (0xSWYAM)",
+      "url": "https://x.com/0xSWYAM/status/2135713243457106115",
+      "version": "2026-12-23 7:24 AM ET; repost of older 18.8 GB GGUF without primary link",
+      "date": "2026-12-23",
+      "verdict": "other (not passed on: not a new release, no primary repo link)"
+    },
     {
       "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
