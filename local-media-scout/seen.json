@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T08:10:00-05:00",
+  "generated": "2026-12-23",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1570,6 +1570,135 @@
       "version": "2026-06-13 / 2026-10-30",
       "date": "2026-12-22",
       "verdict": "skipped (not new)",
+      "tiers": []
+    },
+    {
+      "name": "MeiGen-AI/LiveVAE",
+      "url": "https://github.com/MeiGen-AI/LiveVAE",
+      "version": "HEAD 1f32b0b (2026-12-23; HF safetensors weights h3, h3_fp8, wan2.2)",
+      "date": "2026-12-23",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Minimax-H3-Temporal-Latent-Upscaler v3.0 (HyRo34) + BobMcoy V3 weights",
+      "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "version": "v3.0 (6776c5b, 2026-12-22); diff from 84f4245; V3 4x De-Smear + Ultra V2 workflow + 1-step distilled pass 2",
+      "date": "2026-12-23",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "comfyui-minimax-h3-pro v0.12.0 (bardisty)",
+      "url": "https://github.com/bardisty/comfyui-minimax-h3-pro/releases/tag/v0.12.0",
+      "version": "v0.12.0 (2026-12-22, HEAD 4d8a147); diff from v0.10.1; Hi-Res Size cache, Remake window_seeds, Video to 24 fps, stricter local writer",
+      "date": "2026-12-23",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.25.0",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.25.0 (fe821a5, 2026-12-23); diff from 0.24.7; opt-in Tela 0.5.26, resident H3 Image V2 worker, selective VRAM handoff",
+      "date": "2026-12-23",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-StrataRing v0.1.8",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.8 (f3bcd41, 2026-12-23); diff from v0.1.7; pre-load downstream LoRA patch interception fix",
+      "date": "2026-12-23",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-TelaBridge 1.0.3+ (strayly)",
+      "url": "https://github.com/strayly/ComfyUI-TelaBridge",
+      "version": "1.0.3+ (38d840a, 2026-12-23); diff from 1.0.1; English UI, 48kHz audio sync fix, local-only media & output-path security fix",
+      "date": "2026-12-23",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Zuanfilm-Emulsion v1.0.0",
+      "url": "https://github.com/zuanfilm/Zuanfilm-Emulsion",
+      "version": "v1.0.0 (2026-12-22); latent-space film emulsion rendering node for MiniMax H3 Image, FLUX.2 Klein, etc.",
+      "date": "2026-12-23",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "BSAI-ComfyUI-H3-Film-Factory (xm6018924)",
+      "url": "https://github.com/xm6018924/BSAI-ComfyUI-H3-Film-Factory",
+      "version": "HEAD 8dec4d6 (2026-12-23)",
+      "date": "2026-12-23",
+      "verdict": "rejected",
+      "tiers": []
+    },
+    {
+      "name": "ComfyUI-Tela v0.8.2 (6xiaowu9)",
+      "url": "https://github.com/6xiaowu9/ComfyUI-Tela/releases/tag/v0.8.2",
+      "version": "v0.8.2 (0b6cc96, 2026-12-23); skipped (still no LICENSE file; ComfyUI-Mie-Tela 0.25.0 covers tela 0.5.26)",
+      "date": "2026-12-23",
+      "verdict": "skipped",
+      "tiers": []
+    },
+    {
+      "name": "inlineresearch/minimax-h3-pixel-art-lora",
+      "url": "https://huggingface.co/inlineresearch/minimax-h3-pixel-art-lora",
+      "version": "2026-12-23; skipped (niche pixel-art style LoRA spotted on @SD_Tutorial)",
+      "date": "2026-12-23",
+      "verdict": "skipped",
       "tiers": []
     }
   ]

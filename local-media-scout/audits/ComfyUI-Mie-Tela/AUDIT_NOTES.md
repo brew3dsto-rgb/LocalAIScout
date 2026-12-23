@@ -16,3 +16,14 @@
 - **url**: https://github.com/MieMieeeee/ComfyUI-Mie-Tela/commit/d2436dd
 - **verdict**: clean but phones home (unchanged from 0.24.4)
 - **changes**: Adds `plato.py` (132 lines, local PyTorch Ridge/Procrustes affine projection for optional H3 Plato Keys with Qwen3-VL 2B/4B/8B donor encoders), `output_latent.py` + `js/output_latent.js` (direct `.latent` file loader from ComfyUI output with symlink and path-traversal guards), and workflow paste fixes. Zero new network endpoints, zero `eval`/`exec`, zero pickle files. Unchanged phones-home behaviour: downloads SHA-256-pinned `tela` archives from `github.com/sfumato-ai/tela` when `TELA_EXECUTABLE` is unset.
+
+
+---
+
+# Diff audit 2026-12-23: 0.25.0 (`d2436dd..fe821a5`)
+
+- Commits: `d2436dd..fe821a5` (2026-12-22/23; `Release 0.25.0 with Tela 0.5.26 support`, PR #41 keeping Tela 0.5.26 opt-in, resident worker for H3 Image V2, selective VRAM handoff, cancellable runtime downloads).
+- Licence: No `LICENSE` file in repo (unchanged from prior audits).
+- Findings: `install.py` retains SHA-256 checksum verification against approved release hashes from `github.com/sfumato-ai/tela` when `TELA_EXECUTABLE` is unset (and optional SHA-256-pinned FFmpeg from `github.com/FFmpeg-Builds`). No new external domains, telemetry, or obfuscated code introduced. Setting `TELA_EXECUTABLE` to a local binary keeps runtime fully offline.
+
+## Verdict: clean but phones home (SHA-256-pinned GitHub downloads of `tela` / optional FFmpeg when `TELA_EXECUTABLE` is unset). A static audit is not a guarantee.

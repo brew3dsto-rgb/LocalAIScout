@@ -21,3 +21,15 @@ Select `local LLM (llm input)` (never Claude) and start ComfyUI offline with `un
 - **url**: https://github.com/bardisty/comfyui-minimax-h3-pro/releases/tag/v0.10.1
 - **verdict**: clean but phones home (unchanged from v0.9.0)
 - **changes**: Adds bundled offline prompts (`minimax_h3_pro/example_prompt.py`) for all 12 example workflows (moved to `example_workflows/`), fixes run-report conflict with KJNodes `MiniMax H3 Prompt Weight`, and updates frontend settings/tests. Zero new network endpoints, zero `eval`/`exec`, zero pickle files. Optional Anthropic Claude API remains opt-in; local LLM and bundled-prompt modes are fully offline.
+
+
+---
+
+# Diff audit 2026-12-23: v0.12.0 (`ff115a1..v0.12.0`, HEAD `4d8a147`)
+
+- Release: https://github.com/bardisty/comfyui-minimax-h3-pro/releases/tag/v0.12.0 (2026-12-22; plus v0.11.0 on 2026-12-21)
+- Licence: GPL-3.0. CI-tested via GitHub Actions (`ci: release only what passes every test`).
+- What's new: Hi-Res Size node (changing `hires_scale` no longer re-renders pass 1), Remake Chunked Sampler `window_seeds` per-window re-rolls + `--gpu-only` fix, Video to 24 fps node (without external FFmpeg), stricter local prompt writer (saves to disk, retries missing dialogue, stops early on incomplete output), clearer Fast Sampling fallback messages.
+- Findings: new `urllib` / `api.comfy.org` and `subprocess` lines in the diff are confined to CI/release-verification scripts, not runtime ComfyUI nodes. Runtime network behavior is unchanged from v0.10.1: optional Anthropic API calls only when Claude is chosen as prompt writer (local LLM mode stays offline).
+
+## Verdict: clean but phones home (optional Anthropic API only if selected; local LLM mode is offline). A static audit is not a guarantee.

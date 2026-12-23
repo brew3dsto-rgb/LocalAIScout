@@ -14,3 +14,16 @@ Static diff audit on an isolated box (code read, never executed). **A static aud
 
 ## Verdict: clean
 Pre-place the `safetensors` upscaler/LoRA weights locally and start ComfyUI offline with `unshare -rn` or `firejail --net=none`.
+
+
+---
+
+# Diff audit 2026-12-23: v3.0 (`84f4245..6776c5b`)
+
+- Commit: `6776c5b` (2026-12-22, `feat(v3.0): V3 temporal upscaler support, Ultra V2 workflow & updated demos`)
+- Weights: https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x (`minimax_h3_temporal_upscaler_4x_desmear_v3_bf16.safetensors`, 661 MB; experimental `v3b_rf_exp_bf16.safetensors`, 704 MB — all `.safetensors`)
+- Licence: No `LICENSE` file in repo (unchanged from prior audits).
+- Code diff (`84f4245..6776c5b`): touches only `__init__.py`, `temporal_checkpoint.py`, `pyproject.toml`, workflow JSONs (`05_MiniMax_H3_Ultra_V2.json`), and documentation/demos.
+- Findings: zero network calls, zero install hooks, zero `eval`/`exec`/`subprocess`/`base64`, `.safetensors` weights only.
+
+## Verdict: clean. A static audit is not a guarantee.

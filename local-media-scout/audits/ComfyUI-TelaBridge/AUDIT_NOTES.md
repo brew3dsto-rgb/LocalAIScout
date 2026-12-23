@@ -15,3 +15,14 @@ Static audit on an isolated box (code read, never executed). **A static audit is
 
 ## Verdict: clean
 Brand-new 0-star repo, so pin the audited commit and start ComfyUI offline with `unshare -rn` or `firejail --net=none`.
+
+
+---
+
+# Diff audit 2026-12-23: 1.0.3+ (`5098752..38d840a`)
+
+- Commits: `5098752..38d840a` (2026-12-20..2026-12-23; unified dual-mode nodes, 48 kHz stereo audio sync fix in concat, full English UI with Chinese locales, and security fix `2a90e52` locking output paths inside ComfyUI's `output` directory and rejecting non-local URLs like `http://`, `rtsp://`, `concat:` in FFmpeg inputs).
+- Licence: MIT. Tag-triggered GitHub Actions publish workflow.
+- Findings: zero network calls (`net: 0`), `subprocess` used solely for local FFmpeg invocations with validated local file paths, `.safetensors` only.
+
+## Verdict: clean. A static audit is not a guarantee.

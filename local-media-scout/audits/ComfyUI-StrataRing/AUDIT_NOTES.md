@@ -13,3 +13,14 @@
 - No hardcoded URLs or IPs in code. No eval/exec/base64/subprocess. No install hooks, no dependencies declared. No binaries or weights.
 
 ## Verdict: clean. A static audit is not a guarantee.
+
+
+---
+
+# Diff audit 2026-12-23: v0.1.8 (`a0c7abb..f3bcd41`)
+
+- Commit: `f3bcd41` (2026-12-23, `fix(lora): intercept downstream LoRA patches pre-load & add numeric __getattr__ (v0.1.8)`)
+- Licence: Apache-2.0 (`LICENSE` file).
+- Code diff: 4 files changed (`nodes.py`, `ring_streamer.py`, `pyproject.toml`, `tests/test_ring_parity.py`). Zero network calls, zero subprocess/exec/eval, zero new dependencies.
+
+## Verdict: clean (node pack). A static audit is not a guarantee.
