@@ -1700,6 +1700,140 @@
       "date": "2026-12-23",
       "verdict": "skipped",
       "tiers": []
+    },
+    {
+      "name": "Comfy-Org/ComfyUI v0.50.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "version": "v0.50.0 (2026-12-23); resident quantized GEMM (#17861), H3 stills tile-row batching (#18572), ForecastCache (#18626), Muse-Glimmer-1.5-30B (#18589), Kandinsky ImageSR 2.0, tokenizers-only",
+      "date": "2026-12-24",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.26.1",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.26.1 (e436bfc, 2026-12-24); diff from 0.25.0; FaceFix detection & portrait workflows, Tela Extend (--extend), ControlNet, Tuning, Audio locks, Ref2VA per-picture controls",
+      "date": "2026-12-24",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "MiniMax-H3-Image Exact-adaLN NVFP4 (lepetitprince716-prog / kefallrain)",
+      "url": "https://github.com/lepetitprince716-prog/minimax-h3-image-exact-adaln-nvfp4",
+      "version": "HEAD 837f812 (2026-12-24); 12.61 GB NVFP4 safetensors + zero-custom-node ComfyUI workflows (MIT scripts; MiniMax-H3-Image Community License weights)",
+      "date": "2026-12-24",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti"
+      ]
+    },
+    {
+      "name": "ComfyUI-H3-TTS v0.1.0 (javawock7618)",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-TTS",
+      "version": "v0.1.0 (568a8ba, 2026-12-24); MIT; all-in-one MiniMax-H3 TTS & V2A lip-sync node with chained-ccw, PIC 1-4 slots, zero external deps",
+      "date": "2026-12-24",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Alissonerdx/Minimax-H3-ComfyUI Face Motion v1.0 (Ref2VA) LoRAs",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/tree/main/loras",
+      "version": "v1.0 (2026-12-23); 384p/512p full (310 MB) + fro98 pruned (28-44 MB) safetensors LoRAs spotted on @SD_Tutorial",
+      "date": "2026-12-24",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "SnapRef-Moss-v4 v4.1.0 (0ppxnhximxr)",
+      "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+      "version": "v4.1.0 (05ca53f, 2026-12-23); Apache-2.0; MOSS-Image Base reference adapter (FP32 2.91 GB / FP8 740 MB safetensors) + ComfyUI node",
+      "date": "2026-12-24",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Lightricks/LTX-Desktop v1.3.5",
+      "url": "https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.3.5",
+      "version": "v1.3.5 (2026-12-24); diff from v1.3.4; queue pause/resume, multi-shot script enhancement with @ image chips, local Qwen 3.5 9B prompt enhancement",
+      "date": "2026-12-24",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Clapboard v7v (ratneshjha)",
+      "url": "https://github.com/ratneshjha/Clapboard/releases/tag/v7v",
+      "version": "v7v (c06db69, 2026-12-23); diff from v7u; llama.cpp local preset, chained-still toggle, headshot resend, Place photo priority/lighting fix",
+      "date": "2026-12-24",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ComfyUI-QuantFunc v0.0.25-engine-0.0.30",
+      "url": "https://github.com/QuantFunc/ComfyUI-QuantFunc/releases/tag/v0.0.25-engine-0.0.30",
+      "version": "v0.0.25-engine-0.0.30 (2026-12-24)",
+      "date": "2026-12-24",
+      "verdict": "rejected (unchanged structural blocker: closed-source engine binary from releases.quantfunc.com on Cloudflare R2)",
+      "tiers": []
+    },
+    {
+      "name": "TTS-Audio-Suite v6.3.3 (diodiogod)",
+      "url": "https://github.com/diodiogod/TTS-Audio-Suite",
+      "version": "v6.3.3 (87a5833, 2026-12-24)",
+      "date": "2026-12-24",
+      "verdict": "rejected (unchanged structural blocker: 96 KB PyTorch-mutating install.py and unpinned deps)",
+      "tiers": []
     }
   ]
 }

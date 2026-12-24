@@ -13,3 +13,14 @@ Audited 2026-12-20 on the box (static review only; no code executed).
   2. Optional cloud endpoints in `writer.py` (`generativelanguage.googleapis.com`, `integrate.api.nvidia.com`) and `cloud.py` (`queue.fal.run`, `rest.alpha.fal.ai`, `api.ideogram.ai`) are contacted only if the user selects cloud providers and supplies API keys.
 - **subprocess / hygiene**: `subprocess` is used only for `ffmpeg` (clip stitching/probing/audio extraction) and `xdg-open`. Zero `eval`/`exec`, zero pickle weights. Minor hygiene note: `tools/__pycache__/voice_check.cpython-313.pyc` is committed in git; delete `__pycache__` before running.
 - **tiers**: 5070ti-4070tisuper-64gb, 5090-3090-96gb, 5090, 5080-5070ti, 4070tisuper, 3090
+
+---
+
+# Diff audit 2026-12-24: v7v (`v7u..v7v`)
+
+- Repo: https://github.com/ratneshjha/Clapboard (release `v7v`, commit `c06db69`, 2026-12-23)
+- Licence: MIT
+- Scope: 6 files changed (+93 / -19 lines): `README.md`, `app.py`, `build-windows.bat`, `h3.py`, `static/index.html`, `writer.py`. Adds one-click local `llama.cpp` preset (`http://127.0.0.1:8080/v1`), chained-still toggle, headshot resend on chained stills, and Place photo priority/lighting fixes.
+- Findings: Zero new external URLs, telemetry, eval/exec, or install hooks. Unchanged phones-home behaviour: communicates with local ComfyUI/Ollama/llama.cpp, with optional external API endpoint only if configured by the user.
+
+## Verdict: clean but phones home (local ComfyUI/Ollama/llama.cpp endpoints; optional external LLM API only if configured). A static audit is not a guarantee.

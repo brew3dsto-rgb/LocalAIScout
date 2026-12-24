@@ -27,3 +27,14 @@
 - Findings: `install.py` retains SHA-256 checksum verification against approved release hashes from `github.com/sfumato-ai/tela` when `TELA_EXECUTABLE` is unset (and optional SHA-256-pinned FFmpeg from `github.com/FFmpeg-Builds`). No new external domains, telemetry, or obfuscated code introduced. Setting `TELA_EXECUTABLE` to a local binary keeps runtime fully offline.
 
 ## Verdict: clean but phones home (SHA-256-pinned GitHub downloads of `tela` / optional FFmpeg when `TELA_EXECUTABLE` is unset). A static audit is not a guarantee.
+
+---
+
+# Diff audit 2026-12-24: 0.26.1 (`fe821a5..e436bfc`)
+
+- Repo: https://github.com/MieMieeeee/ComfyUI-Mie-Tela (commit `e436bfc`, 2026-12-24)
+- Scope: 50 files changed (+19,472 / -108 lines, mostly example workflows and unit tests). Adds `face_detection.py` (FaceFix detection & portrait workflows using standard Impact `BBOX_DETECTOR` inputs), `extend_node.py` (Tela `--extend` continuation anchors), `controlnet_node.py`, `tuning_node.py`, `runtime_tuning.py`, `h3_canvas.py`, and Ref2VA per-picture Size/Prompt Only controls.
+- Licence: No `LICENSE` file in repo (unchanged from prior audits).
+- Findings: `face_detection.py` contains zero network calls, zero bundled pickle weights, and zero hidden downloads. `install.py` only adds feature flags to `RUNTIME_FEATURES` for already-approved `tela` 0.5.19–0.5.26 binaries and retains SHA-256 checksum verification against `github.com/sfumato-ai/tela` releases when `TELA_EXECUTABLE` is unset. No telemetry, eval/exec, or obfuscation.
+
+## Verdict: clean but phones home (SHA-256-pinned GitHub downloads of `tela` / optional FFmpeg when `TELA_EXECUTABLE` is unset). A static audit is not a guarantee.
