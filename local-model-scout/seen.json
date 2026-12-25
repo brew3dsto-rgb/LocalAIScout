@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
+    {
+      "name": "LoyalAI/Loyal-Puli-1.5-30B-GGUF",
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B-GGUF",
+      "version": "2026-12-24 8:03 AM ET: official GGUF ladder (TQ1_G 7.60 GB + llama.cpp-puli-tq1g.patch CPU/Metal only, plus stock Q4_K_M 16.94 GB, Q5_K_M 19.81 GB, Q6_K 22.87 GB, Q8_0 29.61 GB); No Anthropic License v1.0",
+      "date": "2026-12-25",
+      "verdict": "clean (see audits/loyal-puli-1.5-30b-gguf/AUDIT_NOTES.md; TQ1_G patch has CPU/Metal kernels only, no CUDA)"
+    },
+    {
+      "name": "AtomicChat/Hy4.1-flash-GGUF & Hy4.1-flash-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Hy4.1-flash-GGUF",
+      "version": "2026-12-24 2:55 PM ET & 2026-12-25 5:36 AM ET: Tencent 220B-A12B LatentMoE + Engram AD-Q5_K-Q4_K GGUF (97.78 GB weights + 35.64 GB IQ4_NL Engram = 133.42 GB, text-only, SHA256SUMS; Uncensored experimental, use no_think); Tencent Hy License",
+      "date": "2026-12-25",
+      "verdict": "not audited (weights-only GGUF with SHA256SUMS; fits 5090-3090-96gb tier only)"
+    },
+    {
+      "name": "bartowski/armstrong64_Voidspark-26B-A4B-GGUF",
+      "url": "https://huggingface.co/bartowski/armstrong64_Voidspark-26B-A4B-GGUF",
+      "version": "2026-12-24 2:04 PM ET: 30-file imatrix GGUF ladder (IQ2_XXS 10.60 GB to Q8_0 27.64 GB, bf16 51.98 GB, mmproj 1.19 GB) of 5-way Karcher Mean Gemma 4 26B-A4B RP/creative merge with untied output head",
+      "date": "2026-12-25",
+      "verdict": "not audited (weights-only GGUF from bartowski)"
+    },
+    {
+      "name": "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF (patch-unsloth)",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "version": "2026-12-25 2:02 AM ET: layer-configurable GGUF abliteration patcher (patch-unsloth-Muse-Glimmer-1.5-30B-dec.py + 53.18 GB patch-unsloth-all shards) for unsloth/ISTA-DASLab/ggml-org Muse-Glimmer-1.5-30B GGUFs; Apache-2.0",
+      "date": "2026-12-25",
+      "verdict": "clean (see audits/huihui-muse-glimmer-1.5-30b-patch/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "version": "v0.36.0 stable (2026-12-25 5:21 AM ET, 1,055 commits): Qwen4 MoE + NVFP4, Amazon-FMR Ergo, Molmo3, NVFP4/FP8 hybrid KV cache (#69031), Humming WNA16 linear (#69020/#73517), ~3x Triton sampler (#66792), Qwen4Exp SM80-SM121 kernels, Rust Anthropic /v1/messages",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); major stable release"
+    },
+    {
+      "name": "exllamav3 & tabbyAPI",
+      "url": "https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.6",
+      "version": "ExLlamaV3 v1.7.6 stable (2026-12-25 12:07 AM ET) + TabbyAPI HEAD e3fead4 (3:44 AM ET): faster GEMM kernels & autotuner, Inkling-2 TP, DFly2.1 Hy-v4.1 drafter, Muse-Glimmer-1.5 DFlash2 & vision overflow fixes, MTP cache_seqlens race fix (#842)",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); notable stable release"
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+      "version": "b13710 pre-release (2026-12-25 12:44 AM ET, 23 commits since b13687): skip startup mmap prefetch for host-resident MoE experts (#35518), server embeddings pool span API (#34451)",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); notable MoE offload startup improvement"
+    },
+    {
+      "name": "ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "version": "v0.40.26 stable + HEAD 74d2531: Muse Glimmer 1.0/1.5 tool-calling fixes (#20728/#20855), faster Responses API streaming (#20733), empty tool-call args fix (#20595), Anthropic context-limit reporting (#20774)",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); stable promotion"
+    },
+    {
+      "name": "ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp/commit/0a394f9",
+      "version": "HEAD 0a394f9 (2026-12-24 12:47 PM ET): fix BF16_R16 expert repacking without AVX512_BF16 (#3308), sort CUDA indexer top-k indices (#3299)",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); notable CPU/CUDA fixes"
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang/commit/86ca620",
+      "version": "v1.0.1 latest tag; HEAD 86ca620 (2026-12-25 7:46 AM ET): NVFP4_AWQ pre_quant_scale sharding & Marlin scaling fix (#58563), FP8 shared-expert serving for Kimi-K3.1-Pro VLM (#52222), ViT patch limits (#31326)",
+      "date": "2026-12-25",
+      "verdict": "not audited (upstream core); notable NVFP4/FP8 fixes"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt/commit/714ed48",
+      "version": "v0.11.0 latest tag; HEAD 714ed48 (2026-12-25 7:49 AM ET): sm_120 decode optimizations (hc_fp8_mix Q8 fusion, moe_tile tuning, dense_sk __ldcs, #4066)",
+      "date": "2026-12-25",
+      "verdict": "clean but phones home (optional /docs & /redoc load unpkg.com; build from source; see audits/basalt/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Hy4.1-flash EXL3 community quants (Honkware, Xylolabs, FaustianDeal)",
+      "url": "https://huggingface.co/Xylolabs/Hy4.1-flash-EXL3-2.25bpw",
+      "version": "2026-12-24: EXL3 builds from 2.0bpw (57.10 GiB) to 3.5bpw-K8 (126.11 GiB)",
+      "date": "2026-12-25",
+      "verdict": "other (not passed on: even 2.0bpw exceeds 56 GB VRAM ceiling of highest tier for VRAM-only ExLlamaV3)"
+    },
+    {
+      "name": "bartowski/Hy4.1-flash-GGUF",
+      "url": "https://huggingface.co/bartowski/Hy4.1-flash-GGUF",
+      "version": "2026-12-25 2:21 AM ET: imatrix + mmproj uploaded; GGUF quant files not yet uploaded at sweep time",
+      "date": "2026-12-25",
+      "verdict": "other (not passed on: incomplete upload at sweep time; recheck next sweep)"
+    },
+    {
+      "name": "TensorFold v1.4.10",
+      "url": "https://x.com/ashxhart/status/2136405607280160914",
+      "version": "2026-12-25 5:16 AM ET: .tfsnap mid-generation snapshot/resume",
+      "date": "2026-12-25",
+      "verdict": "other (not passed on: custom compiled Python runtime targeting unified memory; not audited)"
+    },
+    {
+      "name": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "version": "2026-12-24 5:54 PM ET: 0.8B 16-in-1 domain merge",
+      "date": "2026-12-25",
+      "verdict": "other (not passed on: 0.8B tiny model, outside frontier-trailing local LLM scope)"
+    },
     {
       "name": "LoyalAI/Loyal-Puli-1.5-30B",
       "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
