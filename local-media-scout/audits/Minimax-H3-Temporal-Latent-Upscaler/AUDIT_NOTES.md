@@ -27,3 +27,9 @@ Pre-place the `safetensors` upscaler/LoRA weights locally and start ComfyUI offl
 - Findings: zero network calls, zero install hooks, zero `eval`/`exec`/`subprocess`/`base64`, `.safetensors` weights only.
 
 ## Verdict: clean. A static audit is not a guarantee.
+
+## Incremental Diff Audit (2026-12-25, commit `2076564`, Ultra V2.1)
+- **Diff range:** `6776c5b..2076564` (4 files: `__init__.py`, `workflows/06_MiniMax_H3_Ultra_V2.1.json`, `README.md`, `WORKFLOW_LEDGER.md`).
+- **Changes:** Adds Pi-H3 1.5 Ultra V2.1 workflow, `turbo_5step`/`6step`/`8step` and `piflow_4step`/`5step` schedules, and extends Auto-OOM Guard to unload text encoders / auxiliary models before Pass-1 on `<= 16.5 GB` VRAM GPUs.
+- **Security check:** Zero new imports, zero network calls, zero install hooks, `.safetensors` only.
+- **Verdict:** **clean**

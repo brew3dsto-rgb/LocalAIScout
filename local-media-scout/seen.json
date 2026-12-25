@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1834,6 +1834,93 @@
       "date": "2026-12-24",
       "verdict": "rejected (unchanged structural blocker: 96 KB PyTorch-mutating install.py and unpinned deps)",
       "tiers": []
+    },
+    {
+      "name": "dheeai/ComfyUI-H3-CrispVAE v0.3.0 + indhic-ai/MiniMax-H3-CrispVAE",
+      "url": "https://github.com/dheeai/ComfyUI-H3-CrispVAE",
+      "version": "v0.3.0 (d5081ea, 2026-12-24/25); native comfy_kitchen INT8 ConvRot-256 + unified H3 encode/CrispVAE decode safetensors (2.23 GiB INT8 / 3.73 GiB BF16)",
+      "date": "2026-12-25",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "CCpt5/ComfyUI-H3AltAngle v1.0.0",
+      "url": "https://github.com/CCpt5/ComfyUI-H3AltAngle",
+      "version": "v1.0.0 (874e803, 2026-12-24); MIT; standalone alternate-camera-angle split-screen nodes for MiniMax-H3 with zero extra dependencies",
+      "date": "2026-12-25",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "HyRo34/Minimax-H3-Temporal-Latent-Upscaler Ultra V2.1",
+      "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "version": "HEAD 2076564 (2026-12-24); diff from 6776c5b; Pi-H3 1.5 Ultra V2.1 workflow, turbo/piflow schedules, Pass-1 Auto-OOM Guard for <=16.5 GB cards",
+      "date": "2026-12-25",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Lomchat/minimax-h3-fast-cpp",
+      "url": "https://github.com/Lomchat/minimax-h3-fast-cpp",
+      "version": "HEAD 69de6ce (2026-12-25); MIT; C++/CUDA patches for stable-diffusion.cpp/ggml (35x BigVGAN Audio VAE, 2.3x Sol-H3-VAE), offline pi-H3 1.5 ConvRot-256 merger, experimental Blackwell NVFP4 GEMM",
+      "date": "2026-12-25",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "version": "v1.0 (2026-12-25); 33B unified T2VA/I2VA/FL2VA/Ref2VA/Composed2VA Base & 6-step Turbo safetensors (31.7 GiB INT8/FP8, 61.7 GiB BF16; MiniMax-H3 Community License with territory restrictions)",
+      "date": "2026-12-25",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "Clapboard v7y (ratneshjha)",
+      "url": "https://github.com/ratneshjha/Clapboard/releases/tag/v7y",
+      "version": "v7y (c3dc661, 2026-12-24); diff from v7v; Locations used panel, Ollama Reasoning choice, writer costume toggle fix, own-clothes fallback",
+      "date": "2026-12-25",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
     }
   ]
 }

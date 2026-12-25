@@ -24,3 +24,9 @@ Audited 2026-12-20 on the box (static review only; no code executed).
 - Findings: Zero new external URLs, telemetry, eval/exec, or install hooks. Unchanged phones-home behaviour: communicates with local ComfyUI/Ollama/llama.cpp, with optional external API endpoint only if configured by the user.
 
 ## Verdict: clean but phones home (local ComfyUI/Ollama/llama.cpp endpoints; optional external LLM API only if configured). A static audit is not a guarantee.
+
+## Incremental Diff Audit (2026-12-25, release `v7y`, commit `c3dc661`)
+- **Diff range:** `v7v..v7y` (7 files: `app.py`, `h3.py`, `writer.py`, `static/index.html`, `static/hi.js`, `README.md`, `README.hi.md`).
+- **Changes:** Adds Locations used panel on Story tab, Ollama Reasoning choice, fixes unticking writer costume planning when a costume list already exists, and prompts characters without outfit photos/written costumes to wear their own clothes.
+- **Security check:** Zero new external domains, telemetry, or install hooks; retains prior verdict (optional cloud LLM / fal.ai endpoints alongside local Ollama/llama.cpp + local ComfyUI).
+- **Verdict:** **clean but phones home (optional)**
