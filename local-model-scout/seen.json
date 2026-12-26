@@ -1,7 +1,119 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
+    {
+      "name": "bartowski/migtissera_Tess-4.5-Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/bartowski/migtissera_Tess-4.5-Qwen4-35B-A3B-GGUF",
+      "version": "2026-12-26 7:45 AM ET: 32-file imatrix GGUF ladder (IQ1_M 21.80 GB, IQ3_XXS 27.92 GB, Q3_K_M 29.28 GB, Q4_K_M 36.13 GB, Q5_K_M 41.77 GB, Q6_K 53.66 GB, Q8_0 60.31 GB, bf16 112.81 GB + mmproj 0.90 GB); Apache 2.0",
+      "date": "2026-12-26",
+      "verdict": "not audited (weights-only GGUF from bartowski)"
+    },
+    {
+      "name": "bartowski/Hy4.1-flash-GGUF (full ladder)",
+      "url": "https://huggingface.co/bartowski/Hy4.1-flash-GGUF",
+      "version": "2026-12-25 7:14 AM ET: full 90-file imatrix GGUF ladder uploaded (IQ1_S 70.90 GB, IQ1_M 74.99 GB, IQ4_XS 123.11 GB, IQ4_NL 133.87 GB, Q4_K_M 136.31 GB + mmproj 0.97-1.04 GB); Tencent Hy License",
+      "date": "2026-12-26",
+      "verdict": "not audited (weights-only GGUF from bartowski; fits 5090-3090-96gb and 5070ti-4070tisuper-64gb MoE offload)"
+    },
+    {
+      "name": "bartowski/INTELLECT-4-GGUF",
+      "url": "https://huggingface.co/bartowski/INTELLECT-4-GGUF",
+      "version": "2026-12-26 7:01 AM ET: 111-file imatrix GGUF ladder (IQ1_S 62.98 GB, IQ1_M 71.05 GB, IQ3_XS 127.36 GB, Q3_K_M 129.73 GB, IQ3_M 134.07 GB); MIT",
+      "date": "2026-12-26",
+      "verdict": "not audited (weights-only GGUF from bartowski; fits 5090-3090-96gb and 5070ti-4070tisuper-64gb MoE offload)"
+    },
+    {
+      "name": "SuperLogic/Qwen4-35B-A3B-abliterated-Dflash2-GGUF + zgsndzq/qwen4-35b-flash2",
+      "url": "https://github.com/zgsndzq/qwen4-35b-flash2",
+      "version": "2026-12-26 4:14 AM ET: v1.0.0 engine (commit 10835f5, MITNC-1.0) + abliterated IQ3_XXS trunk 15.05 GB + DFlash2 pack 0.22 GB + mmproj 0.90 GB (Apache 2.0)",
+      "date": "2026-12-26",
+      "verdict": "clean (see audits/qwen4-35b-flash2/AUDIT_NOTES.md; build from source on Linux, skip Windows zip, use --offline)"
+    },
+    {
+      "name": "llm-jp/llm-jp-4.2-8b-thinking (GGUF & FP8)",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+      "version": "2026-12-25 12:42 AM ET: NII Japan 8B EN/JA reasoning model (Q4_K_M 5.50 GB, BF16 17.19 GB, FP8 10.20 GB); Apache 2.0",
+      "date": "2026-12-26",
+      "verdict": "not audited (official NII weights-only release)"
+    },
+    {
+      "name": "master-is-six/Gemma-4-12B-RP-Uncensored-Abliterated-GGUF",
+      "url": "https://huggingface.co/master-is-six/Gemma-4-12B-RP-Uncensored-Abliterated-GGUF",
+      "version": "2026-12-26 7:40 AM ET: EN/ZH RP + vision abliterated Gemma 4 12B (Q3_K_M 6.09 GB to Q5_K_M 8.55 GB + mmproj 0.18 GB); Gemma License inherited",
+      "date": "2026-12-26",
+      "verdict": "not audited (weights-only GGUF)"
+    },
+    {
+      "name": "Xylolabs/Ling-3.3-flash-GGUF (inclusionAI/Ling-3.3-flash)",
+      "url": "https://huggingface.co/Xylolabs/Ling-3.3-flash-GGUF",
+      "version": "2026-12-26 5:53 AM ET: Ant Group 560B-A25B multimodal MoE 1M ctx GGUF (IQ1_M 139.07 GB 4 shards, IQ2_S 170.97 GB); MIT",
+      "date": "2026-12-26",
+      "verdict": "not audited (weights-only GGUF; IQ1_M tight/borderline fit on 5090-3090-96gb only, too large for other tiers)"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "version": "v0.11.0 latest tag; HEAD 60762af (2026-12-26 7:32 AM ET): shared RAM expert tier across split stages (#3547), Blackwell NVFP4 MoE bulk TMA (#4633), AVX2 STQ-PAIR1 W16 CPU decode, Gemma 4 prompt attention tiling",
+      "date": "2026-12-26",
+      "verdict": "clean but phones home (optional /docs & /redoc load unpkg.com; build from source; see audits/basalt/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "version": "HEAD 34eb4f6 (2026-12-26 2:23 AM ET): CUDA get_rows for BF16 (#3331), -nkvo recurrent snapshot fix (#3333), keep accepted draft tokens after stop (#3334), NemoChonk sparse attention mask (#3311)",
+      "date": "2026-12-26",
+      "verdict": "clean (well-known core fork)"
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "version": "b13721 pre-release (2026-12-26 4:58 AM ET): gemma4 contiguous per-layer input embeddings for multi-device splits (#31793); remaining commits SYCL/OpenCL/Vulkan",
+      "date": "2026-12-26",
+      "verdict": "clean (well-known core repo)"
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "version": "v1.0.1 latest tag; HEAD a143c7e (2026-12-26 7:17 AM ET): w4afp8 ignored_layers (#39250), cutedsl_bf16_gemm contiguous guard (#59577), KimiK3 parser fix (#59017)",
+      "date": "2026-12-26",
+      "verdict": "clean (well-known core repo)"
+    },
+    {
+      "name": "ollama",
+      "url": "https://github.com/ollama/ollama",
+      "version": "v0.40.26 latest tag; HEAD 09eb4b8 (2026-12-26 2:36 AM ET): fix memory undercounting in ollama ps (#20886), Anthropic unknown stop reason (#20588)",
+      "date": "2026-12-26",
+      "verdict": "clean (well-known core repo)"
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "version": "v0.36.0 latest tag; HEAD 9fb640b (2026-12-26 7:37 AM ET): Day-0 Ling-3.3-flash support, CuMem wake_up retry (#64465), LoRA prefix-cache versioning (#77789)",
+      "date": "2026-12-26",
+      "verdict": "clean (well-known core repo)"
+    },
+    {
+      "name": "florian862-art/Hy4-flash-Hybrid-Q6_K-NVFP4-Basalt",
+      "url": "https://huggingface.co/florian862-art/Hy4-flash-Hybrid-Q6_K-NVFP4-Basalt",
+      "version": "2026-12-26 7:52 AM ET: 182.11 GB .basalt file",
+      "date": "2026-12-26",
+      "verdict": "other (not passed on: exceeds all six tiers' VRAM+RAM budgets)"
+    },
+    {
+      "name": "Xylolabs/GLM-5.4-EXL3-2.25bpw",
+      "url": "https://huggingface.co/Xylolabs/GLM-5.4-EXL3-2.25bpw",
+      "version": "2026-12-26 5:12 AM ET: 212.68 GB EXL3",
+      "date": "2026-12-26",
+      "verdict": "other (not passed on: exceeds all six tiers' VRAM budgets)"
+    },
+    {
+      "name": "nokeepai/Qwen4-35B-A3B-Unbound-NVFP4",
+      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-NVFP4",
+      "version": "2026-12-26 6:13 AM ET: 46.88 GB NVFP4 safetensors",
+      "date": "2026-12-26",
+      "verdict": "other (not passed on: exceeds single 32 GB Blackwell VRAM; dual-GPU tiers have non-Blackwell second cards)"
+    },
     {
       "name": "LoyalAI/Loyal-Puli-1.5-30B-GGUF",
       "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B-GGUF",
