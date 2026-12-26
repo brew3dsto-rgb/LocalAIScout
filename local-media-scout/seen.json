@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1920,6 +1920,76 @@
         "5080-5070ti",
         "4070tisuper",
         "3090"
+      ]
+    },
+    {
+      "name": "sfumato-ai/tela v0.6.1",
+      "url": "https://github.com/sfumato-ai/tela/releases/tag/v0.6.1",
+      "version": "v0.6.1 (f606750, 2026-12-25); BSL 1.1; multi-threaded EncodePool tokenizer + utf8proc, #549 H3 image two-pass ref fix, overlong audio fix, NVML memory accounting hardening, CI-built Linux cu134/cu128 tarballs",
+      "date": "2026-12-26",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "NikoDemon80/ComfyUI-H3-Motion-Context v1.0.0",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context/releases/tag/v1.0.0",
+      "version": "v1.0.0 (4f4771d, 2026-12-25); GPL-3.0; Nexus one-node H3 chaining/takes/upscale/48fps/sharpening/audio-track, Story local-LLM film planner, 8/16/24/32 GB memory planning; adds user-triggered Civitai SHA-256 LoRA lookup in web/h3_nexus.js",
+      "date": "2026-12-26",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Alissonerdx/Minimax-H3-ComfyUI LMS v1.0 Repair + Motion Transfer v2.0 (Ref2VA) LoRAs",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/lms-repair.md",
+      "version": "2026-12-26; MiniMax-H3 Community License; safetensors LoRAs (61.4 MB / 105.9 MB LMS v1.0 Repair second-pass Ref2VA fast-motion artifact repair + 394.7 MB / 1.24 GB Motion Transfer v2.0 Ref2VA) + core-node ComfyUI workflow",
+      "date": "2026-12-26",
+      "verdict": "clean (weights only)",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "matlowai/ComfyUI-MAINodes v1.2.17",
+      "url": "https://github.com/matlowai/ComfyUI-MAINodes",
+      "version": "v1.2.17 (pushed 2026-12-22, surfaced 2026-12-25); GPL-3.0; MiniMax-H3 Motion Lab (test-time de-roping of fast motion), Contact-Sheet multi-view diffusion, Dials steering sliders, E8/E2M1 safetensors loader",
+      "date": "2026-12-26",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ModelsLab/MiniMax-H3-Looped",
+      "url": "https://github.com/ModelsLab/MiniMax-H3-Looped",
+      "version": "2026-12-26; MiniMax-H3 Community License; unified Looped-DiT H3 checkpoint (~78.2 GiB total: 19.53 GiB INT8 DiT + 48.88 GiB BF16 Qwen3-VL + 9.70 GiB VAE + 87 MB BF16 LoopedH3V2Adapter), speech-gated 32 kHz clean audio, zero-blur micro-grain stabilizer; high-VRAM only",
+      "date": "2026-12-26",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5090-3090-96gb"
       ]
     }
   ]
