@@ -3,6 +3,13 @@
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "version": "v1.3.2 (2026-12-27 3:20 AM ET; commit 689603988d84789473f795b675bbe93106859ee0; MIT): scripted 3D engine for agents with MCP server and live preview; watch for future releases",
+      "date": "2026-12-27",
+      "verdict": "clean (see audits/bob/AUDIT_NOTES.md; no telemetry; installers verify binary checksums but not helper scripts)"
+    },
+    {
       "name": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
       "version": "created 2026-12-26 05:14 PM ET; modified 2026-12-27 05:38 AM ET; revision d889a8e",
