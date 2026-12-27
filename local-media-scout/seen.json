@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -1991,6 +1991,37 @@
       "tiers": [
         "5090-3090-96gb"
       ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.28.3",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.28.3 (8e226c8, 2026-12-27); diff from 0.26.1; tela v0.6.1 support, Stage 2 Spark warmup, Prefix Noise, multiple Ref2VA guide videos/voices, Tela Dub Video, f16 dense attention, optional GITHUB_ENDPOINT mirror",
+      "date": "2026-12-27",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "FastVideo/FastH3-Omni-Comfy (resurfaced on X)",
+      "url": "https://huggingface.co/FastVideo/FastH3-Omni-Comfy",
+      "version": "created 2026-10-20; not new, skipped",
+      "date": "2026-12-27",
+      "verdict": "skipped (not new)",
+      "tiers": []
+    },
+    {
+      "name": "Jakevin/Qwen4-35B-A3B-loop-MiMiMo v2.1",
+      "url": "https://huggingface.co/Jakevin/Qwen4-35B-A3B-loop-MiMiMo-BF16",
+      "version": "2026-12-25; custom_code experimental looped MoE; skipped (unproven single-author experiment, needs remote code)",
+      "date": "2026-12-27",
+      "verdict": "skipped",
+      "tiers": []
     }
   ]
 }

@@ -38,3 +38,19 @@
 - Findings: `face_detection.py` contains zero network calls, zero bundled pickle weights, and zero hidden downloads. `install.py` only adds feature flags to `RUNTIME_FEATURES` for already-approved `tela` 0.5.19–0.5.26 binaries and retains SHA-256 checksum verification against `github.com/sfumato-ai/tela` releases when `TELA_EXECUTABLE` is unset. No telemetry, eval/exec, or obfuscation.
 
 ## Verdict: clean but phones home (SHA-256-pinned GitHub downloads of `tela` / optional FFmpeg when `TELA_EXECUTABLE` is unset). A static audit is not a guarantee.
+
+---
+
+# Diff audit 2026-12-27: 0.26.1 -> 0.28.3 (`e436bfc..8e226c8`)
+
+- Repo: https://github.com/MieMieeeee/ComfyUI-Mie-Tela . Releases 0.27.0, 0.28.0, 0.28.1, 0.28.2 and 0.28.3 (latest commit 2026-12-27 3:30 AM ET). Licence: still no LICENSE file; pyproject says MIT in earlier audits.
+- Size: 54 non-test files changed, about 12,200 lines added (mostly example workflows, locale strings and tests).
+- Method: static read of the diff on an isolated box. Nothing was installed or run.
+
+## Findings
+- `runtime_release.json` adds tela v0.6.1 archives from github.com/sfumato-ai/tela/releases. Each Linux SHA-256 (cu128 `265fb605...`, cu134 `f98abb5f...`) matches the digest GitHub reports for the CI-built release asset.
+- `install.py` adds optional mirror support: if the `GITHUB_ENDPOINT` environment variable (the same one ComfyUI-Manager uses) is set, it tries that mirror first and falls back to github.com; the archive SHA-256 is still checked either way. Rejects user:password in mirror URLs and hides mirror paths in logs. Unset by default.
+- New `dub_node.py` (Tela Dub Video) only calls the local tela binary as a subprocess. New temporary files use `numpy.save(..., allow_pickle=False)`.
+- No new HTTP clients beyond the existing urllib downloader, no telemetry or analytics, no eval/exec, no base64 blobs, no hardcoded IPs, no pickle weight files, no new dependencies.
+
+## Verdict: clean but phones home (unchanged): downloads the SHA-256-pinned tela release from github.com (or a mirror you set in GITHUB_ENDPOINT) on install/update, unless a local archive or local tela binary is used. A static audit is not a guarantee.
