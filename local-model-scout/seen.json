@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
@@ -1421,6 +1421,139 @@
       "version": "created 2026-12-20; empty placeholder (.gitattributes only)",
       "date": "2026-12-20",
       "verdict": "other (placeholder; checked and not passed on)"
+    },
+    {
+      "name": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "version": "updated 2026-12-28; 16 GGUFs (10.74–55.73 GB); Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only GGUF; see audits/kujirachan-muse-glimmer-chips-v2/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
+      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
+      "version": "updated 2026-12-27; 4 GGUFs (10.99–13.44 GB); Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only GGUF; see audits/kujirachan-muse-glimmer-chips-v2/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "superbolt-labs/Swift-Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/superbolt-labs/Swift-Qwen4-35B-A3B-GGUF",
+      "version": "completed 2026-12-28; 7 imatrix GGUFs (15.01–37.38 GB) + mmproj + mtp; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only GGUF; see audits/superbolt-swift-qwen4-35b/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "IteraCompute/flint-v1.1-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/flint-v1.1-NVFP4",
+      "version": "created 2026-12-28; 25.09 GB NVFP4 safetensors; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/iteracompute-flint-v1.1-nvfp4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Luni/Muse-Glimmer-1.5-30B-Redline-NVFP4",
+      "url": "https://huggingface.co/Luni/Muse-Glimmer-1.5-30B-Redline-NVFP4",
+      "version": "created 2026-12-28; 17.43 GB NVFP4 safetensors; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only safetensors; see audits/luni-muse-glimmer-redline-nvfp4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+      "url": "https://huggingface.co/T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+      "version": "completed 2026-12-28; Q4_K_M 35.52 GB / Q6_K 50.60 GB / Q8_0 59.08 GB; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/t1bs-agent-venus-35b-heretic/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "TOWIN-AI/Mistral-5-NemoChonk-Nano-95B-A7B-Preview-Uncensored-heretic-NVFP4",
+      "url": "https://huggingface.co/TOWIN-AI/Mistral-5-NemoChonk-Nano-95B-A7B-Preview-Uncensored-heretic-NVFP4",
+      "version": "created 2026-12-28; 66.25 GB NVFP4 safetensors; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/towin-nemochonk-95b-heretic-nvfp4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "IntrinsicBitsResearch/QuantFirefly-Q122T-Qwen3.5-122B-A10B-EXL3-2.500",
+      "url": "https://huggingface.co/IntrinsicBitsResearch/QuantFirefly-Q122T-Qwen3.5-122B-A10B-EXL3-2.500",
+      "version": "created 2026-12-28; 42.04 GB EXL3 2.50 bpw; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/quantfirefly-exl3/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "IntrinsicBitsResearch/QuantFirefly-Q80-Qwen3-Next-80B-A3B-Instruct-EXL3-2.000",
+      "url": "https://huggingface.co/IntrinsicBitsResearch/QuantFirefly-Q80-Qwen3-Next-80B-A3B-Instruct-EXL3-2.000",
+      "version": "created 2026-12-28; 20.88 GB EXL3 2.00 bpw; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/quantfirefly-exl3/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "koolara/nbeerbower_Gemma4-Gutenberg-26B-A4B-Hybrid-Global5-GGUF",
+      "url": "https://huggingface.co/koolara/nbeerbower_Gemma4-Gutenberg-26B-A4B-Hybrid-Global5-GGUF",
+      "version": "created 2026-12-28; 18.99 GB Hybrid-Global5 GGUF; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only GGUF; see audits/koolara-gemma4-gutenberg-26b-hybrid/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "nxtlvltech/Qwen4-35B-A3B-B-Line-DBlaze-V4",
+      "url": "https://huggingface.co/nxtlvltech/Qwen4-35B-A3B-B-Line-DBlaze-V4",
+      "version": "created 2026-12-27; announced 2026-12-28; 0.43–0.80 GB drafter; Apache-2.0",
+      "date": "2026-12-28",
+      "verdict": "clean (weights-only; see audits/nxtlvltech-qwen4-dblaze-v4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Abaddollyon/heathen",
+      "url": "https://github.com/Abaddollyon/heathen",
+      "version": "v0.2.0 (2026-12-28); AGPL-3.0-or-later",
+      "date": "2026-12-28",
+      "verdict": "clean (see audits/heathen/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "version": "v1.3.3 (2026-12-28); MIT",
+      "date": "2026-12-28",
+      "verdict": "clean (re-audited v1.3.3; see audits/bob/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "OpenIntelligenceNet/Ling-3.3-flash-OBLITERATED-GGUF",
+      "url": "https://huggingface.co/OpenIntelligenceNet/Ling-3.3-flash-OBLITERATED-GGUF",
+      "version": "created 2026-12-28; 169.35 GB IQ2_XXS; MIT",
+      "date": "2026-12-28",
+      "verdict": "skipped (exceeds VRAM+RAM on all six tiers; checked and not passed on)"
+    },
+    {
+      "name": "porkr/Muse-Glimmer-1.5-30B-OBLITERATED-NVFP4-assistant",
+      "url": "https://huggingface.co/porkr/Muse-Glimmer-1.5-30B-OBLITERATED-NVFP4-assistant",
+      "version": "created 2026-12-28; 1.87 GB partial file",
+      "date": "2026-12-28",
+      "verdict": "skipped (incomplete checkpoint; checked and not passed on)"
+    },
+    {
+      "name": "inclusionAI/Duo-1.2-distill-quant",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+      "version": "modified 2026-12-28; 47.03 GB diffusion weights",
+      "date": "2026-12-28",
+      "verdict": "skipped (diffusion model, out of scope; checked and not passed on)"
+    },
+    {
+      "name": "Xylolabs/granite-4.2-8b-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/granite-4.2-8b-NVFP4",
+      "version": "modified 2026-12-28; 6.14 GB NVFP4 + parser script",
+      "date": "2026-12-28",
+      "verdict": "skipped (small NVFP4 conversion with unaudited parser; checked and not passed on)"
+    },
+    {
+      "name": "Xylolabs/LFM2.5-8B-A1B-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/LFM2.5-8B-A1B-NVFP4",
+      "version": "created 2026-12-28; 5.16 GB NVFP4; license:other",
+      "date": "2026-12-28",
+      "verdict": "skipped (small NVFP4 conversion, license:other; checked and not passed on)"
+    },
+    {
+      "name": "WynnD/Qwen3.8-Flash-Next-exl3-1.32bpw-v2-EidoCal-QAD",
+      "url": "https://huggingface.co/WynnD/Qwen3.8-Flash-Next-exl3-1.32bpw-v2-EidoCal-QAD",
+      "version": "created 2026-12-28; 1.32 bpw EXL3",
+      "date": "2026-12-28",
+      "verdict": "skipped (experimental ultra-low-bit EXL3, not audited; checked and not passed on)"
     }
   ]
 }
