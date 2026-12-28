@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -2020,6 +2020,269 @@
       "url": "https://huggingface.co/Jakevin/Qwen4-35B-A3B-loop-MiMiMo-BF16",
       "version": "2026-12-25; custom_code experimental looped MoE; skipped (unproven single-author experiment, needs remote code)",
       "date": "2026-12-27",
+      "verdict": "skipped",
+      "tiers": []
+    },
+    {
+      "name": "knoic/ComfyUI-MiniMaxH3-PrefixStream v2.10.0",
+      "url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+      "version": "11172a1; native second-pass latent upscale and steadier long continuations",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "FireIce096/ComfyUI-VOVR-Fast 1.0.0",
+      "url": "https://github.com/FireIce096/ComfyUI-VOVR-Fast",
+      "version": "2105008; one-step video restoration and super-resolution",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "alisson-anjos/ComfyUI-H3-Hourglass 1.1.0",
+      "url": "https://github.com/alisson-anjos/ComfyUI-H3-Hourglass",
+      "version": "0c245ab; faster high-resolution H3 sampling while protecting faces",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "NikoDemon80/ComfyUI-H3-Motion-Context v1.1.2",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "43e3714; live preview, chain fixes and security fixes for H3 clip chains",
+      "date": "2026-12-28",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "ukr8b3g-cmyk/ComfyUI-H3-Continuum v4.0.0",
+      "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum",
+      "version": "f0af78b; reliable continuation from a saved take, with optional acceleration",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "HikariDawn/CodecOPSD-H3-Ref2VA v1.5",
+      "url": "https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA",
+      "version": "c2b05da; faster multi-reference H3 with joint audio-video training",
+      "date": "2026-12-28",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "hibalos/ComfyUI-MiniMaxH3-Looped 0.1.0",
+      "url": "https://github.com/hibalos/ComfyUI-MiniMaxH3-Looped",
+      "version": "baa1e98; runs the looped H3 adapter on a single 16 GB card",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "IHaBiS02/ComfyUI-FITQ 2.0 (361d629)",
+      "url": "https://github.com/IHaBiS02/ComfyUI-FITQ",
+      "version": "361d629; new trellis quantization format with Ampere-friendly kernels",
+      "date": "2026-12-28",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Lomchat/minimax-h3-fast-cpp v2.0",
+      "url": "https://github.com/Lomchat/minimax-h3-fast-cpp",
+      "version": "fc9b5db; faster SageAttention3 and INT8 kernels for stable-diffusion.cpp",
+      "date": "2026-12-28",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper"
+      ]
+    },
+    {
+      "name": "anyMODE/minimax-h3-fl2va-turbo-8step v3.6",
+      "url": "https://huggingface.co/anyMODE/minimax-h3-fl2va-turbo-8step",
+      "version": "02bef7d; new equal-weight merge of 8-step turbo LoRAs",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "javawock7618/ComfyUI-H3-TTS v0.1.3",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-TTS",
+      "version": "e5c049b; longer H3 speech with consistent voice, plus video-to-audio",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "pytraveler/MiniMax-H3-Prompt-Extend-Gemma4-E4B-GGUF",
+      "url": "https://huggingface.co/pytraveler/MiniMax-H3-Prompt-Extend-Gemma4-E4B-GGUF",
+      "version": "5654457; small local vision LLM that writes structured H3 prompts",
+      "date": "2026-12-28",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "SC117/Muse-Glimmer-1.5-30B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Muse-Glimmer-1.5-30B-abliterated-UD-GGUF",
+      "version": "f430eb2; uncensored 30B vision LLM for scripts and character descriptions",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "NexPrior/undercrank 0.2.1",
+      "url": "https://github.com/NexPrior/undercrank",
+      "version": "3c6885e; C++/CUDA H3 engine tuned for a 32 GB Blackwell card",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090"
+      ]
+    },
+    {
+      "name": "KKLT26/ComfyUI-Tela-H3-2GPU-Rollback v0.5.2",
+      "url": "https://github.com/KKLT26/ComfyUI-Tela-H3-2GPU-Rollback",
+      "version": "616675b; splits tela H3 rendering across two GPUs with lossless rollback",
+      "date": "2026-12-28",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb"
+      ]
+    },
+    {
+      "name": "HectorRguez/libredub",
+      "url": "https://github.com/HectorRguez/libredub",
+      "version": "f354228; Automatically downloads missing weights from github.com, raw.githubusercontent.com (unpinned branch) and huggingface.co, and clones an unpinned OpenVoice repository. Several downlo",
+      "date": "2026-12-28",
+      "verdict": "rejected",
+      "tiers": []
+    },
+    {
+      "name": "maya8014/tonekeeper v0.3.0",
+      "url": "https://github.com/maya8014/tonekeeper",
+      "version": "69d337d; Automatically downloads Seed-VC, speaker, vocoder and speech-recognition models from huggingface.co on first use. Several are legacy pickle-format files (.pth, .pt, .bin); some loa",
+      "date": "2026-12-28",
+      "verdict": "rejected",
+      "tiers": []
+    },
+    {
+      "name": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-Turbo",
+      "version": "Same Turbo checkpoint already covered by EverWorld-Omni-1.0-ComfyUI on 2026-12-25",
+      "date": "2026-12-28",
+      "verdict": "skipped",
+      "tiers": []
+    },
+    {
+      "name": "zechengtang/Spark-H3 unreleased 2026-12-28",
+      "url": "https://github.com/zechengtang/Spark-H3",
+      "version": "fa30ffc; unreleased changes since comfyui-v0.2.1; not audited",
+      "date": "2026-12-28",
+      "verdict": "skipped",
+      "tiers": []
+    },
+    {
+      "name": "DeepBeepMeep/MiniMax-H3 LiveVAE",
+      "url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
+      "version": "LiveVAE files added; not audited",
+      "date": "2026-12-28",
+      "verdict": "skipped",
+      "tiers": []
+    },
+    {
+      "name": "MieMieeeee/ComfyUI-Mie-Tela 0.28.4",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "104f6b6; minor preview and import fixes after 0.28.3; not audited",
+      "date": "2026-12-28",
       "verdict": "skipped",
       "tiers": []
     }
