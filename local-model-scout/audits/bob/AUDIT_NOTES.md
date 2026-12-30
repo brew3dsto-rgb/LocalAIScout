@@ -2,9 +2,22 @@
 
 - **Repository:** https://github.com/Bndrwe/bob
 - **Audited commit:** `1eb7333bbe6519fb262b0d6adef35cf2fdd2a074` (2026-12-28 2:39 AM ET; release `v1.3.3`)
-- **Latest release:** [`v1.3.3`](https://github.com/Bndrwe/bob/releases/tag/v1.3.3), published 2026-12-28 2:39 AM ET (America/New_York). The tag points to the audited commit. The Linux binary `dist/bob-linux-x86_64` (1,249,792 bytes) is shipped alongside `dist/SHA256SUMS`.
+- **Latest release:** [`v1.4`](https://github.com/Bndrwe/bob/releases/tag/v1.4), published 2026-12-29 7:39 PM ET (America/New_York); see the re-audit below. Earlier sections refer to `v1.3.3` / `v1.3.2`.
 - **Licence:** MIT (the allocator in `heap/` includes Apache-2.0 and MIT code from Rattle and mimalloc)
 - **Method:** Read-only static inspection of shallow git clone (`v1.3.3`) on the box; no code, build step, or install script was executed. Cloned source was deleted immediately after inspection. **A static audit is not a guarantee.**
+
+## Re-audit for `v1.4` (2026-12-30)
+
+- **Audited commit:** `59e8bde13b324a676246b1bc1ca6f25852b2ec04` (tag `v1.4`, committed 2026-12-29 10:04 AM ET; release published 2026-12-29 7:39 PM ET, America/New_York)
+- **Method:** Read-only shallow clone of `v1.4` plus the GitHub `v1.3.3...v1.4` comparison (110 files); nothing was built or executed; the clone was deleted afterward. **A static audit is not a guarantee.**
+- **New code:** `src/fall.rt` (physics), `src/jpeg.rt` (JPEG decoder), texture/UV changes in `src/read.rt` and `src/render.rt`: pattern scans found no sockets, HTTP clients or subprocess launches; the only URL in `src/cli.rt` is the existing project link printed by `version`.
+- **`tools/glb_bake.py` (new):** runs the local `bob eval` binary with an argument list via `subprocess.run`; no network calls.
+- **MCP server (`tools/mcp/bob-mcp.py`, +72/−8):** adds caching of the last eval so only changed parts are reported; new imports are `math` and `decimal` only. Behaviour otherwise as described below (stdio, local subprocesses, local preview server; not a filesystem sandbox).
+- **Live preview HTML:** changes add view handling; no external CDN or script loads were added.
+- **Installers:** `tools/install.sh` and `tools/install.ps1` are unchanged; README download links were bumped from `v1.3.3` to `v1.4`.
+- **Prebuilt binary:** `dist/bob-linux-x86_64` is now 1,232,658 bytes; its SHA-256 (`2a3dd9df…964b2f`) matches `dist/SHA256SUMS`. Binary strings show only the project URL. The binary itself was not reverse-engineered.
+
+## Verdict (`v1.4`): `clean`
 
 ## Correction (2026-12-28)
 

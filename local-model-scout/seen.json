@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
@@ -1750,6 +1750,167 @@
       "version": "HEAD 281051c (2026-12-29 7:41 AM ET); latest release v1.0.1",
       "date": "2026-12-29",
       "verdict": "other (core engine; minor opt-in Docker build change)"
+    },
+    {
+      "name": "openbmb/MiniCPM-o-5_5-gguf",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+      "version": "repos created 2026-12-28; announced 2026-12-29; Q4_K_M 21.17 GB, Q8_0 36.90 GB; Apache 2.0",
+      "date": "2026-12-30",
+      "verdict": "clean"
+    },
+    {
+      "name": "SimeronAI/Marlin-4B",
+      "url": "https://huggingface.co/SimeronAI/Marlin-4B",
+      "version": "created 2026-12-29 5:21 AM ET; Q4_K_M 2.74 GB; Apache 2.0",
+      "date": "2026-12-30",
+      "verdict": "clean"
+    },
+    {
+      "name": "mudler/Qwen4-35B-A3B-APEX-v3-GGUF",
+      "url": "https://huggingface.co/mudler/Qwen4-35B-A3B-APEX-v3-GGUF",
+      "version": "created 2026-12-30 4:22 AM ET; 27.22-36.03 GB; Apache 2.0",
+      "date": "2026-12-30",
+      "verdict": "clean"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "version": "v1.4 (2026-12-29 7:39 PM ET; commit 59e8bde); MIT",
+      "date": "2026-12-30",
+      "verdict": "clean (re-audited v1.4)"
+    },
+    {
+      "name": "XingChen-AGI/Xing4.1-Flash",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+      "version": "created 2026-12-30; 285B-A17B BF16 572 GB, custom code; Apache 2.0",
+      "date": "2026-12-30",
+      "verdict": "other (no quants yet; not audited; watch)"
+    },
+    {
+      "name": "loyaltdsgrdg/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "url": "https://huggingface.co/loyaltdsgrdg/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "version": "created 2026-12-30",
+      "date": "2026-12-30",
+      "verdict": "other (apparent re-upload; not audited)"
+    },
+    {
+      "name": "chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (bundled eval scripts; not audited)"
+    },
+    {
+      "name": "chatrlabs/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/chatrlabs/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (bundled eval scripts; not audited)"
+    },
+    {
+      "name": "IsValorum/Uni-Merge-Qwen4-35B-A3B-General-10in1-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+      "url": "https://huggingface.co/IsValorum/Uni-Merge-Qwen4-35B-A3B-General-10in1-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (bundled script; not audited)"
+    },
+    {
+      "name": "Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
+      "url": "https://huggingface.co/Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (not prioritized)"
+    },
+    {
+      "name": "Da7em/Golden-Nemotron-Cascade-3-30B-A3B-8GB-GGUF",
+      "url": "https://huggingface.co/Da7em/Golden-Nemotron-Cascade-3-30B-A3B-8GB-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (not prioritized)"
+    },
+    {
+      "name": "lyber-ai/Hy4.1-Flash-Cyber-NVFP4",
+      "url": "https://huggingface.co/lyber-ai/Hy4.1-Flash-Cyber-NVFP4",
+      "version": "created 2026-12-29; 227 GB",
+      "date": "2026-12-30",
+      "verdict": "other (too large)"
+    },
+    {
+      "name": "ryo19731101/Futago-4-Carbon",
+      "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon",
+      "version": "created 2026-12-29; ~1.87 TB; no licence",
+      "date": "2026-12-30",
+      "verdict": "other (too large; no licence)"
+    },
+    {
+      "name": "gptforfree/gemini-4-hydrogen",
+      "url": "https://huggingface.co/gptforfree/gemini-4-hydrogen",
+      "version": "created 2026-12-29; single 16 GB GGUF",
+      "date": "2026-12-30",
+      "verdict": "other (no provenance)"
+    },
+    {
+      "name": "Quat3rnion/NemoChonk-Nano-95B-A7B-Preview-64GB-Halogen-Loom",
+      "url": "https://huggingface.co/Quat3rnion/NemoChonk-Nano-95B-A7B-Preview-64GB-Halogen-Loom",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (custom runtime layout; not audited)"
+    },
+    {
+      "name": "KonKoGG/NemoSand-Basalt-Mistral-5-Nano-Unbound-MXFP4",
+      "url": "https://huggingface.co/KonKoGG/NemoSand-Basalt-Mistral-5-Nano-Unbound-MXFP4",
+      "version": "created 2026-12-29; no weights",
+      "date": "2026-12-30",
+      "verdict": "other (no weights)"
+    },
+    {
+      "name": "ReadyArt/Dark-Craving-30B-v3.0-GGUF",
+      "url": "https://huggingface.co/ReadyArt/Dark-Craving-30B-v3.0-GGUF",
+      "version": "created 2026-12-29",
+      "date": "2026-12-30",
+      "verdict": "other (not prioritized)"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "version": "b13815 (2026-12-30 5:31 AM ET)",
+      "date": "2026-12-30",
+      "verdict": "other (core engine)"
+    },
+    {
+      "name": "ikawrakow/ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "version": "HEAD 9bf1721 (2026-12-30 2:46 AM ET)",
+      "date": "2026-12-30",
+      "verdict": "other (core engine)"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "version": "HEAD 16d307b (2026-12-29 11:58 PM ET); latest release v0.40.26",
+      "date": "2026-12-30",
+      "verdict": "other (core engine)"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "version": "HEAD 0128341 (2026-12-30 7:54 AM ET); latest release v0.36.0",
+      "date": "2026-12-30",
+      "verdict": "other (core engine)"
+    },
+    {
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "version": "HEAD ca9dc55 (2026-12-30 7:50 AM ET); latest release v1.0.1",
+      "date": "2026-12-30",
+      "verdict": "other (core engine)"
+    },
+    {
+      "name": "NVIDIA Nemotron 4",
+      "url": "https://huggingface.co/nvidia",
+      "version": "rumored on X 2026-12-30; no weights published",
+      "date": "2026-12-30",
+      "verdict": "other (not released)"
     }
   ]
 }
