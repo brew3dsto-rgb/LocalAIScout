@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -2445,6 +2445,108 @@
         "5090",
         "3090"
       ]
+    },
+    {
+      "name": "Tencent-Hunyuan/MovieRoll v0.2.0 (+ yunyangge/MovieRoll weights)",
+      "url": "https://github.com/Tencent-Hunyuan/MovieRoll",
+      "version": "v0.2.0 / 993e5d3 (2026-12-18); INT8 W8A8 distilled T2V/I2V safetensors",
+      "date": "2026-12-31",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "unslothai/unsloth v0.1.944-beta (Unsloth Creative Studio)",
+      "url": "https://github.com/unslothai/unsloth",
+      "version": "v0.1.944-beta / 286bf61 (2026-12-30); scoped audit; CI-built desktop binaries",
+      "date": "2026-12-31",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "onevfall/CineLong (code + LoRA)",
+      "url": "https://github.com/onevfall/CineLong",
+      "version": "29fa277 (2026-12-31); cinelong_full_lora.safetensors 1.19 GB; BF16 DiffSynth pipeline about 143 GB of weights, exceeds every tier",
+      "date": "2026-12-31",
+      "verdict": "clean but phones home",
+      "tiers": []
+    },
+    {
+      "name": "YiMu-VidGen/YiMu + YiMu-v1 LoRA",
+      "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1",
+      "version": "414412d (2026-12-30)",
+      "date": "2026-12-31",
+      "verdict": "skipped (exceeds every tier; full BF16 H3 Ref2VA, 8-GPU default)",
+      "tiers": []
+    },
+    {
+      "name": "OpenGWM/GWM-Elysium-v1",
+      "url": "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+      "version": "2026-12-30 (16.6 GB LoRA)",
+      "date": "2026-12-31",
+      "verdict": "skipped (exceeds every tier; H200-class profiles)",
+      "tiers": []
+    },
+    {
+      "name": "MajoorWaldi/ComfyUI-Majoor-OmniCam v0.5.0",
+      "url": "https://github.com/MajoorWaldi/ComfyUI-Majoor-OmniCam",
+      "version": "v0.5.0 (2026-12-28)",
+      "date": "2026-12-31",
+      "verdict": "skipped (low priority camera-layout tool; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized v0.2",
+      "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+      "version": "v0.2 (2026-12-30)",
+      "date": "2026-12-31",
+      "verdict": "skipped (image-only; outside scout targets; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "Qwen-Image-3.5",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "version": "2026-12-30",
+      "date": "2026-12-31",
+      "verdict": "skipped (hosted API only, no open weights)",
+      "tiers": []
+    },
+    {
+      "name": "inclusionAI/Duo 1.2",
+      "url": "https://github.com/inclusionAI/Duo",
+      "version": "2026-12-29",
+      "date": "2026-12-31",
+      "verdict": "skipped (154 GB weights; exceeds every tier)",
+      "tiers": []
+    },
+    {
+      "name": "Inkling-2-Mini-abliterated-FITQ2-3.5bpw-SNAP-GGUF",
+      "url": "https://x.com/HuggingModels/status/2138341100205305940",
+      "version": "2026-12-30",
+      "date": "2026-12-31",
+      "verdict": "skipped (non-standard FITQ2 quant format; an earlier Inkling-2-Mini uncensored GGUF was rejected as malicious)",
+      "tiers": []
+    },
+    {
+      "name": "RiverFlash (HIP port of tela)",
+      "url": "https://x.com/AI_Joe_/status/2138359182826864921",
+      "version": "2026-12-30",
+      "date": "2026-12-31",
+      "verdict": "skipped (AMD gfx1151 only)",
+      "tiers": []
     }
   ]
 }
