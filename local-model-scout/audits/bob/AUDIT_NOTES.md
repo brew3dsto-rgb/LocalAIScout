@@ -2,9 +2,21 @@
 
 - **Repository:** https://github.com/Bndrwe/bob
 - **Audited commit:** `1eb7333bbe6519fb262b0d6adef35cf2fdd2a074` (2026-12-28 2:39 AM ET; release `v1.3.3`)
-- **Latest release:** [`v1.4`](https://github.com/Bndrwe/bob/releases/tag/v1.4), published 2026-12-29 7:39 PM ET (America/New_York); see the re-audit below. Earlier sections refer to `v1.3.3` / `v1.3.2`.
+- **Latest release:** [v2.0](https://github.com/Bndrwe/bob/releases/tag/v2.0), published 2027-01-01 2:51 AM ET (America/New_York); see the re-audit below.
+- **Previous release:** [`v1.4`](https://github.com/Bndrwe/bob/releases/tag/v1.4), published 2026-12-29 7:39 PM ET (America/New_York); see the re-audit below. Earlier sections refer to `v1.3.3` / `v1.3.2`.
 - **Licence:** MIT (the allocator in `heap/` includes Apache-2.0 and MIT code from Rattle and mimalloc)
 - **Method:** Read-only static inspection of shallow git clone (`v1.3.3`) on the box; no code, build step, or install script was executed. Cloned source was deleted immediately after inspection. **A static audit is not a guarantee.**
+
+## Re-audit for v2.0 (2027-01-01)
+
+- **Audited commit:** 26cd2390740abda49969008b268e73452331f9e6 (tag v2.0; release published 2027-01-01 2:51 AM ET, America/New_York)
+- **Method:** Read-only static inspection of a shallow v2.0 clone and its comparison with v1.4 (181 changed files); nothing was built or executed, and the clone was deleted afterward. **A static audit is not a guarantee.**
+- **Installers & supply chain:** tools/install.sh, tools/install.ps1, dependency manifests and release workflows are unchanged. Earlier installer caveats persist: checksum-mismatch fallback to the development branch and unverified helper files downloaded from that branch.
+- **MCP & live preview:** The MCP server reduces response size and adds per-script locks so concurrent edits to one saved script happen in turn. It is still a local stdio server and is not a filesystem sandbox. Live preview changes handle script units and tolerate malformed GLB JSON; no new external URLs were found.
+- **New code:** Added fluid, cloth, soft-body and related engine code, and an optional image-strip benchmark tool that runs local bob, Valgrind and nm commands. Added lines were scanned for network access, subprocesses, dynamic execution and telemetry; no new external telemetry was found.
+- **Prebuilt binary:** dist/bob-linux-x86_64 is 1,299,010 bytes; its SHA-256 (71af3b94…b3aae) matches dist/SHA256SUMS and the digest reported by GitHub for the v2.0 release asset. Among web addresses, its readable strings include only the project URL. The binary and other release assets were not reverse-engineered.
+
+## Verdict (v2.0): clean
 
 ## Re-audit for `v1.4` (2026-12-30)
 

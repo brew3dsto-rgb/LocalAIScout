@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
@@ -2191,6 +2191,272 @@
       "version": "v0.1.944-beta (2026-12-30)",
       "date": "2026-12-31",
       "verdict": "other (mostly media tooling; not recommended)"
+    },
+    {
+      "name": "AtomicChat/MiniCPM-o-5_5-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/MiniCPM-o-5_5-Uncensored-GGUF",
+      "version": "revision fc09d3d9 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (weights added; omni runtime not audited; not recommended)"
+    },
+    {
+      "name": "Indexnusrefather/Carissime-30B-GGUF",
+      "url": "https://huggingface.co/Indexnusrefather/Carissime-30B-GGUF",
+      "version": "revision 6e2d8d24 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (role-play fine-tune without benchmarks; not audited)"
+    },
+    {
+      "name": "IteraCompute/Agnes-3.1-Flash-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/Agnes-3.1-Flash-NVFP4",
+      "version": "revision 431dbed5 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "clean (see audits/iteracompute-agnes-3.1-flash-nvfp4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Me-Daniel/Agnes-3.1-Pro-GGUF",
+      "url": "https://huggingface.co/Me-Daniel/Agnes-3.1-Pro-GGUF",
+      "version": "revision 6df1153d (created 2027-01-01)",
+      "date": "2027-01-01",
+      "verdict": "clean (see audits/me-daniel-agnes-3.1-pro-gguf/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Numaro/Agnes-3.1-Flash-NumaroQ-GGUF",
+      "url": "https://huggingface.co/Numaro/Agnes-3.1-Flash-NumaroQ-GGUF",
+      "version": "revision b4cd2d73 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "clean (see audits/numaro-agnes-3.1-flash-gguf/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "OS-Software/Agent-Venus-35BA3B-VAL-APEX-V3-Uncensored-Heretic-GGUF",
+      "url": "https://huggingface.co/OS-Software/Agent-Venus-35BA3B-VAL-APEX-V3-Uncensored-Heretic-GGUF",
+      "version": "revision e38b6b71 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (large divergence from original; not faithful; not recommended)"
+    },
+    {
+      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "version": "revision 540dfc83 (created 2026-12-04)",
+      "date": "2027-01-01",
+      "verdict": "other (older release; no new release in window)"
+    },
+    {
+      "name": "Preyazz/Agnes-3.1-Flash-GGUF",
+      "url": "https://huggingface.co/Preyazz/Agnes-3.1-Flash-GGUF",
+      "version": "revision 8346791a (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (alternative quantization; not audited)"
+    },
+    {
+      "name": "QUASAR-QAT/Qwen4-35B-A3B-QUASAR-NVFP4",
+      "url": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-QUASAR-NVFP4",
+      "version": "revision f4b982a6 (created 2027-01-01)",
+      "date": "2027-01-01",
+      "verdict": "other (custom code; not audited; not prioritized)"
+    },
+    {
+      "name": "SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "url": "https://huggingface.co/SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "version": "revision e171051d (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "clean (see audits/sc117-muse-glimmer-abliterated-ora-gguf/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "alesha-pro/Qwen4-35B-A3B-FROST-Uncensored-GGUF",
+      "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-FROST-Uncensored-GGUF",
+      "version": "revision 3ec676be (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (requires unaudited Tundra runtime; not recommended)"
+    },
+    {
+      "name": "d0p3/Agnes-3.1-Pro-NVFP4-Basalt",
+      "url": "https://huggingface.co/d0p3/Agnes-3.1-Pro-NVFP4-Basalt",
+      "version": "revision bcb0adf0 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (110 GiB; requires Basalt; not audited)"
+    },
+    {
+      "name": "pewdsiepie/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+      "version": "revision 9b5d7f1e (created 2026-12-29)",
+      "date": "2027-01-01",
+      "verdict": "other (documentation and router update; specific to another application; not recommended)"
+    },
+    {
+      "name": "qmint-ai/Agnes-3.1-Flash-GGUF",
+      "url": "https://huggingface.co/qmint-ai/Agnes-3.1-Flash-GGUF",
+      "version": "revision 531ae86e (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "clean (see audits/qmint-agnes-3.1-flash-gguf/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "riverai-org/River-1-Base",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "version": "revision 89ec1a28 (created 2026-12-31)",
+      "date": "2027-01-01",
+      "verdict": "other (2.66T base model; too large)"
+    },
+    {
+      "name": "analogalok/Agnes-3.1-Flash-GGUF",
+      "url": "https://huggingface.co/analogalok/Agnes-3.1-Flash-GGUF",
+      "version": "created 2026-12-31; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (alternative quantization; not audited)"
+    },
+    {
+      "name": "pierpaolo/Agnes-3.1-Flash-Basalt",
+      "url": "https://huggingface.co/pierpaolo/Agnes-3.1-Flash-Basalt",
+      "version": "created 2026-12-31; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (alternative conversion; not audited)"
+    },
+    {
+      "name": "d0p3/Agnes-3.1-Pro-EXL3-z256-Basalt",
+      "url": "https://huggingface.co/d0p3/Agnes-3.1-Pro-EXL3-z256-Basalt",
+      "version": "created 2027-01-01; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (alternative conversion; not audited)"
+    },
+    {
+      "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "version": "created 2026-12-14; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (existing model; not prioritized)"
+    },
+    {
+      "name": "4ltena/Muse-Glimmer-1.5-30B-PCLQ",
+      "url": "https://huggingface.co/4ltena/Muse-Glimmer-1.5-30B-PCLQ",
+      "version": "created unknown; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "rejected (pickle-based .pt weights used by kumiko-runtime; see audits/kumiko-runtime/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "version": "v1.3.0 stable (2026-12-31 9:33 AM ET); b13880 (2026-12-31 11:15 PM ET); HEAD 7f5d680",
+      "date": "2027-01-01",
+      "verdict": "other (core engine; changes reported)"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "version": "HEAD 537c0cb; latest release v0.36.0; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (core engine; changes reported)"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "version": "HEAD be38911; latest release v0.40.26; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (core engine; changes reported)"
+    },
+    {
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "version": "HEAD fdcc10c; latest release v1.0.1; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (core engine; changes reported)"
+    },
+    {
+      "name": "turboderp-org/exllamav3",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "version": "v1.7.6; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "theroyallab/tabbyAPI",
+      "url": "https://github.com/theroyallab/tabbyAPI",
+      "version": "no release; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "version": "v2.0 (2027-01-01 2:51 AM ET; commit 26cd239); MIT",
+      "date": "2027-01-01",
+      "verdict": "clean (re-audited v2.0; see audits/bob/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "ikawrakow/ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "version": "HEAD f68c64b; latest release t0002; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "clean (previously audited; new commits reviewed by message only)"
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "version": "v2.1.0; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "kvcache-ai/ktransformers",
+      "url": "https://github.com/kvcache-ai/ktransformers",
+      "version": "v0.7.3; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "Abaddollyon/heathen",
+      "url": "https://github.com/Abaddollyon/heathen",
+      "version": "v0.3.0; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "OraLLMCompress/ora-vllm",
+      "url": "https://github.com/OraLLMCompress/ora-vllm",
+      "version": "v0.1.1; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no notable new release)"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "version": "HEAD 777db45; latest release v0.1.945-beta; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (beta release with Qwen4 speed improvements; mostly media tooling)"
+    },
+    {
+      "name": "TrickRiggin/bloodling",
+      "url": "https://github.com/TrickRiggin/bloodling",
+      "version": "HEAD 926b89a; latest release no release; checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (niche engine; not audited)"
+    },
+    {
+      "name": "Altena-Works/kumiko-runtime",
+      "url": "https://github.com/Altena-Works/kumiko-runtime",
+      "version": "v5.0.0 (2027-01-01 4:33 AM ET; commit b3345f1)",
+      "date": "2027-01-01",
+      "verdict": "rejected (unsafe pickle loading with weights_only=False; see audits/kumiko-runtime/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "chi2liu/gguflash",
+      "url": "https://github.com/chi2liu/gguflash",
+      "version": "v0.2.0 (2026-12-26); checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (latest release predates window; not audited)"
+    },
+    {
+      "name": "Meta-Stone-AI/Meta-Infer",
+      "url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+      "version": "v1.0.0 (2026-12-31 7:31 AM ET)",
+      "date": "2027-01-01",
+      "verdict": "other (SM120 multi-GPU engine; predates window; not audited)"
+    },
+    {
+      "name": "NVIDIA Nemotron 4",
+      "url": "https://huggingface.co/nvidia",
+      "version": "checked 2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "other (no official weights found)"
     }
   ]
 }
