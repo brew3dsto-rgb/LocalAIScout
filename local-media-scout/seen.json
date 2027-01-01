@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -2546,6 +2546,186 @@
       "version": "2026-12-30",
       "date": "2026-12-31",
       "verdict": "skipped (AMD gfx1151 only)",
+      "tiers": []
+    },
+    {
+      "name": "ComfyUI-Sol-Attn2",
+      "url": "https://github.com/GavChap/ComfyUI-Sol-Attn2",
+      "version": "bd4d43f",
+      "date": "2027-01-01",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti"
+      ]
+    },
+    {
+      "name": "knoic/ComfyUI-MiniMaxH3-PrefixStream v2.11.2",
+      "url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+      "version": "v2.11.2 / 8e55f1b",
+      "date": "2027-01-01",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "NikoDemon80/ComfyUI-H3-Motion-Context v1.4.0",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "v1.4.0 / a985759",
+      "date": "2027-01-01",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "mangfufu/tela-workspace v0.6.4",
+      "url": "https://github.com/mangfufu/tela-workspace",
+      "version": "v0.6.4 / 5f9cfc0",
+      "date": "2027-01-01",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "0xBeycan/ComfyUI-BCVideoNodes v2.8.2",
+      "url": "https://github.com/0xBeycan/ComfyUI-BCVideoNodes",
+      "version": "v2.8.2 / 1ffa022",
+      "date": "2027-01-01",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "url": "https://huggingface.co/SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "version": "e171051",
+      "date": "2027-01-01",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "akatz-ai/h3-relay v2.0.5",
+      "url": "https://github.com/akatz-ai/h3-relay",
+      "version": "2.0.5 / 2edbd14 (2026-12-25)",
+      "date": "2027-01-01",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "Chillarmo/EverWorld-Omni-pi-h3",
+      "url": "https://huggingface.co/Chillarmo/EverWorld-Omni-pi-h3",
+      "version": "26032c0",
+      "date": "2027-01-01",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "smoothovalrock/Agnes-3.1-Flash-42B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
+      "url": "https://huggingface.co/smoothovalrock/Agnes-3.1-Flash-42B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
+      "version": "728fc9b",
+      "date": "2027-01-01",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "Hearmeman24/MAGI-2-RefMods",
+      "url": "https://github.com/Hearmeman24/MAGI-2-RefMods",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (experimental MAGI-2 reference tool; its required backend streams 219 GiB of experts and supports a separate MAGI-2 pipeline; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "sfumato-ai/MAGI-2-Dynamic-NVFP4",
+      "url": "https://huggingface.co/sfumato-ai/MAGI-2-Dynamic-NVFP4",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (260.94 GiB of weights; exceeds practical memory for every tier)",
+      "tiers": []
+    },
+    {
+      "name": "marcosrodriguesdesigner/ComfyUI-pi-H3-WZX-SPEED",
+      "url": "https://github.com/marcosrodriguesdesigner/ComfyUI-pi-H3-WZX-SPEED",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (demonstration workflow for an existing pi-H3 adapter; no licence; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "chenelex5-gif/whitebox-latent-space-programming",
+      "url": "https://github.com/chenelex5-gif/whitebox-latent-space-programming",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (experimental research patches; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "Zefan-Cai/LastKV",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (separate 66 GB autoregressive H3 research model; not a drop-in for existing workflows; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "luix93/ComfyUI-AppleSilicon-Optimized",
+      "url": "https://github.com/luix93/ComfyUI-AppleSilicon-Optimized",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (Apple Silicon only)",
+      "tiers": []
+    },
+    {
+      "name": "ukr8b3g-cmyk/ComfyUI-H3-Continuum v4.0.1",
+      "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum",
+      "version": "2027-01-01",
+      "date": "2027-01-01",
+      "verdict": "skipped (Windows-specific storage fix; not audited)",
       "tiers": []
     }
   ]
