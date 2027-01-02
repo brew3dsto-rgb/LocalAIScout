@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "note": "Local Scout dedupe list. verdict: clean | clean but phones home | rejected | other.",
   "candidates": [
     {
@@ -2726,6 +2726,278 @@
       "version": "2027-01-01",
       "date": "2027-01-01",
       "verdict": "skipped (Windows-specific storage fix; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "sfumato-ai/tela v0.6.4",
+      "url": "https://github.com/sfumato-ai/tela",
+      "version": "v0.6.4 / 662091f",
+      "date": "2027-01-02",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Logical-Cube/ril-encoder-swap",
+      "url": "https://github.com/Logical-Cube/ril-encoder-swap",
+      "version": "19237d6",
+      "date": "2027-01-02",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "zechengtang/Spark-H3 comfyui-v0.2.2",
+      "url": "https://github.com/zechengtang/Spark-H3",
+      "version": "comfyui-v0.2.2 / f5dee70",
+      "date": "2027-01-02",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "shootthesound/Fizgig v10.0.2",
+      "url": "https://github.com/shootthesound/Fizgig",
+      "version": "v10.0.2 / d10ee01",
+      "date": "2027-01-02",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "javawock7618/ComfyUI-H3-Context-Chain v0.4.3",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-Context-Chain",
+      "version": "v0.4.3 / b51443a",
+      "date": "2027-01-02",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "Kentskooking/ComfyUI-MiniMaxH3-Experiment v0.6.0",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "version": "v0.6.0 / c58ca9b",
+      "date": "2027-01-02",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "javawock7618/ComfyUI-H3-TTS v0.1.5",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-TTS",
+      "version": "v0.1.5 / eacc264",
+      "date": "2027-01-02",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "alexeyvolkoff/ComfyUI-StrataRing v0.1.11",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "version": "v0.1.11 / 5fa2310",
+      "date": "2027-01-02",
+      "verdict": "clean",
+      "tiers": [
+        "5070ti-4070tisuper-64gb",
+        "5090-3090-96gb",
+        "5090",
+        "5080-5070ti",
+        "4070tisuper",
+        "3090"
+      ]
+    },
+    {
+      "name": "RLDResearch/rld-h3-singularity-voice-lora",
+      "url": "https://huggingface.co/RLDResearch/rld-h3-singularity-voice-lora",
+      "version": "2841533",
+      "date": "2027-01-02",
+      "verdict": "clean",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "sfumato-ai/seppia v0.9.0",
+      "url": "https://github.com/sfumato-ai/seppia",
+      "version": "v0.9.0 / fd672f6",
+      "date": "2027-01-02",
+      "verdict": "clean but phones home",
+      "tiers": [
+        "5090-3090-96gb",
+        "5090",
+        "3090"
+      ]
+    },
+    {
+      "name": "yutongwang1012/VDOTpp",
+      "url": "https://huggingface.co/yutongwang1012/VDOTpp",
+      "version": "8fe5cd1",
+      "date": "2027-01-02",
+      "verdict": "rejected (only large .pt weight files, 28.58–34.68 GB; no safetensors)",
+      "tiers": []
+    },
+    {
+      "name": "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "url": "https://huggingface.co/Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "version": "3bbd931",
+      "date": "2027-01-02",
+      "verdict": "skipped (published 2026-12-23; 4B text model oriented to English and code, requires a separate llama.cpp fork)",
+      "tiers": []
+    },
+    {
+      "name": "JonathanColetti/Video-Model-Compressor",
+      "url": "https://github.com/JonathanColetti/Video-Model-Compressor",
+      "version": "2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (separate MAGI-2 compression pipeline; compressed model is still 87 GB and very slow)",
+      "tiers": []
+    },
+    {
+      "name": "JonathanColetti/MAGI-2-ComfyUI-Turbo",
+      "url": "https://huggingface.co/JonathanColetti/MAGI-2-ComfyUI-Turbo",
+      "version": "2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (separate MAGI-2 model; 87 GB compressed weights and very slow generation)",
+      "tiers": []
+    },
+    {
+      "name": "Alissonerdx/MAGI-2-ComfyUI",
+      "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+      "version": "2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (separate compressed MAGI-2 model release; not a drop-in H3 or Wan improvement)",
+      "tiers": []
+    },
+    {
+      "name": "alisson-anjos/MAGI-2-ComfyUI",
+      "url": "https://github.com/alisson-anjos/MAGI-2-ComfyUI",
+      "version": "b33cfd6",
+      "date": "2027-01-02",
+      "verdict": "skipped (FP8 and turbo changes for the separate MAGI-2 pipeline; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "1038lab/ComfyUI-TinyASR",
+      "url": "https://github.com/1038lab/ComfyUI-TinyASR",
+      "version": "a5cf28b",
+      "date": "2027-01-02",
+      "verdict": "skipped (CPU speech transcription and subtitles; peripheral to voice generation and lip-sync; bundles native binaries; not fully audited)",
+      "tiers": []
+    },
+    {
+      "name": "roycho87/geiru_context_suite",
+      "url": "https://github.com/roycho87/geiru_context_suite",
+      "version": "9b5bc51",
+      "date": "2027-01-02",
+      "verdict": "skipped (minor video shift setting for its upscale adapter; not fully audited)",
+      "tiers": []
+    },
+    {
+      "name": "MieMieeeee/ComfyUI-Mie-Tela",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "version": "0.30.0 / d768da0",
+      "date": "2027-01-02",
+      "verdict": "skipped (0.30.0 mainly adds MAGI-2 support and the repository has no detected licence; not fully audited)",
+      "tiers": []
+    },
+    {
+      "name": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "version": "756a14f",
+      "date": "2027-01-02",
+      "verdict": "skipped (core commits only update the Windows portable build or hosted partner nodes)",
+      "tiers": []
+    },
+    {
+      "name": "matlowai/ComfyUI-MAINodes",
+      "url": "https://github.com/matlowai/ComfyUI-MAINodes",
+      "version": "v1.2.27 / 7e571c7",
+      "date": "2027-01-02",
+      "verdict": "skipped (recent changes mainly add MAGI-2 support; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "version": "v0.1.945-beta",
+      "date": "2027-01-02",
+      "verdict": "skipped (follow-up to the previously audited Creative Studio release; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "NikoDemon80/ComfyUI-H3-Motion-Context",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "version": "5dd2a08",
+      "date": "2027-01-02",
+      "verdict": "skipped (documentation-only change since v1.4.0)",
+      "tiers": []
+    },
+    {
+      "name": "ratneshjha/Clapboard",
+      "url": "https://github.com/ratneshjha/Clapboard",
+      "version": "V8E",
+      "date": "2027-01-02",
+      "verdict": "skipped (release package highlighted by the author is a Windows installer; mixed local and cloud pipeline; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "omnichar/ComfyUI-Omnichar",
+      "url": "https://github.com/omnichar/ComfyUI-Omnichar",
+      "version": "v0.1.3",
+      "date": "2027-01-02",
+      "verdict": "skipped (release labelled v0.1.3 has no change description and appears older than the previously checked 0.2.3; not audited)",
+      "tiers": []
+    },
+    {
+      "name": "HauhauCS/Qwen3",
+      "url": "https://huggingface.co/HauhauCS/Qwen3",
+      "version": "2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (collection link for mostly previously released uncensored models; no specific new model identified)",
       "tiers": []
     }
   ]
