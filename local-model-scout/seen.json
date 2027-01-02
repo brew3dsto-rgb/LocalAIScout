@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "note": "Local Model Scout dedupe list. verdict: clean | clean but phones home | rejected | other. Same schema as the sibling scout's seen.json so one parser reads both.",
   "candidates": [
     {
@@ -2457,6 +2457,3373 @@
       "version": "checked 2027-01-01",
       "date": "2027-01-01",
       "verdict": "other (no official weights found)"
+    },
+    {
+      "name": "maternion/SkyCUA-27B-UD-GGUF",
+      "url": "https://huggingface.co/maternion/SkyCUA-27B-UD-GGUF",
+      "version": "created 2027-01-01 4:53 PM ET; modified 2027-01-02 7:56 AM ET; revision 623e157c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/maternion-skycua-27b/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "SC117/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-FIT-GGUF",
+      "url": "https://huggingface.co/SC117/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-FIT-GGUF",
+      "version": "created 2027-01-01 10:45 AM ET; modified 2027-01-02 3:37 AM ET; revision a5be2bfd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/sc117-uni-merge-qwen4-abliterated-fit/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Pineini/Pineini-1-Flash-GGUF",
+      "url": "https://huggingface.co/Pineini/Pineini-1-Flash-GGUF",
+      "version": "created 2027-01-02 4:34 AM ET; modified 2027-01-02 4:53 AM ET; revision 7c0bbddc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: no base model or fidelity measurements; not audited)"
+    },
+    {
+      "name": "Pineini/Pineini-1-Flash-Lite-GGUF",
+      "url": "https://huggingface.co/Pineini/Pineini-1-Flash-Lite-GGUF",
+      "version": "created 2027-01-02 4:34 AM ET; modified 2027-01-02 4:53 AM ET; revision d2b7b436; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: undocumented small uncensored model; not audited)"
+    },
+    {
+      "name": "Pineini/Pineini-1-Pro-GGUF",
+      "url": "https://huggingface.co/Pineini/Pineini-1-Pro-GGUF",
+      "version": "created 2027-01-02 4:36 AM ET; modified 2027-01-02 4:53 AM ET; revision 26034066; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: undocumented small uncensored model; not audited)"
+    },
+    {
+      "name": "schift-io/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/schift-io/Muse-Glimmer-1.5-30B-GGUF",
+      "version": "created 2027-01-02 1:44 AM ET; modified 2027-01-02 2:04 AM ET; revision 4761712f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Venkatpachala/resolv-edge-v3-GGUF",
+      "url": "https://huggingface.co/Venkatpachala/resolv-edge-v3-GGUF",
+      "version": "created 2027-01-02 6:47 AM ET; modified 2027-01-02 7:07 AM ET; revision 128801fd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IsValorum/Agnes-3.1-Pro-VAL-APEX-PicoPlus-V3-Abliterated-GGUF",
+      "url": "https://huggingface.co/IsValorum/Agnes-3.1-Pro-VAL-APEX-PicoPlus-V3-Abliterated-GGUF",
+      "version": "created 2027-01-01 9:15 PM ET; modified 2027-01-01 9:44 PM ET; revision 6815edd9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SirMomster/Agnes-3.1-Flash-abliterated-Basalt",
+      "url": "https://huggingface.co/SirMomster/Agnes-3.1-Flash-abliterated-Basalt",
+      "version": "created 2027-01-01 8:00 AM ET; modified 2027-01-01 8:41 AM ET; revision 9a7e8644; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "rusting-studio/Qwen4-35B-A3B-Uncensored-codec",
+      "url": "https://huggingface.co/rusting-studio/Qwen4-35B-A3B-Uncensored-codec",
+      "version": "created 2027-01-02 6:22 AM ET; modified 2027-01-02 7:56 AM ET; revision 9a4f9c42; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Ash-Eriga/DeepSeek-V4.1-Flash-1214-Thinkingless",
+      "url": "https://huggingface.co/Ash-Eriga/DeepSeek-V4.1-Flash-1214-Thinkingless",
+      "version": "created 2027-01-02 7:06 AM ET; modified 2027-01-02 7:55 AM ET; revision bec06617; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Pgmz-AI-1.7b-Python-coder.v1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Pgmz-AI-1.7b-Python-coder.v1-GGUF",
+      "version": "created 2027-01-01 3:20 PM ET; modified 2027-01-02 7:54 AM ET; revision 6ffd9f48; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sumrandomname/Nemotron-Labs-Cascade-3-30B-A3B-Q3_K_S-GGUF",
+      "url": "https://huggingface.co/sumrandomname/Nemotron-Labs-Cascade-3-30B-A3B-Q3_K_S-GGUF",
+      "version": "created 2027-01-02 7:02 AM ET; modified 2027-01-02 7:03 AM ET; revision a8fda925; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kuxxnai/Gemma-4-26B-A4B-8GB-ThinkA-GGUF",
+      "url": "https://huggingface.co/kuxxnai/Gemma-4-26B-A4B-8GB-ThinkA-GGUF",
+      "version": "created 2027-01-02 6:54 AM ET; modified 2027-01-02 7:14 AM ET; revision 0f7968d7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "aj9o9/Ling-3.3-flash-SmallQuant-GGUF",
+      "url": "https://huggingface.co/aj9o9/Ling-3.3-flash-SmallQuant-GGUF",
+      "version": "created 2027-01-02 6:51 AM ET; modified 2027-01-02 7:14 AM ET; revision 099a361f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: 174.52 GB; 2048-token context; not audited)"
+    },
+    {
+      "name": "SC117/MiniCPM-o-5_5-abliterated-FIT-GGUF",
+      "url": "https://huggingface.co/SC117/MiniCPM-o-5_5-abliterated-FIT-GGUF",
+      "version": "created 2027-01-02 5:09 AM ET; modified 2027-01-02 7:25 AM ET; revision 71b0242a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SGY090227/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "url": "https://huggingface.co/SGY090227/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "version": "created 2027-01-02 5:04 AM ET; modified 2027-01-02 5:04 AM ET; revision 7fc9a03a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/Ajax-9B-i1-GGUF",
+      "url": "https://huggingface.co/ggufvault/Ajax-9B-i1-GGUF",
+      "version": "created 2027-01-02 3:34 AM ET; modified 2027-01-02 3:37 AM ET; revision be00aa46; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Naphon/ThaiLLM-30B-Q4_K_M-GGUF",
+      "url": "https://huggingface.co/Naphon/ThaiLLM-30B-Q4_K_M-GGUF",
+      "version": "created 2027-01-02 3:09 AM ET; modified 2027-01-02 3:10 AM ET; revision 1e11df57; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Firtaetov/Doping-Lab-1-GGUF",
+      "url": "https://huggingface.co/Firtaetov/Doping-Lab-1-GGUF",
+      "version": "created 2027-01-02 3:09 AM ET; modified 2027-01-02 4:33 AM ET; revision 81b2d278; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Sanketny8/qwen3.5-2b-gguf",
+      "url": "https://huggingface.co/Sanketny8/qwen3.5-2b-gguf",
+      "version": "created 2027-01-02 2:50 AM ET; modified 2027-01-02 2:51 AM ET; revision b5f5111e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ji-farthing/Nemotron-Labs-Dory2.0-4B-ik-llama-GGUF",
+      "url": "https://huggingface.co/ji-farthing/Nemotron-Labs-Dory2.0-4B-ik-llama-GGUF",
+      "version": "created 2027-01-02 12:43 AM ET; modified 2027-01-02 12:51 AM ET; revision c22c6dcb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/ji-farthing-dory2-4b-ik-llama/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "Lazm0/ScarletKc-3.0-Flash-EXL3-3.66bpw-MaxVoice",
+      "url": "https://huggingface.co/Lazm0/ScarletKc-3.0-Flash-EXL3-3.66bpw-MaxVoice",
+      "version": "created 2027-01-01 2:30 PM ET; modified 2027-01-01 3:17 PM ET; revision 222cb9b3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-0.8B-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-8.0bpw",
+      "version": "created 2027-01-01 12:19 PM ET; modified 2027-01-01 5:52 PM ET; revision 7f5ebd35; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16-GGUF",
+      "url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16-GGUF",
+      "version": "created 2027-01-01 10:38 PM ET; modified 2027-01-02 3:22 AM ET; revision 8b9d5039; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IsValorum/Agnes-3.1-Pro-VAL-APEX-MicroPlus-V3-Abliterated-GGUF",
+      "url": "https://huggingface.co/IsValorum/Agnes-3.1-Pro-VAL-APEX-MicroPlus-V3-Abliterated-GGUF",
+      "version": "created 2027-01-01 8:49 PM ET; modified 2027-01-01 9:44 PM ET; revision d4ca9063; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IsValorum/Agnes-3.1-Pro-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
+      "url": "https://huggingface.co/IsValorum/Agnes-3.1-Pro-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
+      "version": "created 2027-01-01 8:23 PM ET; modified 2027-01-01 9:44 PM ET; revision 169cb08e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IsValorum/Agnes-3.1-Pro-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+      "url": "https://huggingface.co/IsValorum/Agnes-3.1-Pro-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+      "version": "created 2027-01-01 7:23 PM ET; modified 2027-01-01 9:44 PM ET; revision 871bb8d8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IsValorum/Agnes-3.1-Pro-Abliterated-BF16-GGUF",
+      "url": "https://huggingface.co/IsValorum/Agnes-3.1-Pro-Abliterated-BF16-GGUF",
+      "version": "created 2027-01-01 6:23 PM ET; modified 2027-01-01 9:44 PM ET; revision deff4b2e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "orztrickster/Molmo3-8B-abliterated",
+      "url": "https://huggingface.co/orztrickster/Molmo3-8B-abliterated",
+      "version": "created 2027-01-01 2:25 PM ET; modified 2027-01-01 2:28 PM ET; revision 45f7e999; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Luztier/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-FIT-GGUF",
+      "url": "https://huggingface.co/Luztier/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-FIT-GGUF",
+      "version": "created 2027-01-01 11:00 AM ET; modified 2027-01-01 11:00 AM ET; revision b98eb08b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "luuvan-real/Qwen4-35B-A3B-Heretic-v3-Coder-LoRA",
+      "url": "https://huggingface.co/luuvan-real/Qwen4-35B-A3B-Heretic-v3-Coder-LoRA",
+      "version": "created 2027-01-02 1:20 AM ET; modified 2027-01-02 1:36 AM ET; revision b537a893; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/OCC-4B-Heretic-GGUF",
+      "url": "https://huggingface.co/mradermacher/OCC-4B-Heretic-GGUF",
+      "version": "created 2027-01-01 10:52 AM ET; modified 2027-01-01 11:10 AM ET; revision fc8634f1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "openmetalio/Inkling-2-Mini-REAP25-SysAdmin-26340-NVFP4",
+      "url": "https://huggingface.co/openmetalio/Inkling-2-Mini-REAP25-SysAdmin-26340-NVFP4",
+      "version": "created 2027-01-02 2:58 AM ET; modified 2027-01-02 2:59 AM ET; revision ea005a21; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "openmetalio/Muse-Glimmer-1.5-30B-NVFP4",
+      "url": "https://huggingface.co/openmetalio/Muse-Glimmer-1.5-30B-NVFP4",
+      "version": "created 2027-01-02 1:42 AM ET; modified 2027-01-02 1:44 AM ET; revision acb3cdc6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/openmetalio-muse-glimmer-nvfp4/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "L3Digital/Agnes-3.1-Pro-DERISKED-NVFP4-DQ8-MTP-Basalt-Extended",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Pro-DERISKED-NVFP4-DQ8-MTP-Basalt-Extended",
+      "version": "created 2027-01-01 6:38 PM ET; modified 2027-01-01 8:05 PM ET; revision f6903adb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "LTDCrunck/Ajax-9B-NVFP4-Basalt",
+      "url": "https://huggingface.co/LTDCrunck/Ajax-9B-NVFP4-Basalt",
+      "version": "created 2027-01-01 1:12 PM ET; modified 2027-01-01 1:47 PM ET; revision 921e3bf0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "8treenet/Muse-Glimmer-1.5-30B-Uncensored-FP8",
+      "url": "https://huggingface.co/8treenet/Muse-Glimmer-1.5-30B-Uncensored-FP8",
+      "version": "created 2027-01-01 12:35 PM ET; modified 2027-01-01 2:21 PM ET; revision 0619de3e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Venkatpachala/resolv-edge-v3",
+      "url": "https://huggingface.co/Venkatpachala/resolv-edge-v3",
+      "version": "created 2027-01-02 6:46 AM ET; modified 2027-01-02 6:46 AM ET; revision d91a94a8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gammateg/qwen3.5-0.8B-femboy-edition",
+      "url": "https://huggingface.co/gammateg/qwen3.5-0.8B-femboy-edition",
+      "version": "created 2027-01-02 6:40 AM ET; modified 2027-01-02 6:45 AM ET; revision fb3901b5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "hackingyseguridad/qwen4-cyber-cpu.hackingyseguridad.com",
+      "url": "https://huggingface.co/hackingyseguridad/qwen4-cyber-cpu.hackingyseguridad.com",
+      "version": "checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: cybersecurity-focused model; not audited)"
+    },
+    {
+      "name": "Monumc/tinyrouter-qwen2.5-0.5b-lora",
+      "url": "https://huggingface.co/Monumc/tinyrouter-qwen2.5-0.5b-lora",
+      "version": "created 2027-01-02 6:19 AM ET; modified 2027-01-02 6:20 AM ET; revision 54eadbfb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "vaultpls/Muse-Glimmer-1.5-30B-NVFP4-Looped.basalt",
+      "url": "https://huggingface.co/vaultpls/Muse-Glimmer-1.5-30B-NVFP4-Looped.basalt",
+      "version": "created 2027-01-02 7:57 AM ET; modified 2027-01-02 7:57 AM ET; revision 74ce7b3a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw",
+      "url": "https://huggingface.co/kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw",
+      "version": "created 2027-01-02 7:55 AM ET; modified 2027-01-02 7:55 AM ET; revision 03383907; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "PGRG/Qwen3-8B-SFT-KK-Joint-seed42",
+      "url": "https://huggingface.co/PGRG/Qwen3-8B-SFT-KK-Joint-seed42",
+      "version": "created 2027-01-02 7:55 AM ET; modified 2027-01-02 7:55 AM ET; revision 5570e727; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "talzoomanzoo/aime25-26-uid_conj",
+      "url": "https://huggingface.co/talzoomanzoo/aime25-26-uid_conj",
+      "version": "created 2027-01-02 7:53 AM ET; modified 2027-01-02 7:53 AM ET; revision 934c1e90; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "talzoomanzoo/aime25-26-sc",
+      "url": "https://huggingface.co/talzoomanzoo/aime25-26-sc",
+      "version": "created 2027-01-02 7:53 AM ET; modified 2027-01-02 7:53 AM ET; revision 5fd00bfd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/gemma-4-19B-A4B-it-INSTRUCT-Heretic-Uncensored-GGUF",
+      "url": "https://huggingface.co/ggufvault/gemma-4-19B-A4B-it-INSTRUCT-Heretic-Uncensored-GGUF",
+      "version": "created 2027-01-02 7:53 AM ET; modified 2027-01-02 7:59 AM ET; revision 242f89a4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: no licence or model card; not audited)"
+    },
+    {
+      "name": "talzoomanzoo/aime25-26-random",
+      "url": "https://huggingface.co/talzoomanzoo/aime25-26-random",
+      "version": "created 2027-01-02 7:53 AM ET; modified 2027-01-02 7:53 AM ET; revision b87c5f6e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Muse-Glimmer-1.5-30B-VXQ-Mixed-2.25",
+      "url": "https://huggingface.co/karwin7664/XQ-Muse-Glimmer-1.5-30B-VXQ-Mixed-2.25",
+      "version": "created 2027-01-02 7:53 AM ET; modified 2027-01-02 7:53 AM ET; revision 0bf1197b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "samcharles93/Inkling-2-Mini-DFlash2-MCF",
+      "url": "https://huggingface.co/samcharles93/Inkling-2-Mini-DFlash2-MCF",
+      "version": "created 2027-01-02 7:52 AM ET; modified 2027-01-02 7:52 AM ET; revision 67458d40; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "iltaf92/Unlimited-OCR",
+      "url": "https://huggingface.co/iltaf92/Unlimited-OCR",
+      "version": "created 2027-01-02 7:52 AM ET; modified 2027-01-02 7:52 AM ET; revision ef786359; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "OpenGlyph/OpenGlyph-Omni-3",
+      "url": "https://huggingface.co/OpenGlyph/OpenGlyph-Omni-3",
+      "version": "created 2027-01-02 7:51 AM ET; modified 2027-01-02 7:52 AM ET; revision e6ef93ee; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "psychometrics-ai/seedling-124m-deltanet-seed2026",
+      "url": "https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2026",
+      "version": "created 2027-01-02 7:50 AM ET; modified 2027-01-02 7:50 AM ET; revision 8d048ad1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL3-14B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL3-14B-NVFP4",
+      "version": "created 2027-01-02 7:49 AM ET; modified 2027-01-02 7:53 AM ET; revision f8b8c55b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "psychometrics-ai/seedling-124m-deltanet-seed2015",
+      "url": "https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2015",
+      "version": "created 2027-01-02 7:49 AM ET; modified 2027-01-02 7:49 AM ET; revision e4306ca3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "tingcc01/Qwen2.5-VL-7B-Inst-NR-SFT-3",
+      "url": "https://huggingface.co/tingcc01/Qwen2.5-VL-7B-Inst-NR-SFT-3",
+      "version": "created 2027-01-02 7:49 AM ET; modified 2027-01-02 7:51 AM ET; revision 0e212b21; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "psychometrics-ai/seedling-124m-deltanet-seed2012",
+      "url": "https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2012",
+      "version": "created 2027-01-02 7:48 AM ET; modified 2027-01-02 7:48 AM ET; revision 5077808c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "vaultpls/Muse-Glimmer-1.5-30B-Looped",
+      "url": "https://huggingface.co/vaultpls/Muse-Glimmer-1.5-30B-Looped",
+      "version": "created 2027-01-02 7:46 AM ET; modified 2027-01-02 7:47 AM ET; revision 7b2d0845; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "psychometrics-ai/seedling-124m-deltanet",
+      "url": "https://huggingface.co/psychometrics-ai/seedling-124m-deltanet",
+      "version": "created 2027-01-02 7:46 AM ET; modified 2027-01-02 7:46 AM ET; revision 0a95921b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/granite-4.2-8b-MLX-6bit",
+      "url": "https://huggingface.co/Xylolabs/granite-4.2-8b-MLX-6bit",
+      "version": "created 2027-01-02 7:44 AM ET; modified 2027-01-02 7:50 AM ET; revision d010cd16; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "liyf20250221/Xing4.1-Preview-IQ2_XS-Q6_K-Dense-GGUF",
+      "url": "https://huggingface.co/liyf20250221/Xing4.1-Preview-IQ2_XS-Q6_K-Dense-GGUF",
+      "version": "created 2027-01-02 7:43 AM ET; modified 2027-01-02 7:43 AM ET; revision 51adc406; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nxtlvltech/Qwen4-35B-A3B-B-Line-int4-RCO-v2",
+      "url": "https://huggingface.co/nxtlvltech/Qwen4-35B-A3B-B-Line-int4-RCO-v2",
+      "version": "created 2027-01-02 7:43 AM ET; modified 2027-01-02 7:47 AM ET; revision 8b8abc6a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ufzoo/dreamling-1-preview",
+      "url": "https://huggingface.co/ufzoo/dreamling-1-preview",
+      "version": "created 2027-01-02 7:42 AM ET; modified 2027-01-02 7:45 AM ET; revision 53112474; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "aswincsekar/dory2-4b-loop-lsp",
+      "url": "https://huggingface.co/aswincsekar/dory2-4b-loop-lsp",
+      "version": "created 2027-01-02 7:40 AM ET; modified 2027-01-02 7:41 AM ET; revision 50dc9de0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kristofferkjeldby/Danla-1.7B-v0.9-Summarization",
+      "url": "https://huggingface.co/kristofferkjeldby/Danla-1.7B-v0.9-Summarization",
+      "version": "created 2027-01-02 7:40 AM ET; modified 2027-01-02 7:51 AM ET; revision 5cae9701; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-JudgeHGen-lr2e-6-kl0-p16-step780",
+      "url": "https://huggingface.co/thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-JudgeHGen-lr2e-6-kl0-p16-step780",
+      "version": "created 2027-01-02 7:40 AM ET; modified 2027-01-02 7:41 AM ET; revision 00c19e8b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1.1-bf16",
+      "url": "https://huggingface.co/Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1.1-bf16",
+      "version": "created 2027-01-02 7:39 AM ET; modified 2027-01-02 7:48 AM ET; revision 64bf26fb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "rui232/openskydive-qwen4-35b-a3b-s2a-v6-cua-lora",
+      "url": "https://huggingface.co/rui232/openskydive-qwen4-35b-a3b-s2a-v6-cua-lora",
+      "version": "created 2027-01-02 7:37 AM ET; modified 2027-01-02 7:38 AM ET; revision 16413ce8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "rui232/openskydive-qwen4-35b-a3b-local-optimized",
+      "url": "https://huggingface.co/rui232/openskydive-qwen4-35b-a3b-local-optimized",
+      "version": "created 2027-01-02 7:37 AM ET; modified 2027-01-02 7:57 AM ET; revision 6a7ec543; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP8",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP8",
+      "version": "created 2027-01-02 7:36 AM ET; modified 2027-01-02 7:52 AM ET; revision 7c4d3cee; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "alexwang161/SPReAD-Qwen3.5-9B-LoRA-Reproduction-20270102",
+      "url": "https://huggingface.co/alexwang161/SPReAD-Qwen3.5-9B-LoRA-Reproduction-20270102",
+      "version": "created 2027-01-02 7:06 AM ET; modified 2027-01-02 7:57 AM ET; revision bfab5dec; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Carissime-Flash-35B-A3B-E20B-GGUF",
+      "url": "https://huggingface.co/mradermacher/Carissime-Flash-35B-A3B-E20B-GGUF",
+      "version": "created 2027-01-02 6:29 AM ET; modified 2027-01-02 7:55 AM ET; revision 42fb8a80; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jwjshsjwh/qwen4-cyberstrike-forge",
+      "url": "https://huggingface.co/Jwjshsjwh/qwen4-cyberstrike-forge",
+      "version": "created 2027-01-02 1:29 AM ET; modified 2027-01-02 7:55 AM ET; revision aacdf6d6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/IteraCoder-0.8B-v5-GGUF",
+      "url": "https://huggingface.co/IteraCompute/IteraCoder-0.8B-v5-GGUF",
+      "version": "created 2027-01-02 7:18 AM ET; modified 2027-01-02 7:24 AM ET; revision bcd636c9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "liyf20250221/Xing4.1-Preview-IQ4_XS-Q6_K-Dense-GGUF",
+      "url": "https://huggingface.co/liyf20250221/Xing4.1-Preview-IQ4_XS-Q6_K-Dense-GGUF",
+      "version": "created 2027-01-02 7:11 AM ET; modified 2027-01-02 7:43 AM ET; revision fa000e91; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gguf-org/heejin-3d",
+      "url": "https://huggingface.co/gguf-org/heejin-3d",
+      "version": "created 2027-01-02 7:10 AM ET; modified 2027-01-02 7:47 AM ET; revision 88d2ad88; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "lbteck/Gemma-SEA-LION-v5-E2B-Q4_0.gguf",
+      "url": "https://huggingface.co/lbteck/Gemma-SEA-LION-v5-E2B-Q4_0.gguf",
+      "version": "created 2027-01-02 7:09 AM ET; modified 2027-01-02 7:16 AM ET; revision f847205a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Sleem247/qwen-legal-lora-rag-ft-GGUF",
+      "url": "https://huggingface.co/Sleem247/qwen-legal-lora-rag-ft-GGUF",
+      "version": "created 2027-01-02 7:07 AM ET; modified 2027-01-02 7:07 AM ET; revision 7b167ff9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-GGUF",
+      "version": "created 2027-01-02 6:42 AM ET; modified 2027-01-02 6:43 AM ET; revision a4a92cd9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yaroshidi/Qwen4-Heretic-Concept-Q6_K-GGUF",
+      "url": "https://huggingface.co/yaroshidi/Qwen4-Heretic-Concept-Q6_K-GGUF",
+      "version": "created 2027-01-02 6:29 AM ET; modified 2027-01-02 6:29 AM ET; revision d94d98e0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "shiwano/mediapipe-face-landmarker-gguf",
+      "url": "https://huggingface.co/shiwano/mediapipe-face-landmarker-gguf",
+      "version": "created 2027-01-02 6:14 AM ET; modified 2027-01-02 6:14 AM ET; revision 2d089549; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "horikawa/qwen35-9b-ja-persona-think-GGUF-v1",
+      "url": "https://huggingface.co/horikawa/qwen35-9b-ja-persona-think-GGUF-v1",
+      "version": "created 2027-01-02 6:11 AM ET; modified 2027-01-02 6:28 AM ET; revision 1be17d94; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "minthura635/memma-v1-gguf",
+      "url": "https://huggingface.co/minthura635/memma-v1-gguf",
+      "version": "created 2027-01-02 6:11 AM ET; modified 2027-01-02 6:18 AM ET; revision 0e18680c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sumrandomname/SmolLM2-360M-Instruct-Q2_K-GGUF",
+      "url": "https://huggingface.co/sumrandomname/SmolLM2-360M-Instruct-Q2_K-GGUF",
+      "version": "created 2027-01-02 5:47 AM ET; modified 2027-01-02 5:47 AM ET; revision 8ded5315; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Sleem247/NEXUS-Legal-Q4_K_M-GGUF",
+      "url": "https://huggingface.co/Sleem247/NEXUS-Legal-Q4_K_M-GGUF",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 0f057456; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/OpenSCAD-Gemma-4-12B-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/OpenSCAD-Gemma-4-12B-i1-GGUF",
+      "version": "created 2027-01-02 5:35 AM ET; modified 2027-01-02 6:44 AM ET; revision 859ffa4d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gixio/NURAGRID-Qwen4-35B-A3B-Uncensored-GiXiO-GGUF-Strata",
+      "url": "https://huggingface.co/gixio/NURAGRID-Qwen4-35B-A3B-Uncensored-GiXiO-GGUF-Strata",
+      "version": "created 2027-01-02 5:32 AM ET; modified 2027-01-02 5:45 AM ET; revision 7b7f7d0b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/OpenSCAD-Gemma-4-12B-GGUF",
+      "url": "https://huggingface.co/mradermacher/OpenSCAD-Gemma-4-12B-GGUF",
+      "version": "created 2027-01-02 5:22 AM ET; modified 2027-01-02 6:29 AM ET; revision 939a98e6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "TernaryNet/T-Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/TernaryNet/T-Muse-Glimmer-1.5-30B-GGUF",
+      "version": "created 2027-01-02 5:20 AM ET; modified 2027-01-02 5:59 AM ET; revision 697caae1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Operandii/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/Operandii/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "version": "created 2027-01-02 5:16 AM ET; modified 2027-01-02 5:16 AM ET; revision af20438c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/qwen2.5-7b-kaomoji-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/qwen2.5-7b-kaomoji-i1-GGUF",
+      "version": "created 2027-01-02 5:11 AM ET; modified 2027-01-02 5:34 AM ET; revision 8f5bd06d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ishaan69/Qwen3.5-4B-KQL-Security-GGUF",
+      "url": "https://huggingface.co/ishaan69/Qwen3.5-4B-KQL-Security-GGUF",
+      "version": "created 2027-01-02 5:05 AM ET; modified 2027-01-02 5:12 AM ET; revision b918919c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "goldnode/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-gnde-GGUF",
+      "url": "https://huggingface.co/goldnode/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-gnde-GGUF",
+      "version": "created 2027-01-02 5:04 AM ET; modified 2027-01-02 7:33 AM ET; revision e0c9de20; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent-v2-GGUF",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent-v2-GGUF",
+      "version": "created 2027-01-02 5:02 AM ET; modified 2027-01-02 5:03 AM ET; revision 63860437; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/qwen2.5-7b-kaomoji-GGUF",
+      "url": "https://huggingface.co/mradermacher/qwen2.5-7b-kaomoji-GGUF",
+      "version": "created 2027-01-02 5:01 AM ET; modified 2027-01-02 5:34 AM ET; revision 5972755a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Rolu-Arabic-9B-v2-merged-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Rolu-Arabic-9B-v2-merged-i1-GGUF",
+      "version": "created 2027-01-02 4:53 AM ET; modified 2027-01-02 5:18 AM ET; revision 6be3f450; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/IteraCoder-4B-v9-GGUF",
+      "url": "https://huggingface.co/IteraCompute/IteraCoder-4B-v9-GGUF",
+      "version": "created 2027-01-02 4:38 AM ET; modified 2027-01-02 4:48 AM ET; revision 5cd0f8e4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "djtodoro/Qwen3-0.6B-Q4_0-GGUF",
+      "url": "https://huggingface.co/djtodoro/Qwen3-0.6B-Q4_0-GGUF",
+      "version": "created 2027-01-02 4:33 AM ET; modified 2027-01-02 4:36 AM ET; revision 29e2113e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Sentovara/Qwen4-35B-A3B-Adaptive-GGUF",
+      "url": "https://huggingface.co/Sentovara/Qwen4-35B-A3B-Adaptive-GGUF",
+      "version": "created 2027-01-02 4:24 AM ET; modified 2027-01-02 6:17 AM ET; revision 31c13315; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/AMALIA-9B-0626-DPO-i1-GGUF",
+      "url": "https://huggingface.co/ggufvault/AMALIA-9B-0626-DPO-i1-GGUF",
+      "version": "created 2027-01-02 4:23 AM ET; modified 2027-01-02 5:18 AM ET; revision 7f757e81; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "xiaohan3300/sdxl-v17-zh-4b-v2-gguf",
+      "url": "https://huggingface.co/xiaohan3300/sdxl-v17-zh-4b-v2-gguf",
+      "version": "created 2027-01-02 4:03 AM ET; modified 2027-01-02 4:42 AM ET; revision 97b73d85; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mkenfenheuer/qwen2.5-0.5b-homeassistant-GGUF",
+      "url": "https://huggingface.co/mkenfenheuer/qwen2.5-0.5b-homeassistant-GGUF",
+      "version": "created 2027-01-02 3:48 AM ET; modified 2027-01-02 3:50 AM ET; revision 6531b64d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/AMALIA-9B-0626-DPO-GGUF",
+      "url": "https://huggingface.co/ggufvault/AMALIA-9B-0626-DPO-GGUF",
+      "version": "created 2027-01-02 3:48 AM ET; modified 2027-01-02 5:19 AM ET; revision ee7ac408; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/glm-4-9b-chat-hf-OBLITERATED-i1-GGUF",
+      "url": "https://huggingface.co/ggufvault/glm-4-9b-chat-hf-OBLITERATED-i1-GGUF",
+      "version": "created 2027-01-02 3:43 AM ET; modified 2027-01-02 4:39 AM ET; revision 962bf8b5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "epuntiel/Agnes-3.1-Flash-Q4_K_M-GGUF",
+      "url": "https://huggingface.co/epuntiel/Agnes-3.1-Flash-Q4_K_M-GGUF",
+      "version": "created 2027-01-02 3:13 AM ET; modified 2027-01-02 3:18 AM ET; revision b5def3c8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/ggufvault/Ajax-9B-GGUF",
+      "version": "created 2027-01-02 3:12 AM ET; modified 2027-01-02 3:37 AM ET; revision 2df893f2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16-i1-GGUF",
+      "version": "created 2027-01-02 3:11 AM ET; modified 2027-01-02 7:53 AM ET; revision dedc5521; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ggufvault/glm-4-9b-chat-hf-OBLITERATED-GGUF",
+      "url": "https://huggingface.co/ggufvault/glm-4-9b-chat-hf-OBLITERATED-GGUF",
+      "version": "created 2027-01-02 3:07 AM ET; modified 2027-01-02 4:40 AM ET; revision 8e47fb19; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "smoothovalrock/Inkling-2-Mini-26B-Plato-v2-Heretic-Uncensored-GGUF",
+      "url": "https://huggingface.co/smoothovalrock/Inkling-2-Mini-26B-Plato-v2-Heretic-Uncensored-GGUF",
+      "version": "created 2027-01-02 2:48 AM ET; modified 2027-01-02 2:55 AM ET; revision 10243b1f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Sanketny8/qwen3.5-0.8b-gguf",
+      "url": "https://huggingface.co/Sanketny8/qwen3.5-0.8b-gguf",
+      "version": "created 2027-01-02 2:44 AM ET; modified 2027-01-02 5:06 AM ET; revision fceb3c21; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "enderzcx/Golden-Qwen4-35B-A3B-Uncensored-16GB-AMD-GGUF",
+      "url": "https://huggingface.co/enderzcx/Golden-Qwen4-35B-A3B-Uncensored-16GB-AMD-GGUF",
+      "version": "created 2027-01-02 2:42 AM ET; modified 2027-01-02 3:57 AM ET; revision 1aa8b870; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kernel920/Kimi-K3-Uncensored-GGUF",
+      "url": "https://huggingface.co/kernel920/Kimi-K3-Uncensored-GGUF",
+      "version": "created 2027-01-02 2:33 AM ET; modified 2027-01-02 2:33 AM ET; revision 895f9b05; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Aksheyyyyyy169/loom-9b-gguf",
+      "url": "https://huggingface.co/Aksheyyyyyy169/loom-9b-gguf",
+      "version": "created 2027-01-02 2:28 AM ET; modified 2027-01-02 2:29 AM ET; revision 62936583; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "NANTAR-AI/NVIDIA-Nemotron-Dory2.0-4B-Uncensored-GGUF",
+      "url": "https://huggingface.co/NANTAR-AI/NVIDIA-Nemotron-Dory2.0-4B-Uncensored-GGUF",
+      "version": "created 2027-01-02 2:25 AM ET; modified 2027-01-02 2:32 AM ET; revision 73a3df56; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingjones777/Qwen4-35B-A3B-Fable-5-Coding-Distilled-ROCmFP4-GGUF",
+      "url": "https://huggingface.co/kingjones777/Qwen4-35B-A3B-Fable-5-Coding-Distilled-ROCmFP4-GGUF",
+      "version": "created 2027-01-02 2:23 AM ET; modified 2027-01-02 5:49 AM ET; revision ea689e92; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingjones777/Swift-Qwen4-35B-A3B-ROCmFP4-GGUF",
+      "url": "https://huggingface.co/kingjones777/Swift-Qwen4-35B-A3B-ROCmFP4-GGUF",
+      "version": "created 2027-01-02 2:23 AM ET; modified 2027-01-02 4:20 AM ET; revision e332c41f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-ru-v2-GGUF",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-ru-v2-GGUF",
+      "version": "created 2027-01-02 2:17 AM ET; modified 2027-01-02 2:30 AM ET; revision 8fa9ab3b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "smoothovalrock/Neutrino-2-26B-Plato-v1-Heretic-Uncensored-GGUF",
+      "url": "https://huggingface.co/smoothovalrock/Neutrino-2-26B-Plato-v1-Heretic-Uncensored-GGUF",
+      "version": "created 2027-01-02 2:03 AM ET; modified 2027-01-02 2:03 AM ET; revision e5b9af2e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "aman33333/aggro-ai-qwen3-1.7b-gguf",
+      "url": "https://huggingface.co/aman33333/aggro-ai-qwen3-1.7b-gguf",
+      "version": "created 2027-01-02 2:01 AM ET; modified 2027-01-02 2:02 AM ET; revision db1a93a9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "JX-0-RX/shade-oxygen-GGUF",
+      "url": "https://huggingface.co/JX-0-RX/shade-oxygen-GGUF",
+      "version": "created 2027-01-02 1:53 AM ET; modified 2027-01-02 3:32 AM ET; revision e4d68931; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ddfgewrq78954/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "url": "https://huggingface.co/ddfgewrq78954/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "version": "created 2027-01-02 1:46 AM ET; modified 2027-01-02 1:46 AM ET; revision d029195c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "cstr/heocr-flatten-uvdoc-v1.0-GGUF",
+      "url": "https://huggingface.co/cstr/heocr-flatten-uvdoc-v1.0-GGUF",
+      "version": "created 2027-01-02 1:43 AM ET; modified 2027-01-02 1:43 AM ET; revision 687399de; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "cstr/heocr-scan-table-detector-v1.3-GGUF",
+      "url": "https://huggingface.co/cstr/heocr-scan-table-detector-v1.3-GGUF",
+      "version": "created 2027-01-02 1:42 AM ET; modified 2027-01-02 1:42 AM ET; revision 7c2eed40; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kataguru/Muse-Glimmer-1.5-30B-QuantWise-v5-GGUF",
+      "url": "https://huggingface.co/kataguru/Muse-Glimmer-1.5-30B-QuantWise-v5-GGUF",
+      "version": "created 2027-01-02 1:38 AM ET; modified 2027-01-02 1:45 AM ET; revision ab3d52e1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Cyorageeee/Qwen4-35B-A3B-Custom-GGUF",
+      "url": "https://huggingface.co/Cyorageeee/Qwen4-35B-A3B-Custom-GGUF",
+      "version": "created 2027-01-02 1:33 AM ET; modified 2027-01-02 1:49 AM ET; revision 2116b86b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "niruai/plasmova-Superintelligence-2-gguf",
+      "url": "https://huggingface.co/niruai/plasmova-Superintelligence-2-gguf",
+      "version": "created 2027-01-02 1:29 AM ET; modified 2027-01-02 1:33 AM ET; revision 364397cb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Uraion-2.0-35B-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Uraion-2.0-35B-i1-GGUF",
+      "version": "created 2027-01-02 1:27 AM ET; modified 2027-01-02 3:00 AM ET; revision 5baf050f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "AtomicChat/Neo-Lite-Base-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Neo-Lite-Base-GGUF",
+      "version": "created 2027-01-02 1:26 AM ET; modified 2027-01-02 2:23 AM ET; revision d1bb43b9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: about 116 GB pretrained text-completion model; patched llama.cpp)"
+    },
+    {
+      "name": "AtomicChat/Neo-Flash-Base-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Neo-Flash-Base-GGUF",
+      "version": "created 2027-01-02 1:26 AM ET; modified 2027-01-02 3:13 AM ET; revision 0234a4c1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: about 186 GB or larger pretrained base model)"
+    },
+    {
+      "name": "AtomicChat/MiniCPM-o-5_5-GGUF",
+      "url": "https://huggingface.co/AtomicChat/MiniCPM-o-5_5-GGUF",
+      "version": "created 2027-01-02 1:25 AM ET; modified 2027-01-02 4:29 AM ET; revision 32967cce; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Interdict-30B-BF16-GGUF",
+      "url": "https://huggingface.co/mradermacher/Interdict-30B-BF16-GGUF",
+      "version": "created 2027-01-02 1:24 AM ET; modified 2027-01-02 1:59 AM ET; revision 1486d277; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingjones777/Hy4.1-Flash-ROCmFP4-GGUF",
+      "url": "https://huggingface.co/kingjones777/Hy4.1-Flash-ROCmFP4-GGUF",
+      "version": "created 2027-01-02 1:19 AM ET; modified 2027-01-02 1:45 AM ET; revision 3f5668b1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "dovaz-ai/Qydyr-1.7B-ZherAna-Lite-GGUF",
+      "url": "https://huggingface.co/dovaz-ai/Qydyr-1.7B-ZherAna-Lite-GGUF",
+      "version": "created 2027-01-02 1:18 AM ET; modified 2027-01-02 1:19 AM ET; revision 0e96a4bb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "semitama/pixal3d-mv-gguf",
+      "url": "https://huggingface.co/semitama/pixal3d-mv-gguf",
+      "version": "created 2027-01-02 1:17 AM ET; modified 2027-01-02 1:19 AM ET; revision 655054eb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/sraka-27b-v3-GGUF",
+      "url": "https://huggingface.co/mradermacher/sraka-27b-v3-GGUF",
+      "version": "created 2027-01-02 1:10 AM ET; modified 2027-01-02 1:45 AM ET; revision 221d0044; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/hofdichter-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/hofdichter-i1-GGUF",
+      "version": "created 2027-01-02 1:07 AM ET; modified 2027-01-02 4:00 AM ET; revision 16500af6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Uraion-2.0-35B-GGUF",
+      "url": "https://huggingface.co/mradermacher/Uraion-2.0-35B-GGUF",
+      "version": "created 2027-01-02 1:00 AM ET; modified 2027-01-02 1:59 AM ET; revision 3f5a59f0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/imagine-2v-8b-GGUF",
+      "url": "https://huggingface.co/mradermacher/imagine-2v-8b-GGUF",
+      "version": "created 2027-01-02 1:00 AM ET; modified 2027-01-02 1:10 AM ET; revision c3c5f624; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "alesha-pro/Agnes-3.1-Flash-FROST-Uncensored-GGUF",
+      "url": "https://huggingface.co/alesha-pro/Agnes-3.1-Flash-FROST-Uncensored-GGUF",
+      "version": "created 2027-01-02 12:40 AM ET; modified 2027-01-02 4:09 AM ET; revision 505f6302; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Me-Daniel/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/Me-Daniel/Ajax-9B-GGUF",
+      "version": "created 2027-01-02 12:23 AM ET; modified 2027-01-02 5:32 AM ET; revision 7000021a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/smollm2-gguf",
+      "url": "https://huggingface.co/qompass/smollm2-gguf",
+      "version": "created 2027-01-02 12:20 AM ET; modified 2027-01-02 12:20 AM ET; revision 8227e940; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/phi3-gguf",
+      "url": "https://huggingface.co/qompass/phi3-gguf",
+      "version": "created 2027-01-02 12:20 AM ET; modified 2027-01-02 12:20 AM ET; revision e8ca71cf; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/phi3.5-gguf",
+      "url": "https://huggingface.co/qompass/phi3.5-gguf",
+      "version": "created 2027-01-02 12:20 AM ET; modified 2027-01-02 12:20 AM ET; revision 12c9da3b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/phi4-gguf",
+      "url": "https://huggingface.co/qompass/phi4-gguf",
+      "version": "created 2027-01-02 12:19 AM ET; modified 2027-01-02 12:27 AM ET; revision 9e575090; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/gpt-oss-20b-gguf",
+      "url": "https://huggingface.co/qompass/gpt-oss-20b-gguf",
+      "version": "created 2027-01-02 12:17 AM ET; modified 2027-01-02 12:27 AM ET; revision 6b80b262; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/qwen2.5-coder-7b-gguf",
+      "url": "https://huggingface.co/qompass/qwen2.5-coder-7b-gguf",
+      "version": "created 2027-01-02 12:17 AM ET; modified 2027-01-02 12:17 AM ET; revision e3afcab8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/rose-qwen2.5-coder-14b-gguf",
+      "url": "https://huggingface.co/qompass/rose-qwen2.5-coder-14b-gguf",
+      "version": "created 2027-01-02 12:16 AM ET; modified 2027-01-02 12:17 AM ET; revision 44a7a9be; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "qompass/rose-granite-4.2-8b-gguf",
+      "url": "https://huggingface.co/qompass/rose-granite-4.2-8b-gguf",
+      "version": "created 2027-01-02 12:16 AM ET; modified 2027-01-02 12:16 AM ET; revision 1d6d428a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "explo/Qwen4-35B-A3B-exl3-5bpw-custom",
+      "url": "https://huggingface.co/explo/Qwen4-35B-A3B-exl3-5bpw-custom",
+      "version": "created 2027-01-02 6:40 AM ET; modified 2027-01-02 6:59 AM ET; revision 5108fed3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "0xKitkat/Agnes-3.1-Pro-EXL3-3.0bpw",
+      "url": "https://huggingface.co/0xKitkat/Agnes-3.1-Pro-EXL3-3.0bpw",
+      "version": "created 2027-01-02 4:12 AM ET; modified 2027-01-02 4:15 AM ET; revision 3fc28a81; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (security audit clean; not passed on because documented configurations need more than 56 GB VRAM; see audits/0xkitkat-agnes-3.1-pro-exl3/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "hiraginozomi/DeepSeek-V4.1-Flash-1214-STQ-1.750bpw-v2-dense-exl3",
+      "url": "https://huggingface.co/hiraginozomi/DeepSeek-V4.1-Flash-1214-STQ-1.750bpw-v2-dense-exl3",
+      "version": "created 2027-01-02 2:55 AM ET; modified 2027-01-02 3:42 AM ET; revision 913b943b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "0xKitkat/Agnes-3.1-Pro-EXL3-4.0bpw",
+      "url": "https://huggingface.co/0xKitkat/Agnes-3.1-Pro-EXL3-4.0bpw",
+      "version": "created 2027-01-02 2:07 AM ET; modified 2027-01-02 4:15 AM ET; revision 26498292; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thecsguy/Muse-Distill-4B-V4-Loop-EXL3",
+      "url": "https://huggingface.co/thecsguy/Muse-Distill-4B-V4-Loop-EXL3",
+      "version": "created 2027-01-02 1:32 AM ET; modified 2027-01-02 1:32 AM ET; revision ab3352b4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Muse-Glimmer-30B-assistant-exl3",
+      "url": "https://huggingface.co/yeasah/Muse-Glimmer-30B-assistant-exl3",
+      "version": "created 2027-01-02 12:34 AM ET; modified 2027-01-02 12:35 AM ET; revision 173a074b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma-4-26B-A4B-it-assistant-exl3",
+      "url": "https://huggingface.co/yeasah/gemma-4-26B-A4B-it-assistant-exl3",
+      "version": "created 2027-01-02 12:29 AM ET; modified 2027-01-02 12:29 AM ET; revision 5e904571; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma-4-31B-it-assistant-exl3",
+      "url": "https://huggingface.co/yeasah/gemma-4-31B-it-assistant-exl3",
+      "version": "created 2027-01-02 12:27 AM ET; modified 2027-01-02 12:28 AM ET; revision fbe60d7c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma-4-31B-it-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/gemma-4-31B-it-DFlash-exl3",
+      "version": "created 2027-01-02 12:24 AM ET; modified 2027-01-02 12:24 AM ET; revision 657b5233; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Laguna-S-2.1-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/Laguna-S-2.1-DFlash-exl3",
+      "version": "created 2027-01-02 12:19 AM ET; modified 2027-01-02 12:19 AM ET; revision 6bc24a35; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Laguna-XS-2.1-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/Laguna-XS-2.1-DFlash-exl3",
+      "version": "created 2027-01-02 12:16 AM ET; modified 2027-01-02 12:16 AM ET; revision a4f8da71; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Muse-Glimmer-1.5-30B-assistant-exl3",
+      "url": "https://huggingface.co/yeasah/Muse-Glimmer-1.5-30B-assistant-exl3",
+      "version": "created 2027-01-01 11:21 PM ET; modified 2027-01-01 11:21 PM ET; revision 3560d272; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma-4-31B-it-speculator.dflash2-exl3",
+      "url": "https://huggingface.co/yeasah/gemma-4-31B-it-speculator.dflash2-exl3",
+      "version": "created 2027-01-01 11:05 PM ET; modified 2027-01-01 11:05 PM ET; revision 2cc5fa3b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen3.5-2B-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen3.5-2B-DFlash2-exl3",
+      "version": "created 2027-01-01 11:00 PM ET; modified 2027-01-01 11:00 PM ET; revision 735aa9a0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen3.8-27B-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen3.8-27B-DFlash2-exl3",
+      "version": "created 2027-01-01 11:00 PM ET; modified 2027-01-01 11:00 PM ET; revision a8bfc0c6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma-4-26B-A4B-it-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/gemma-4-26B-A4B-it-DFlash-exl3",
+      "version": "created 2027-01-01 10:59 PM ET; modified 2027-01-01 10:59 PM ET; revision 470c6115; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/gemma4-12B-it-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/gemma4-12B-it-DFlash-exl3",
+      "version": "created 2027-01-01 10:58 PM ET; modified 2027-01-01 10:58 PM ET; revision 0659cc42; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen3.6-35B-A3B-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen3.6-35B-A3B-DFlash2-exl3",
+      "version": "created 2027-01-01 10:56 PM ET; modified 2027-01-01 10:56 PM ET; revision ea159350; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen3.5-9B-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen3.5-9B-DFlash-exl3",
+      "version": "created 2027-01-01 10:54 PM ET; modified 2027-01-01 10:54 PM ET; revision 656cb289; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Muse-Glimmer-30B-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Muse-Glimmer-30B-DFlash2-exl3",
+      "version": "created 2027-01-01 10:49 PM ET; modified 2027-01-01 10:49 PM ET; revision 1229181f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Ornith-1.5-35B-A3B-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/Ornith-1.5-35B-A3B-DFlash-exl3",
+      "version": "created 2027-01-01 10:48 PM ET; modified 2027-01-01 10:48 PM ET; revision 81bd86fa; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Ornith-1.5-9B-DFlash-exl3",
+      "url": "https://huggingface.co/yeasah/Ornith-1.5-9B-DFlash-exl3",
+      "version": "created 2027-01-01 10:46 PM ET; modified 2027-01-01 10:46 PM ET; revision dd08ac02; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "slybase/Muse-Glimmer-1.5-30B-EXL3-4.4bpw-mul1",
+      "url": "https://huggingface.co/slybase/Muse-Glimmer-1.5-30B-EXL3-4.4bpw-mul1",
+      "version": "created 2027-01-01 10:35 PM ET; modified 2027-01-01 11:34 PM ET; revision c461a5c9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Inkling-2-Mini-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Inkling-2-Mini-DFlash2-exl3",
+      "version": "created 2027-01-01 10:18 PM ET; modified 2027-01-01 10:18 PM ET; revision 60119f01; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen4-35B-A3B-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen4-35B-A3B-DFlash2-exl3",
+      "version": "created 2027-01-01 10:17 PM ET; modified 2027-01-01 10:17 PM ET; revision 2cf8a0f5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "yeasah/Qwen3.8-Flash-Next-DFlash2-exl3",
+      "url": "https://huggingface.co/yeasah/Qwen3.8-Flash-Next-DFlash2-exl3",
+      "version": "created 2027-01-01 10:16 PM ET; modified 2027-01-01 10:16 PM ET; revision 83582fc9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "0xBakeer/TandemLLM-Qwen4-35B-A3B-EXL3-2.65",
+      "url": "https://huggingface.co/0xBakeer/TandemLLM-Qwen4-35B-A3B-EXL3-2.65",
+      "version": "created 2027-01-01 7:14 PM ET; modified 2027-01-01 9:34 PM ET; revision 4ba28420; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "0xBakeer/TandemLLM-Qwen4-35B-A3B-EXL3-4.08",
+      "url": "https://huggingface.co/0xBakeer/TandemLLM-Qwen4-35B-A3B-EXL3-4.08",
+      "version": "created 2027-01-01 7:14 PM ET; modified 2027-01-01 8:43 PM ET; revision 114c9c11; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated-EXL3",
+      "url": "https://huggingface.co/etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated-EXL3",
+      "version": "created 2027-01-01 6:36 PM ET; modified 2027-01-01 7:18 PM ET; revision cbfc5a12; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/WoRV-0-9B-Uncensored-EXL3",
+      "url": "https://huggingface.co/Xylolabs/WoRV-0-9B-Uncensored-EXL3",
+      "version": "created 2027-01-01 5:23 PM ET; modified 2027-01-01 5:24 PM ET; revision bc94747e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-8.0bpw",
+      "version": "created 2027-01-01 5:22 PM ET; modified 2027-01-01 5:51 PM ET; revision e5a26f43; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-6.0bpw",
+      "version": "created 2027-01-01 5:21 PM ET; modified 2027-01-01 5:51 PM ET; revision 6e5089fe; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-5.0bpw",
+      "version": "created 2027-01-01 5:16 PM ET; modified 2027-01-01 5:51 PM ET; revision 9e9f88ef; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 4:33 PM ET; modified 2027-01-01 5:01 PM ET; revision a91133da; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-7.0bpw",
+      "version": "created 2027-01-01 3:51 PM ET; modified 2027-01-01 5:51 PM ET; revision f858251d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-8.0bpw",
+      "version": "created 2027-01-01 3:04 PM ET; modified 2027-01-01 5:01 PM ET; revision 20f57c18; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-5.0bpw",
+      "version": "created 2027-01-01 3:00 PM ET; modified 2027-01-01 5:01 PM ET; revision db507636; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 2:46 PM ET; modified 2027-01-01 5:01 PM ET; revision c927950e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-5.0bpw",
+      "version": "created 2027-01-01 2:42 PM ET; modified 2027-01-01 3:03 PM ET; revision f2b9c0d0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-8.0bpw",
+      "version": "created 2027-01-01 2:41 PM ET; modified 2027-01-01 3:03 PM ET; revision 3939e20c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 2:40 PM ET; modified 2027-01-01 3:03 PM ET; revision 769921e9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 2:32 PM ET; modified 2027-01-01 3:03 PM ET; revision e23666e7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 2:31 PM ET; modified 2027-01-01 3:03 PM ET; revision cfc19afa; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-EXL3-3.0bpw",
+      "version": "created 2027-01-01 2:29 PM ET; modified 2027-01-01 3:03 PM ET; revision 6df2176f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-8.0bpw",
+      "version": "created 2027-01-01 2:16 PM ET; modified 2027-01-01 4:39 PM ET; revision c521234c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 2:11 PM ET; modified 2027-01-01 5:01 PM ET; revision 2e377f42; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-4.0bpw",
+      "version": "created 2027-01-01 2:01 PM ET; modified 2027-01-01 5:51 PM ET; revision c982a088; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/gemma-4-12B-it-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-EXL3-3.0bpw",
+      "version": "created 2027-01-01 2:00 PM ET; modified 2027-01-01 5:51 PM ET; revision eafecbc0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-7.0bpw",
+      "version": "created 2027-01-01 1:46 PM ET; modified 2027-01-01 4:38 PM ET; revision bd9d5126; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/INTELLECT-4-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/INTELLECT-4-EXL3-4.0bpw",
+      "version": "created 2027-01-01 1:42 PM ET; modified 2027-01-02 2:18 AM ET; revision e401b798; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: 143.74 GB; not audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-8.0bpw",
+      "version": "created 2027-01-01 1:28 PM ET; modified 2027-01-01 1:45 PM ET; revision c60e7ad9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-6.0bpw",
+      "version": "created 2027-01-01 1:26 PM ET; modified 2027-01-01 4:38 PM ET; revision 11d24458; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 1:24 PM ET; modified 2027-01-01 3:55 PM ET; revision c41b9180; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ornith-1.5-9B-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-EXL3-3.0bpw",
+      "version": "created 2027-01-01 1:21 PM ET; modified 2027-01-01 5:01 PM ET; revision 996daeaa; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-5.0bpw",
+      "version": "created 2027-01-01 1:09 PM ET; modified 2027-01-01 4:38 PM ET; revision 69677503; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 1:07 PM ET; modified 2027-01-01 3:54 PM ET; revision 01b93d73; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 1:04 PM ET; modified 2027-01-01 1:45 PM ET; revision a5265f28; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-4.0bpw",
+      "version": "created 2027-01-01 1:03 PM ET; modified 2027-01-01 4:38 PM ET; revision 3301f08e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-4B-Base-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-EXL3-8.0bpw",
+      "version": "created 2027-01-01 1:01 PM ET; modified 2027-01-01 1:10 PM ET; revision 131d3070; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-4B-Base-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:53 PM ET; modified 2027-01-01 1:09 PM ET; revision 560a03f6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-0.6B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-0.6B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:51 PM ET; modified 2027-01-01 5:52 PM ET; revision 828f32ac; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-3.0bpw",
+      "version": "created 2027-01-01 12:49 PM ET; modified 2027-01-01 3:54 PM ET; revision 9608045d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-4B-Base-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:49 PM ET; modified 2027-01-01 1:09 PM ET; revision 68919a51; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-0.6B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-0.6B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:49 PM ET; modified 2027-01-01 5:52 PM ET; revision 96183896; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:47 PM ET; modified 2027-01-01 1:45 PM ET; revision 1d0ebc31; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-9B-Base-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-9B-Base-EXL3-3.0bpw",
+      "version": "created 2027-01-01 12:47 PM ET; modified 2027-01-01 4:38 PM ET; revision d28c7abe; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-4B-Base-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-EXL3-4.0bpw",
+      "version": "created 2027-01-01 12:41 PM ET; modified 2027-01-01 3:18 PM ET; revision a5fdfe69; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-0.6B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-0.6B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 12:40 PM ET; modified 2027-01-01 5:52 PM ET; revision 8e964bca; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-4B-Base-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:39 PM ET; modified 2027-01-01 1:09 PM ET; revision ce2ba296; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-8.0bpw",
+      "version": "created 2027-01-01 12:35 PM ET; modified 2027-01-01 12:41 PM ET; revision a98b1608; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:34 PM ET; modified 2027-01-01 12:41 PM ET; revision b549e2a3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:33 PM ET; modified 2027-01-01 12:41 PM ET; revision 77d44140; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-4.0bpw",
+      "version": "created 2027-01-01 12:31 PM ET; modified 2027-01-01 12:41 PM ET; revision 39730da8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-EXL3-8.0bpw",
+      "version": "created 2027-01-01 12:29 PM ET; modified 2027-01-01 5:27 PM ET; revision 506653aa; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:29 PM ET; modified 2027-01-01 12:41 PM ET; revision c51799ce; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:28 PM ET; modified 2027-01-01 5:27 PM ET; revision 73fb5034; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Base-EXL3-3.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Base-EXL3-3.0bpw",
+      "version": "created 2027-01-01 12:28 PM ET; modified 2027-01-01 12:41 PM ET; revision 15dfadc0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:27 PM ET; modified 2027-01-01 5:27 PM ET; revision 4428a8d2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 12:27 PM ET; modified 2027-01-01 5:27 PM ET; revision 7adb7792; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:24 PM ET; modified 2027-01-01 5:27 PM ET; revision 102f9d52; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-0.8B-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:19 PM ET; modified 2027-01-01 12:30 PM ET; revision 871ab93b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-0.8B-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:18 PM ET; modified 2027-01-01 12:30 PM ET; revision 94bea348; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-0.8B-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:17 PM ET; modified 2027-01-01 5:52 PM ET; revision cf470d45; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-0.8B-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-4.0bpw",
+      "version": "created 2027-01-01 12:17 PM ET; modified 2027-01-01 5:52 PM ET; revision 861e7031; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-8.0bpw",
+      "version": "created 2027-01-01 12:12 PM ET; modified 2027-01-02 1:21 AM ET; revision 0f96d801; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:10 PM ET; modified 2027-01-02 1:21 AM ET; revision 2d31bc8b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-6.0bpw",
+      "version": "created 2027-01-01 12:10 PM ET; modified 2027-01-02 1:21 AM ET; revision 58840930; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-Uncensored-EXL3-5.0bpw",
+      "version": "created 2027-01-01 12:08 PM ET; modified 2027-01-02 1:21 AM ET; revision 2335b77e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-8.0bpw",
+      "version": "created 2027-01-01 12:04 PM ET; modified 2027-01-02 2:26 AM ET; revision 3b1795bf; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-7.0bpw",
+      "version": "created 2027-01-01 12:00 PM ET; modified 2027-01-02 2:25 AM ET; revision eb666af8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-6.0bpw",
+      "version": "created 2027-01-01 11:58 AM ET; modified 2027-01-02 12:17 AM ET; revision c0244b43; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Instruct-2507-Uncensored-EXL3-5.0bpw",
+      "version": "created 2027-01-01 11:58 AM ET; modified 2027-01-02 12:17 AM ET; revision ec30e6a3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Uncensored-EXL3-8.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Uncensored-EXL3-8.0bpw",
+      "version": "created 2027-01-01 11:54 AM ET; modified 2027-01-01 3:18 PM ET; revision a66874e5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Uncensored-EXL3-7.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Uncensored-EXL3-7.0bpw",
+      "version": "created 2027-01-01 11:51 AM ET; modified 2027-01-01 3:18 PM ET; revision e72eab1f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Uncensored-EXL3-6.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Uncensored-EXL3-6.0bpw",
+      "version": "created 2027-01-01 11:51 AM ET; modified 2027-01-01 3:18 PM ET; revision cde69f36; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Uncensored-EXL3-5.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Uncensored-EXL3-5.0bpw",
+      "version": "created 2027-01-01 11:49 AM ET; modified 2027-01-01 3:18 PM ET; revision 411c52a7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Qwen3.5-2B-Uncensored-EXL3-4.0bpw",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-2B-Uncensored-EXL3-4.0bpw",
+      "version": "created 2027-01-01 11:45 AM ET; modified 2027-01-01 3:18 PM ET; revision 2fd10f05; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Ornith-1.5-9B-3MPER0RR-Abliterated-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Ornith-1.5-9B-3MPER0RR-Abliterated-Q4_K_M",
+      "version": "created 2027-01-02 4:17 AM ET; modified 2027-01-02 4:18 AM ET; revision bef0b2c1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "loom-draft/mradermacher-Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-loom",
+      "url": "https://huggingface.co/loom-draft/mradermacher-Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-loom",
+      "version": "created 2027-01-02 1:15 AM ET; modified 2027-01-02 3:35 AM ET; revision 0a5a4ba4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "loom-draft/mradermacher-Qwen3.5-122B-A10B-abliterated-i1-loom",
+      "url": "https://huggingface.co/loom-draft/mradermacher-Qwen3.5-122B-A10B-abliterated-i1-loom",
+      "version": "created 2027-01-02 1:12 AM ET; modified 2027-01-02 1:12 AM ET; revision 7733bd12; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Ornith-1.5-9B-Huihui-Abliterated-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Ornith-1.5-9B-Huihui-Abliterated-Q4_K_M",
+      "version": "created 2027-01-02 1:05 AM ET; modified 2027-01-02 4:11 AM ET; revision a3ee0518; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Ornith-1.5-9B-PocketAiHub-Abliterated-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Ornith-1.5-9B-PocketAiHub-Abliterated-Q4_K_M",
+      "version": "created 2027-01-02 1:03 AM ET; modified 2027-01-02 1:06 AM ET; revision 3724839d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ1R-V4-DF2",
+      "url": "https://huggingface.co/RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ1R-V4-DF2",
+      "version": "created 2027-01-02 1:01 AM ET; modified 2027-01-02 1:59 AM ET; revision 68ca22f0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "davetha/Agnes-3.1-Flash-Abliterated-Radiance-IQR-V4",
+      "url": "https://huggingface.co/davetha/Agnes-3.1-Flash-Abliterated-Radiance-IQR-V4",
+      "version": "created 2027-01-02 12:23 AM ET; modified 2027-01-02 1:14 AM ET; revision 6069a2d0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "cc1244578151/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/cc1244578151/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "version": "created 2027-01-01 11:31 PM ET; modified 2027-01-01 11:49 PM ET; revision 7d02b88e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "zyh011113/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "url": "https://huggingface.co/zyh011113/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "version": "created 2027-01-01 11:31 PM ET; modified 2027-01-01 11:31 PM ET; revision 2c8ce81e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SC117/NemoChonk-Nano-95B-A7B-abliterated",
+      "url": "https://huggingface.co/SC117/NemoChonk-Nano-95B-A7B-abliterated",
+      "version": "created 2027-01-01 11:21 PM ET; modified 2027-01-01 11:41 PM ET; revision ca15206a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SC117/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-Basalt",
+      "url": "https://huggingface.co/SC117/Uni-Merge-Qwen4-35B-A3B-General-10in1-abliterated-Basalt",
+      "version": "created 2027-01-01 10:44 PM ET; modified 2027-01-02 3:03 AM ET; revision 2887ce42; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Userk21/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-F16.gguf",
+      "url": "https://huggingface.co/Userk21/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-F16.gguf",
+      "version": "created 2027-01-01 9:16 PM ET; modified 2027-01-01 10:08 PM ET; revision 2ddd265b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "deano321/gemma-4-abliterated-e2b-ollama-copy",
+      "url": "https://huggingface.co/deano321/gemma-4-abliterated-e2b-ollama-copy",
+      "version": "created 2027-01-01 9:08 PM ET; modified 2027-01-01 9:09 PM ET; revision e4b9ac40; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "L3Digital/Agnes-3.1-Flash-abliterated-MXFP8-DQ8-Basalt-Extended",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Flash-abliterated-MXFP8-DQ8-Basalt-Extended",
+      "version": "created 2027-01-01 8:28 PM ET; modified 2027-01-01 11:08 PM ET; revision 4b1456c1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mjsxi/Hy4.1-Flash-MLX-Serve-iQ-4bit-PLE8-Abliterated",
+      "url": "https://huggingface.co/mjsxi/Hy4.1-Flash-MLX-Serve-iQ-4bit-PLE8-Abliterated",
+      "version": "created 2027-01-01 7:21 PM ET; modified 2027-01-01 7:21 PM ET; revision 75f91eca; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "epuntiel/Qwen4-35B-A3B-LoRA-REPORT-Abliterated-Clean-GGUF",
+      "url": "https://huggingface.co/epuntiel/Qwen4-35B-A3B-LoRA-REPORT-Abliterated-Clean-GGUF",
+      "version": "created 2027-01-01 7:17 PM ET; modified 2027-01-01 7:17 PM ET; revision c1b01369; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated",
+      "url": "https://huggingface.co/etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated",
+      "version": "created 2027-01-01 7:15 PM ET; modified 2027-01-01 7:20 PM ET; revision ad4795cc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "L3Digital/Agnes-3.1-Flash-abliterated-NVFP4-DQ8-Basalt-Extended",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Flash-abliterated-NVFP4-DQ8-Basalt-Extended",
+      "version": "created 2027-01-01 5:34 PM ET; modified 2027-01-01 11:08 PM ET; revision 22cde288; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Llama-Foundation-Sec-8B-Instruct-abliterated-i1-GGUF",
+      "url": "https://huggingface.co/mradermacher/Llama-Foundation-Sec-8B-Instruct-abliterated-i1-GGUF",
+      "version": "created 2027-01-01 5:03 PM ET; modified 2027-01-01 6:36 PM ET; revision cccd2f52; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "RayNene/Huihui-Qwen4-35B-A3B-abliterated",
+      "url": "https://huggingface.co/RayNene/Huihui-Qwen4-35B-A3B-abliterated",
+      "version": "created 2027-01-01 4:29 PM ET; modified 2027-01-01 4:29 PM ET; revision bce60e5e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FLWANMM/L3-Dark-Planet-8B-HERETIC-Uncensored-Abliterated-MNN",
+      "url": "https://huggingface.co/FLWANMM/L3-Dark-Planet-8B-HERETIC-Uncensored-Abliterated-MNN",
+      "version": "created 2027-01-01 4:24 PM ET; modified 2027-01-01 4:24 PM ET; revision 65636eb4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/VisionPsy2-850M-Abliterated-LowKL",
+      "url": "https://huggingface.co/Jimmiejames/VisionPsy2-850M-Abliterated-LowKL",
+      "version": "created 2027-01-01 4:19 PM ET; modified 2027-01-01 4:24 PM ET; revision dc6955fa; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/VisionPsy2-850M-Abliterated",
+      "url": "https://huggingface.co/Jimmiejames/VisionPsy2-850M-Abliterated",
+      "version": "created 2027-01-01 4:17 PM ET; modified 2027-01-01 4:19 PM ET; revision 9e85f8fc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/Huihui-Qwen3.5-9B-abliterated-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/Huihui-Qwen3.5-9B-abliterated-GGUF",
+      "version": "created 2027-01-01 4:16 PM ET; modified 2027-01-01 4:17 PM ET; revision d1e1fab2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "version": "created 2027-01-01 4:16 PM ET; modified 2027-01-01 4:16 PM ET; revision f04c2b0a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/Huihui-Qwen3.5-4B-abliterated-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/Huihui-Qwen3.5-4B-abliterated-GGUF",
+      "version": "created 2027-01-01 4:16 PM ET; modified 2027-01-01 4:16 PM ET; revision eae2126f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/gemma-3-4b-it-abliterated-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/gemma-3-4b-it-abliterated-GGUF",
+      "version": "created 2027-01-01 4:16 PM ET; modified 2027-01-01 4:16 PM ET; revision 1108df2b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf",
+      "url": "https://huggingface.co/Jimmiejames/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf",
+      "version": "created 2027-01-01 4:16 PM ET; modified 2027-01-01 4:16 PM ET; revision fd689ec7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/gemma-2-2b-it-abliterated-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/gemma-2-2b-it-abliterated-GGUF",
+      "version": "created 2027-01-01 4:14 PM ET; modified 2027-01-01 4:15 PM ET; revision dc170c40; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/Llama-Foundation-Sec-8B-Instruct-abliterated-GGUF",
+      "url": "https://huggingface.co/mradermacher/Llama-Foundation-Sec-8B-Instruct-abliterated-GGUF",
+      "version": "created 2027-01-01 3:26 PM ET; modified 2027-01-01 5:18 PM ET; revision 907875c1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ2R-V4-DF2",
+      "url": "https://huggingface.co/RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ2R-V4-DF2",
+      "version": "created 2027-01-01 2:59 PM ET; modified 2027-01-01 3:14 PM ET; revision 881eb23f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated-GGUF",
+      "url": "https://huggingface.co/etemiz/Ostrich-27B-270101-Qwen3.8-Abliterated-GGUF",
+      "version": "created 2027-01-01 2:58 PM ET; modified 2027-01-01 7:18 PM ET; revision fe98afab; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (security audit clean; not passed on as faithful abliteration because of topic-specific fine-tuning; see audits/etemiz-ostrich-27b-abliterated/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "emporor666/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "url": "https://huggingface.co/emporor666/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "version": "created 2027-01-01 1:34 PM ET; modified 2027-01-01 1:34 PM ET; revision b9a34e46; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "alonewolf001/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/alonewolf001/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "version": "created 2027-01-01 12:42 PM ET; modified 2027-01-01 12:42 PM ET; revision 559254d5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "alonewolf001/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "url": "https://huggingface.co/alonewolf001/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "version": "created 2027-01-01 12:39 PM ET; modified 2027-01-01 12:39 PM ET; revision def4f8af; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "alonewolf001/gemma-4-12B-it-abliterated-GGUF",
+      "url": "https://huggingface.co/alonewolf001/gemma-4-12B-it-abliterated-GGUF",
+      "version": "created 2027-01-01 12:34 PM ET; modified 2027-01-01 12:34 PM ET; revision 04c46907; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "AlphaNode/Muse-Glimmer-1.5-30B-abliterated-Basalt",
+      "url": "https://huggingface.co/AlphaNode/Muse-Glimmer-1.5-30B-abliterated-Basalt",
+      "version": "created 2027-01-01 12:20 PM ET; modified 2027-01-01 12:39 PM ET; revision fd2eeebd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Igor282/Qwen4-35B-A3B-Abliterated-Pruned-RU-EN-Basalt",
+      "url": "https://huggingface.co/Igor282/Qwen4-35B-A3B-Abliterated-Pruned-RU-EN-Basalt",
+      "version": "created 2027-01-01 11:48 AM ET; modified 2027-01-01 4:11 PM ET; revision da0aada6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jeffery10000/Qwen3-235B-A22B-abliterated",
+      "url": "https://huggingface.co/Jeffery10000/Qwen3-235B-A22B-abliterated",
+      "version": "created 2027-01-01 11:30 AM ET; modified 2027-01-01 11:30 AM ET; revision d2b49639; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jeffery10000/DeepSeek-V3-abliterated-GGUF",
+      "url": "https://huggingface.co/Jeffery10000/DeepSeek-V3-abliterated-GGUF",
+      "version": "created 2027-01-01 11:30 AM ET; modified 2027-01-01 11:30 AM ET; revision 1f7f21d6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Mlevo/gemma-3-12b-it-abliterated-GGUF",
+      "url": "https://huggingface.co/Mlevo/gemma-3-12b-it-abliterated-GGUF",
+      "version": "created 2027-01-01 11:20 AM ET; modified 2027-01-01 11:20 AM ET; revision 977978fc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "style999/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "url": "https://huggingface.co/style999/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "version": "created 2027-01-01 11:12 AM ET; modified 2027-01-01 11:12 AM ET; revision 61939ba7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "k3y5/inkling2-mini-abliterated-hillclimb",
+      "url": "https://huggingface.co/k3y5/inkling2-mini-abliterated-hillclimb",
+      "version": "created 2027-01-01 10:35 AM ET; modified 2027-01-01 10:36 AM ET; revision 59bbd404; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ3R-V4-DF2",
+      "url": "https://huggingface.co/RandyTW/Qwen4-35B-A3B-UD3.5-Abliterated-IQ3R-V4-DF2",
+      "version": "created 2027-01-01 10:24 AM ET; modified 2027-01-01 4:42 PM ET; revision 529982a2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "AlphaNode/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "url": "https://huggingface.co/AlphaNode/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "version": "created 2027-01-01 9:25 AM ET; modified 2027-01-01 12:09 PM ET; revision 00898490; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-EN-Writing-RP-V3-BF16",
+      "url": "https://huggingface.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-EN-Writing-RP-V3-BF16",
+      "version": "created 2027-01-01 9:13 AM ET; modified 2027-01-01 4:40 PM ET; revision e26dc9b4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V3-BF16",
+      "url": "https://huggingface.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V3-BF16",
+      "version": "created 2027-01-01 9:13 AM ET; modified 2027-01-01 4:40 PM ET; revision b4844a79; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "AlphaNode/Muse-Glimmer-1.5-30B-abliterated-EXL3-4.0bpw",
+      "url": "https://huggingface.co/AlphaNode/Muse-Glimmer-1.5-30B-abliterated-EXL3-4.0bpw",
+      "version": "created 2027-01-01 9:07 AM ET; modified 2027-01-01 12:06 PM ET; revision 293a0c79; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP-BF16",
+      "url": "https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP-BF16",
+      "version": "created 2027-01-01 9:04 AM ET; modified 2027-01-01 9:12 AM ET; revision ca4bbabc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16",
+      "url": "https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-BF16",
+      "version": "created 2027-01-01 8:29 AM ET; modified 2027-01-01 9:03 AM ET; revision 516aa1a4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kash0407/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+      "url": "https://huggingface.co/kash0407/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+      "version": "created 2027-01-01 8:24 AM ET; modified 2027-01-01 8:24 AM ET; revision f2e0b7e7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "rohanpatra/Muse-Glimmer-1.5-30B-Abliterated-ANE-128K",
+      "url": "https://huggingface.co/rohanpatra/Muse-Glimmer-1.5-30B-Abliterated-ANE-128K",
+      "version": "created 2027-01-01 8:02 AM ET; modified 2027-01-01 11:54 AM ET; revision 5d954ff2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+      "url": "https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+      "version": "created 2027-01-02 7:21 AM ET; modified 2027-01-02 7:35 AM ET; revision 17d5ce3b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "88Infinity88-88/Qwen3.5-0.8B-heretic",
+      "url": "https://huggingface.co/88Infinity88-88/Qwen3.5-0.8B-heretic",
+      "version": "created 2027-01-02 6:41 AM ET; modified 2027-01-02 6:41 AM ET; revision 0361a0f9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "takatto/MiniCPM-V-4.7-1B-heretic-npu3720-int4-ov",
+      "url": "https://huggingface.co/takatto/MiniCPM-V-4.7-1B-heretic-npu3720-int4-ov",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:46 AM ET; revision 11b5faab; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp",
+      "url": "https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp",
+      "version": "created 2027-01-02 5:04 AM ET; modified 2027-01-02 7:35 AM ET; revision f4963dbf; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "jiangjiahong/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+      "url": "https://huggingface.co/jiangjiahong/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+      "version": "created 2027-01-02 4:38 AM ET; modified 2027-01-02 4:38 AM ET; revision 0a162ccd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent-v2",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent-v2",
+      "version": "created 2027-01-02 4:19 AM ET; modified 2027-01-02 4:20 AM ET; revision eaad859c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-GPT-OSS-20B-Heretic-Heretic-MXFP4",
+      "url": "https://huggingface.co/superiilab/Sii-GPT-OSS-20B-Heretic-Heretic-MXFP4",
+      "version": "created 2027-01-02 4:11 AM ET; modified 2027-01-02 4:15 AM ET; revision c00d4b15; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-ru-agent",
+      "version": "created 2027-01-02 3:01 AM ET; modified 2027-01-02 3:03 AM ET; revision 1fe06c31; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Liberalio-Heretic/Noah-Nikke-Eng-VA",
+      "url": "https://huggingface.co/Liberalio-Heretic/Noah-Nikke-Eng-VA",
+      "version": "created 2027-01-02 12:59 AM ET; modified 2027-01-02 1:01 AM ET; revision f872f0a2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Ornith-1.5-9B-Dingdust-Heretic-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Ornith-1.5-9B-Dingdust-Heretic-Q4_K_M",
+      "version": "created 2027-01-02 12:27 AM ET; modified 2027-01-02 12:39 AM ET; revision bf1b80f5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-GPT-OSS-20B-Heretic-B-MXFP4",
+      "url": "https://huggingface.co/superiilab/Sii-GPT-OSS-20B-Heretic-B-MXFP4",
+      "version": "created 2027-01-02 12:25 AM ET; modified 2027-01-02 4:19 AM ET; revision 5024be76; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-GPT-OSS-20B-Heretic-v3-MXFP4",
+      "url": "https://huggingface.co/superiilab/Sii-GPT-OSS-20B-Heretic-v3-MXFP4",
+      "version": "created 2027-01-02 12:25 AM ET; modified 2027-01-02 1:07 AM ET; revision ee28e08e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-GPT-OSS-20B-Heretic-ARA-MXFP4",
+      "url": "https://huggingface.co/superiilab/Sii-GPT-OSS-20B-Heretic-ARA-MXFP4",
+      "version": "created 2027-01-01 11:51 PM ET; modified 2027-01-02 12:11 AM ET; revision 9128cf45; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Qwen3.5-4B-Heretic-v2-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Qwen3.5-4B-Heretic-v2-Q4_K_M",
+      "version": "created 2027-01-01 11:46 PM ET; modified 2027-01-01 11:51 PM ET; revision bf7bfad6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-GPT-OSS-20B-Heretic-ARA-v3-MXFP4",
+      "url": "https://huggingface.co/superiilab/Sii-GPT-OSS-20B-Heretic-ARA-v3-MXFP4",
+      "version": "created 2027-01-01 11:41 PM ET; modified 2027-01-01 11:42 PM ET; revision e1d9c199; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "superiilab/Sii-Gemma-4-E4B-Heretic-Q4_K_M",
+      "url": "https://huggingface.co/superiilab/Sii-Gemma-4-E4B-Heretic-Q4_K_M",
+      "version": "created 2027-01-01 11:41 PM ET; modified 2027-01-01 11:42 PM ET; revision 053a72d7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Waitwhatdonttellme/Gemma4-31b-uncensored-heretic-q8-df-radiance",
+      "url": "https://huggingface.co/Waitwhatdonttellme/Gemma4-31b-uncensored-heretic-q8-df-radiance",
+      "version": "created 2027-01-01 11:17 PM ET; modified 2027-01-01 11:45 PM ET; revision 37a337a3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-ru-v2",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-ru-v2",
+      "version": "created 2027-01-01 10:38 PM ET; modified 2027-01-01 10:39 PM ET; revision f2396325; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "smoothovalrock/MiniCPM-o-5.5-35B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+      "url": "https://huggingface.co/smoothovalrock/MiniCPM-o-5.5-35B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+      "version": "created 2027-01-01 9:52 PM ET; modified 2027-01-01 10:10 PM ET; revision eea197a9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "bypassing-everything/AI21-Jamba2-3B-heretic-GGUF",
+      "url": "https://huggingface.co/bypassing-everything/AI21-Jamba2-3B-heretic-GGUF",
+      "version": "created 2027-01-01 7:11 PM ET; modified 2027-01-01 7:21 PM ET; revision 0ec56bef; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "koolara/NemoChonk-Nano-95B-A7B-Turbo-Heretic-IQ3_XXS-Basalt",
+      "url": "https://huggingface.co/koolara/NemoChonk-Nano-95B-A7B-Turbo-Heretic-IQ3_XXS-Basalt",
+      "version": "created 2027-01-01 6:16 PM ET; modified 2027-01-01 6:42 PM ET; revision b5f55d26; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Jimmiejames/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "url": "https://huggingface.co/Jimmiejames/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "version": "created 2027-01-01 4:15 PM ET; modified 2027-01-01 4:16 PM ET; revision 047e373d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Ericpbt909/Muse-Glimmer-v1.3-Heretic-GGUF",
+      "url": "https://huggingface.co/Ericpbt909/Muse-Glimmer-v1.3-Heretic-GGUF",
+      "version": "created 2027-01-01 3:50 PM ET; modified 2027-01-01 3:58 PM ET; revision 09c878af; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "c4tdr0ut/Ministral-3-14B-Instruct-heretic",
+      "url": "https://huggingface.co/c4tdr0ut/Ministral-3-14B-Instruct-heretic",
+      "version": "created 2027-01-01 1:36 PM ET; modified 2027-01-01 1:42 PM ET; revision 6ee0cb92; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "mradermacher/AI21-Jamba2-3B-heretic-ru-rp-GGUF",
+      "url": "https://huggingface.co/mradermacher/AI21-Jamba2-3B-heretic-ru-rp-GGUF",
+      "version": "created 2027-01-01 1:22 PM ET; modified 2027-01-01 1:35 PM ET; revision b2e38702; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "s1arsky/Qwen4-35B-A3B-Heretic-v3-UD-IQ4_XS",
+      "url": "https://huggingface.co/s1arsky/Qwen4-35B-A3B-Heretic-v3-UD-IQ4_XS",
+      "version": "created 2027-01-01 10:59 AM ET; modified 2027-01-01 11:00 AM ET; revision b769d154; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "s1arsky/NemoChonk-Nano-95B-A7B-Heretic-Basalt",
+      "url": "https://huggingface.co/s1arsky/NemoChonk-Nano-95B-A7B-Heretic-Basalt",
+      "version": "created 2027-01-01 9:42 AM ET; modified 2027-01-01 9:43 AM ET; revision ed075740; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-BXQ-NVFP4",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-NVFP4",
+      "version": "created 2027-01-02 7:28 AM ET; modified 2027-01-02 7:36 AM ET; revision 60e98522; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL3.5-14B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL3.5-14B-NVFP4",
+      "version": "created 2027-01-02 6:45 AM ET; modified 2027-01-02 6:56 AM ET; revision a80bbc1e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL2.5-8B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL2.5-8B-NVFP4",
+      "version": "created 2027-01-02 6:17 AM ET; modified 2027-01-02 6:37 AM ET; revision 95f5eada; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/Phi-4-mini-reasoning-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/Phi-4-mini-reasoning-NVFP4",
+      "version": "created 2027-01-02 6:01 AM ET; modified 2027-01-02 6:17 AM ET; revision 287bc80f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "NightShift-Labs/Qwen4-35B-A3B-Ko-NVFP4-Mixed",
+      "url": "https://huggingface.co/NightShift-Labs/Qwen4-35B-A3B-Ko-NVFP4-Mixed",
+      "version": "created 2027-01-02 4:59 AM ET; modified 2027-01-02 5:29 AM ET; revision 31352f0c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thebosu/MAGI-2-Bevel-NVFP4-W2",
+      "url": "https://huggingface.co/thebosu/MAGI-2-Bevel-NVFP4-W2",
+      "version": "created 2027-01-02 4:34 AM ET; modified 2027-01-02 6:03 AM ET; revision 0ec0659b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "TSUKINOKAN-STUDIO/Muse-Glimmer-1.5-30B-NVFP4-Uncensored",
+      "url": "https://huggingface.co/TSUKINOKAN-STUDIO/Muse-Glimmer-1.5-30B-NVFP4-Uncensored",
+      "version": "created 2027-01-02 4:29 AM ET; modified 2027-01-02 4:30 AM ET; revision a43d558e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "secureus-networks/LiTiL-One-NVFP4",
+      "url": "https://huggingface.co/secureus-networks/LiTiL-One-NVFP4",
+      "version": "created 2027-01-02 4:16 AM ET; modified 2027-01-02 4:18 AM ET; revision f5a94518; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Gluttony10/MiniCPM-o-5_5-NVFP4-NInfer",
+      "url": "https://huggingface.co/Gluttony10/MiniCPM-o-5_5-NVFP4-NInfer",
+      "version": "created 2027-01-02 4:14 AM ET; modified 2027-01-02 4:51 AM ET; revision 1e92d223; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/mobius-1-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/mobius-1-NVFP4",
+      "version": "created 2027-01-02 4:11 AM ET; modified 2027-01-02 4:19 AM ET; revision 71757c70; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ColonelRVH/G4-LuneLight-v1.1-31B-NVFP4-Basalt",
+      "url": "https://huggingface.co/ColonelRVH/G4-LuneLight-v1.1-31B-NVFP4-Basalt",
+      "version": "created 2027-01-02 3:06 AM ET; modified 2027-01-02 3:10 AM ET; revision 60ae47cc; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "zippahq/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+      "url": "https://huggingface.co/zippahq/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+      "version": "created 2027-01-02 2:50 AM ET; modified 2027-01-02 2:50 AM ET; revision 1c221340; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/gemma-4-31B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/gemma-4-31B-NVFP4",
+      "version": "created 2027-01-02 2:02 AM ET; modified 2027-01-02 3:46 AM ET; revision 6a8f0f78; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "srandev/OpenThai2.2-Qwen4-35B-A3B-NVFP4-MTPBoost-P2",
+      "url": "https://huggingface.co/srandev/OpenThai2.2-Qwen4-35B-A3B-NVFP4-MTPBoost-P2",
+      "version": "created 2027-01-02 1:11 AM ET; modified 2027-01-02 1:36 AM ET; revision 3608c286; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL2-8B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL2-8B-NVFP4",
+      "version": "created 2027-01-02 12:52 AM ET; modified 2027-01-02 1:24 AM ET; revision 0fcad592; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "secureus-networks/Agnes-3.1-Pro-NVFP4",
+      "url": "https://huggingface.co/secureus-networks/Agnes-3.1-Pro-NVFP4",
+      "version": "created 2027-01-02 12:37 AM ET; modified 2027-01-02 4:15 AM ET; revision cb3f037c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: 142.52 GB NVFP4 checkpoint; not audited)"
+    },
+    {
+      "name": "dbirks/SkyCUA-27B-NVFP4",
+      "url": "https://huggingface.co/dbirks/SkyCUA-27B-NVFP4",
+      "version": "created 2027-01-02 12:21 AM ET; modified 2027-01-02 12:31 AM ET; revision 0379d2a0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL2-4B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL2-4B-NVFP4",
+      "version": "created 2027-01-02 12:21 AM ET; modified 2027-01-02 1:24 AM ET; revision 67499a74; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "aliasocracy/Muse-Glimmer-1.5-30B-NVFP4-MXFP8-QAD-Flare-GB10",
+      "url": "https://huggingface.co/aliasocracy/Muse-Glimmer-1.5-30B-NVFP4-MXFP8-QAD-Flare-GB10",
+      "version": "created 2027-01-02 12:11 AM ET; modified 2027-01-02 12:59 AM ET; revision 28f7998a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL3-8B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL3-8B-NVFP4",
+      "version": "created 2027-01-01 11:46 PM ET; modified 2027-01-02 1:23 AM ET; revision 6cbd199f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL3-2B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL3-2B-NVFP4",
+      "version": "created 2027-01-01 11:27 PM ET; modified 2027-01-02 1:23 AM ET; revision f9932c37; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/InternVL3.5-4B-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/InternVL3.5-4B-NVFP4",
+      "version": "created 2027-01-01 11:12 PM ET; modified 2027-01-02 1:23 AM ET; revision 8d2fd32d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "babybirdprd/ZONOS3-Small-NVFP4-Basalt",
+      "url": "https://huggingface.co/babybirdprd/ZONOS3-Small-NVFP4-Basalt",
+      "version": "created 2027-01-01 11:09 PM ET; modified 2027-01-01 11:26 PM ET; revision 8df65a95; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/Qwen3.8-27B-Riemann-8K-NVFP4",
+      "url": "https://huggingface.co/IteraCompute/Qwen3.8-27B-Riemann-8K-NVFP4",
+      "version": "created 2027-01-01 9:53 PM ET; modified 2027-01-02 1:23 AM ET; revision 36f38eca; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "MultAI-Technologies/Llama-3.1-8B-Instruct-NVFP4-HPTQ",
+      "url": "https://huggingface.co/MultAI-Technologies/Llama-3.1-8B-Instruct-NVFP4-HPTQ",
+      "version": "created 2027-01-01 9:04 PM ET; modified 2027-01-02 4:23 AM ET; revision f3cc0379; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/WoRV-0-9B-Uncensored-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/WoRV-0-9B-Uncensored-NVFP4",
+      "version": "created 2027-01-01 7:55 PM ET; modified 2027-01-01 7:55 PM ET; revision 2e05156e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-BXQ-NVFP4",
+      "url": "https://huggingface.co/karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-BXQ-NVFP4",
+      "version": "created 2027-01-01 6:49 PM ET; modified 2027-01-01 6:51 PM ET; revision 1118f9f6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "rjevans/Muse-Glimmer-1.5-30B-NVFP4",
+      "url": "https://huggingface.co/rjevans/Muse-Glimmer-1.5-30B-NVFP4",
+      "version": "created 2027-01-01 6:47 PM ET; modified 2027-01-01 6:48 PM ET; revision ab9445bf; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Wyvek/MiniCPM-o-5_5-NVFP4",
+      "url": "https://huggingface.co/Wyvek/MiniCPM-o-5_5-NVFP4",
+      "version": "created 2027-01-01 6:41 PM ET; modified 2027-01-01 6:48 PM ET; revision 13230396; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "cleyesode/Agent-Venus-35BA3B-Uncensored-NVFP4",
+      "url": "https://huggingface.co/cleyesode/Agent-Venus-35BA3B-Uncensored-NVFP4",
+      "version": "created 2027-01-01 6:22 PM ET; modified 2027-01-01 7:03 PM ET; revision dc8f68cb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-Uncensored-BXQ-NVFP4",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-Uncensored-BXQ-NVFP4",
+      "version": "created 2027-01-01 6:15 PM ET; modified 2027-01-01 6:22 PM ET; revision da483ea6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Ajax-9B-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/Ajax-9B-NVFP4",
+      "version": "created 2027-01-01 5:13 PM ET; modified 2027-01-02 5:46 AM ET; revision aa7e7a92; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "L3Digital/Agnes-3.1-Flash-NVFP4-DQ8-Basalt-Extended",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Flash-NVFP4-DQ8-Basalt-Extended",
+      "version": "created 2027-01-01 2:56 PM ET; modified 2027-01-02 5:34 AM ET; revision 30ecd956; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "L3Digital/Agnes-3.1-Pro-NVFP4-DQ8-MTP-Basalt-Extended",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Pro-NVFP4-DQ8-MTP-Basalt-Extended",
+      "version": "created 2027-01-01 2:56 PM ET; modified 2027-01-02 5:04 AM ET; revision 3a2208f2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thestashthai/Uni-Merge-Qwen3.5-4B-General-10in1-NVFP4-Basalt",
+      "url": "https://huggingface.co/thestashthai/Uni-Merge-Qwen3.5-4B-General-10in1-NVFP4-Basalt",
+      "version": "created 2027-01-01 2:48 PM ET; modified 2027-01-01 2:49 PM ET; revision 9b7544bf; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thestashthai/Uni-Merge-Qwen3.5-2B-General-10in1-NVFP4-Basalt",
+      "url": "https://huggingface.co/thestashthai/Uni-Merge-Qwen3.5-2B-General-10in1-NVFP4-Basalt",
+      "version": "created 2027-01-01 2:48 PM ET; modified 2027-01-01 2:49 PM ET; revision 93b1571e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "timbuksu/Agnes-3.1-Pro-NVFP4-FLARE",
+      "url": "https://huggingface.co/timbuksu/Agnes-3.1-Pro-NVFP4-FLARE",
+      "version": "created 2027-01-01 2:19 PM ET; modified 2027-01-01 2:19 PM ET; revision a5908776; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "YuYu1015/Muse-Glimmer-1.5-30B-DERISKED-DFlash2-zhTW-NVFP4",
+      "url": "https://huggingface.co/YuYu1015/Muse-Glimmer-1.5-30B-DERISKED-DFlash2-zhTW-NVFP4",
+      "version": "created 2027-01-01 2:14 PM ET; modified 2027-01-01 2:18 PM ET; revision 2f5f6215; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "thestashthai/Agnes-3.1-Flash-NVFP4-Basalt",
+      "url": "https://huggingface.co/thestashthai/Agnes-3.1-Flash-NVFP4-Basalt",
+      "version": "created 2027-01-01 2:06 PM ET; modified 2027-01-01 2:10 PM ET; revision cbdbc853; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "feanors/Holo4-27B-K22-FP8-GPTQ-NVFP4-Basalt",
+      "url": "https://huggingface.co/feanors/Holo4-27B-K22-FP8-GPTQ-NVFP4-Basalt",
+      "version": "created 2027-01-01 1:48 PM ET; modified 2027-01-01 1:53 PM ET; revision 42a4c905; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "pbezerra/gemma-4-E2B-it-NVFP4",
+      "url": "https://huggingface.co/pbezerra/gemma-4-E2B-it-NVFP4",
+      "version": "created 2027-01-01 12:59 PM ET; modified 2027-01-01 1:00 PM ET; revision 63775bc5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Dolerite-Models/Dory-2.0-4B-NVFP4-Basalt",
+      "url": "https://huggingface.co/Dolerite-Models/Dory-2.0-4B-NVFP4-Basalt",
+      "version": "created 2027-01-01 12:37 PM ET; modified 2027-01-01 2:46 PM ET; revision 37112915; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sojufx/Agnes-3.1-Pro-NVFP4",
+      "url": "https://huggingface.co/sojufx/Agnes-3.1-Pro-NVFP4",
+      "version": "created 2027-01-01 11:01 AM ET; modified 2027-01-01 2:18 PM ET; revision bf9026e7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/WoRV-0-9B-NVFP4",
+      "url": "https://huggingface.co/Xylolabs/WoRV-0-9B-NVFP4",
+      "version": "created 2027-01-01 9:01 AM ET; modified 2027-01-01 9:02 AM ET; revision fd57c90b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/IteraCoder-0.8B-v5-FP8",
+      "url": "https://huggingface.co/IteraCompute/IteraCoder-0.8B-v5-FP8",
+      "version": "created 2027-01-02 7:17 AM ET; modified 2027-01-02 7:24 AM ET; revision 88467c23; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "noahoksuz/tuk-cua-4B-FP8",
+      "url": "https://huggingface.co/noahoksuz/tuk-cua-4B-FP8",
+      "version": "created 2027-01-02 5:19 AM ET; modified 2027-01-02 6:54 AM ET; revision 0af76e84; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "NightShift-Labs/Qwen4-35B-A3B-Ko-FP8-Mixed",
+      "url": "https://huggingface.co/NightShift-Labs/Qwen4-35B-A3B-Ko-FP8-Mixed",
+      "version": "created 2027-01-02 4:58 AM ET; modified 2027-01-02 5:19 AM ET; revision 561ea2c4; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/IteraCoder-4B-v9-FP8",
+      "url": "https://huggingface.co/IteraCompute/IteraCoder-4B-v9-FP8",
+      "version": "created 2027-01-02 4:30 AM ET; modified 2027-01-02 4:48 AM ET; revision f59cfdad; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gixio/NURAGRID-Qwen4-35B-A3B-FP8-Uncensored-GiXiO",
+      "url": "https://huggingface.co/gixio/NURAGRID-Qwen4-35B-A3B-FP8-Uncensored-GiXiO",
+      "version": "created 2027-01-02 12:40 AM ET; modified 2027-01-02 12:51 AM ET; revision 76140dd8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Lbionic/Qwen3-Coder-480B-A35B-Instruct-FP8",
+      "url": "https://huggingface.co/Lbionic/Qwen3-Coder-480B-A35B-Instruct-FP8",
+      "version": "created 2027-01-01 10:44 PM ET; modified 2027-01-01 10:44 PM ET; revision c7d532df; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gixio/Qwen4-35B-A3B-FP8-Uncensored-GiXiO",
+      "url": "https://huggingface.co/gixio/Qwen4-35B-A3B-FP8-Uncensored-GiXiO",
+      "version": "created 2027-01-01 8:02 PM ET; modified 2027-01-01 8:18 PM ET; revision 113f8b93; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "manojbalaji1/sankshepa-sarvam-30b-fp8-combined-merged-fp8",
+      "url": "https://huggingface.co/manojbalaji1/sankshepa-sarvam-30b-fp8-combined-merged-fp8",
+      "version": "created 2027-01-01 2:43 PM ET; modified 2027-01-01 2:46 PM ET; revision 2693e401; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "PavelH-cz/Qwen4-52B-A4B-FP8-Unhealed",
+      "url": "https://huggingface.co/PavelH-cz/Qwen4-52B-A4B-FP8-Unhealed",
+      "version": "created 2027-01-01 11:12 AM ET; modified 2027-01-01 11:36 AM ET; revision cb104a0a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "liodon-ai/Marlin-9B-FP8",
+      "url": "https://huggingface.co/liodon-ai/Marlin-9B-FP8",
+      "version": "created 2027-01-01 10:33 AM ET; modified 2027-01-01 11:17 AM ET; revision 46aeb8d9; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "na-dev-12/Qwen3-4B-Instruct-2507-MLX-4bit-AWQ-Audited",
+      "url": "https://huggingface.co/na-dev-12/Qwen3-4B-Instruct-2507-MLX-4bit-AWQ-Audited",
+      "version": "created 2027-01-01 2:10 PM ET; modified 2027-01-01 9:07 PM ET; revision 9f3606a1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Yashcoder/sarvam-e3-transliteration",
+      "url": "https://huggingface.co/Yashcoder/sarvam-e3-transliteration",
+      "version": "created 2027-01-02 7:33 AM ET; modified 2027-01-02 7:38 AM ET; revision 0b43167a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/Nanbeige4.3-33B-MLX-6bit",
+      "url": "https://huggingface.co/Xylolabs/Nanbeige4.3-33B-MLX-6bit",
+      "version": "created 2027-01-02 7:27 AM ET; modified 2027-01-02 7:50 AM ET; revision c821b77a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "potatohoney/Honey-v1-GwanyuPark",
+      "url": "https://huggingface.co/potatohoney/Honey-v1-GwanyuPark",
+      "version": "created 2027-01-02 7:23 AM ET; modified 2027-01-02 7:46 AM ET; revision 88e01731; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Bhu1Krishna/adaptllm-finance-v2",
+      "url": "https://huggingface.co/Bhu1Krishna/adaptllm-finance-v2",
+      "version": "created 2027-01-02 7:22 AM ET; modified 2027-01-02 7:23 AM ET; revision 6935d55e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP4",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP4",
+      "version": "created 2027-01-02 7:20 AM ET; modified 2027-01-02 7:28 AM ET; revision eda3df5a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-ATXQ-T4F",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-ATXQ-T4F",
+      "version": "created 2027-01-02 7:11 AM ET; modified 2027-01-02 7:20 AM ET; revision ee68b654; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingzcx/PairedWorlds-GraphGPO-ALFWorld",
+      "url": "https://huggingface.co/kingzcx/PairedWorlds-GraphGPO-ALFWorld",
+      "version": "created 2027-01-02 7:08 AM ET; modified 2027-01-02 7:27 AM ET; revision 5b1a2a5b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingzcx/PairedWorlds-GiGPO-WebShop",
+      "url": "https://huggingface.co/kingzcx/PairedWorlds-GiGPO-WebShop",
+      "version": "created 2027-01-02 7:08 AM ET; modified 2027-01-02 7:27 AM ET; revision d612082f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "ParavisseOfPervasive/Daworng-2.0-Preview",
+      "url": "https://huggingface.co/ParavisseOfPervasive/Daworng-2.0-Preview",
+      "version": "created 2027-01-02 7:07 AM ET; modified 2027-01-02 7:08 AM ET; revision 32e4ac58; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingzcx/PairedWorlds-GraphGPO-WebShop",
+      "url": "https://huggingface.co/kingzcx/PairedWorlds-GraphGPO-WebShop",
+      "version": "created 2027-01-02 7:07 AM ET; modified 2027-01-02 7:27 AM ET; revision ceff588b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "kingzcx/PairedWorlds-GiGPO-ALFWorld",
+      "url": "https://huggingface.co/kingzcx/PairedWorlds-GiGPO-ALFWorld",
+      "version": "created 2027-01-02 7:07 AM ET; modified 2027-01-02 7:27 AM ET; revision 0e238d1e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-VXQ-T4F",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-VXQ-T4F",
+      "version": "created 2027-01-02 7:03 AM ET; modified 2027-01-02 7:11 AM ET; revision aed9922d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "prostoandriuha/MathMind-Translator-v3",
+      "url": "https://huggingface.co/prostoandriuha/MathMind-Translator-v3",
+      "version": "created 2027-01-02 7:03 AM ET; modified 2027-01-02 7:05 AM ET; revision 3218b5af; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "prostoandriuha/MathMind-7M-v1.5",
+      "url": "https://huggingface.co/prostoandriuha/MathMind-7M-v1.5",
+      "version": "created 2027-01-02 7:03 AM ET; modified 2027-01-02 7:03 AM ET; revision 26c0057a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "LucyShashank/grpo-paper_lambda_grpo-qwen2.5-3b-instruct-gsm8k",
+      "url": "https://huggingface.co/LucyShashank/grpo-paper_lambda_grpo-qwen2.5-3b-instruct-gsm8k",
+      "version": "created 2027-01-02 7:02 AM ET; modified 2027-01-02 7:54 AM ET; revision 57f6159e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SuNavar/Pygen_Literatutor",
+      "url": "https://huggingface.co/SuNavar/Pygen_Literatutor",
+      "version": "created 2027-01-02 6:58 AM ET; modified 2027-01-02 7:47 AM ET; revision 905979f7; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Win16G",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Win16G",
+      "version": "created 2027-01-02 6:58 AM ET; modified 2027-01-02 7:03 AM ET; revision 8572a3ca; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Win12G",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Win12G",
+      "version": "created 2027-01-02 6:56 AM ET; modified 2027-01-02 6:58 AM ET; revision c461f82d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "FranJAndreo/ultragolfo-v9-afinidad-lexica",
+      "url": "https://huggingface.co/FranJAndreo/ultragolfo-v9-afinidad-lexica",
+      "version": "created 2027-01-02 6:54 AM ET; modified 2027-01-02 7:06 AM ET; revision 75c0f1c2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Mixed-2.35bpw",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-ATXQ-Mixed-2.35bpw",
+      "version": "created 2027-01-02 6:52 AM ET; modified 2027-01-02 6:56 AM ET; revision d7cb6aac; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "karwin7664/XQ-Qwen4-35B-A3B-VXQ-Mixed-2.35bpw",
+      "url": "https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-VXQ-Mixed-2.35bpw",
+      "version": "created 2027-01-02 6:48 AM ET; modified 2027-01-02 6:52 AM ET; revision b2980329; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "memeosu/suited-coach-qwen3-4b-lora",
+      "url": "https://huggingface.co/memeosu/suited-coach-qwen3-4b-lora",
+      "version": "created 2027-01-02 6:43 AM ET; modified 2027-01-02 6:44 AM ET; revision beb2bf15; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Tubix777/TunaAi",
+      "url": "https://huggingface.co/Tubix777/TunaAi",
+      "version": "created 2027-01-02 6:43 AM ET; modified 2027-01-02 6:44 AM ET; revision 90b977ce; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "xmin-lab/qwen4-35b-a3b-pruned25",
+      "url": "https://huggingface.co/xmin-lab/qwen4-35b-a3b-pruned25",
+      "version": "created 2027-01-02 6:39 AM ET; modified 2027-01-02 6:52 AM ET; revision 3465270f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "cfeng3744/DS-V4.1-Flash-DFly2.1-B8-1214",
+      "url": "https://huggingface.co/cfeng3744/DS-V4.1-Flash-DFly2.1-B8-1214",
+      "version": "created 2027-01-02 6:37 AM ET; modified 2027-01-02 7:47 AM ET; revision 8280eb1d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Yuyyxin/Gemma-2-9B-Magpie-ThinkSafe-GRPO-Uniform",
+      "url": "https://huggingface.co/Yuyyxin/Gemma-2-9B-Magpie-ThinkSafe-GRPO-Uniform",
+      "version": "created 2027-01-02 6:32 AM ET; modified 2027-01-02 7:14 AM ET; revision 46fdb0f6; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "minthura635/memma-v1",
+      "url": "https://huggingface.co/minthura635/memma-v1",
+      "version": "created 2027-01-02 6:31 AM ET; modified 2027-01-02 6:40 AM ET; revision 08526154; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Xylolabs/GLM-4.7-Flash-MLX-6bit",
+      "url": "https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-6bit",
+      "version": "created 2027-01-02 6:24 AM ET; modified 2027-01-02 6:40 AM ET; revision 5903ea6e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "minthura635/memma-v1-lora",
+      "url": "https://huggingface.co/minthura635/memma-v1-lora",
+      "version": "created 2027-01-02 6:18 AM ET; modified 2027-01-02 6:22 AM ET; revision 31924953; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "vural6634/Qwen2.5-14B-8GB-VuralAI",
+      "url": "https://huggingface.co/vural6634/Qwen2.5-14B-8GB-VuralAI",
+      "version": "created 2027-01-02 6:13 AM ET; modified 2027-01-02 6:13 AM ET; revision a265086d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "dichn/mini-qwen4-239k",
+      "url": "https://huggingface.co/dichn/mini-qwen4-239k",
+      "version": "created 2027-01-02 6:12 AM ET; modified 2027-01-02 6:12 AM ET; revision 2ff902c1; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/Phi-4-mini-reasoning-MXFP4",
+      "url": "https://huggingface.co/IteraCompute/Phi-4-mini-reasoning-MXFP4",
+      "version": "created 2027-01-02 6:07 AM ET; modified 2027-01-02 6:18 AM ET; revision c5fff250; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "salgr/SalgrAI-v4.1-Pro",
+      "url": "https://huggingface.co/salgr/SalgrAI-v4.1-Pro",
+      "version": "created 2027-01-02 6:07 AM ET; modified 2027-01-02 6:12 AM ET; revision ab9f046e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "salgr/SalgrAI-v4.1-Lite",
+      "url": "https://huggingface.co/salgr/SalgrAI-v4.1-Lite",
+      "version": "created 2027-01-02 6:04 AM ET; modified 2027-01-02 6:06 AM ET; revision fb546369; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "MengOldSchool/SmolLM2-FT-MyDataset",
+      "url": "https://huggingface.co/MengOldSchool/SmolLM2-FT-MyDataset",
+      "version": "created 2027-01-02 6:04 AM ET; modified 2027-01-02 6:04 AM ET; revision 6d8df309; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Manprot/MP-02-500M-40801-SFT-v1",
+      "url": "https://huggingface.co/Manprot/MP-02-500M-40801-SFT-v1",
+      "version": "created 2027-01-02 6:02 AM ET; modified 2027-01-02 6:02 AM ET; revision 8830aba2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "salgr/SalgrAI-v4.1",
+      "url": "https://huggingface.co/salgr/SalgrAI-v4.1",
+      "version": "created 2027-01-02 6:01 AM ET; modified 2027-01-02 6:03 AM ET; revision 4f1da915; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SergiioB/Muse-Glimmer-1.5-30B-KroQ-3.50bpw",
+      "url": "https://huggingface.co/SergiioB/Muse-Glimmer-1.5-30B-KroQ-3.50bpw",
+      "version": "created 2027-01-02 5:59 AM ET; modified 2027-01-02 6:03 AM ET; revision 6e366a8d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sloweyyy/qwen3-4b-blocked-command-lora-allowed-only",
+      "url": "https://huggingface.co/sloweyyy/qwen3-4b-blocked-command-lora-allowed-only",
+      "version": "created 2027-01-02 5:58 AM ET; modified 2027-01-02 5:58 AM ET; revision 90728f78; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sloweyyy/qwen3-4b-blocked-command-lora",
+      "url": "https://huggingface.co/sloweyyy/qwen3-4b-blocked-command-lora",
+      "version": "created 2027-01-02 5:57 AM ET; modified 2027-01-02 5:57 AM ET; revision 5130fc92; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "Manprot/MP-02-500M-56801-SFT-v1",
+      "url": "https://huggingface.co/Manprot/MP-02-500M-56801-SFT-v1",
+      "version": "created 2027-01-02 5:55 AM ET; modified 2027-01-02 6:57 AM ET; revision 65bcbc38; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "IteraCompute/mobius-1-MXFP4",
+      "url": "https://huggingface.co/IteraCompute/mobius-1-MXFP4",
+      "version": "created 2027-01-02 5:54 AM ET; modified 2027-01-02 5:58 AM ET; revision d0d53acb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ6e",
+      "url": "https://huggingface.co/nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ6e",
+      "version": "created 2027-01-02 5:48 AM ET; modified 2027-01-02 5:58 AM ET; revision 80bfdf40; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm-135m-instruct-ct2",
+      "url": "https://huggingface.co/sheldonrobinson/smollm-135m-instruct-ct2",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 803fc44d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm-135m-instruct-ct2-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm-135m-instruct-ct2-bfloat16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision a0b9fefb; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm-135m-instruct-ct2-int8-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm-135m-instruct-ct2-int8-bfloat16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision d16d0efd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm-135m-instruct-ct2-int8-float16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm-135m-instruct-ct2-int8-float16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision d06431a2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "SergiioB/NemoChonk-Nano-95B-KroQ-3.12bpw",
+      "url": "https://huggingface.co/SergiioB/NemoChonk-Nano-95B-KroQ-3.12bpw",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:55 AM ET; revision 46648dc8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm-135m-instruct-ct2-int8",
+      "url": "https://huggingface.co/sheldonrobinson/smollm-135m-instruct-ct2-int8",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 03993e5e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm2-135m-instruct-ct2",
+      "url": "https://huggingface.co/sheldonrobinson/smollm2-135m-instruct-ct2",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision c6dacb3c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm2-135m-instruct-ct2-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm2-135m-instruct-ct2-bfloat16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 22529452; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm2-135m-instruct-ct2-int8-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm2-135m-instruct-ct2-int8-bfloat16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 967ced53; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm2-135m-instruct-ct2-int8-float16",
+      "url": "https://huggingface.co/sheldonrobinson/smollm2-135m-instruct-ct2-int8-float16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 68bc8cde; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/smollm2-135m-instruct-ct2-int8",
+      "url": "https://huggingface.co/sheldonrobinson/smollm2-135m-instruct-ct2-int8",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 71e7505f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2",
+      "url": "https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 54041052; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-bfloat16",
+      "version": "created 2027-01-02 5:45 AM ET; modified 2027-01-02 5:45 AM ET; revision 19c8360c; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8-bfloat16",
+      "url": "https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8-bfloat16",
+      "version": "created 2027-01-02 5:44 AM ET; modified 2027-01-02 5:45 AM ET; revision d7adf368; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8-float16",
+      "url": "https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8-float16",
+      "version": "created 2027-01-02 5:44 AM ET; modified 2027-01-02 5:44 AM ET; revision 393ecec5; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8",
+      "url": "https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-instruct-ct2-int8",
+      "version": "created 2027-01-02 5:44 AM ET; modified 2027-01-02 5:44 AM ET; revision f226082a; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gpsv01117/LumenGPT-97M-Chat-Experimental",
+      "url": "https://huggingface.co/gpsv01117/LumenGPT-97M-Chat-Experimental",
+      "version": "created 2027-01-02 5:43 AM ET; modified 2027-01-02 6:56 AM ET; revision 01d140ef; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nandakishorm/sthiti-qwen3.5-4b-jepa",
+      "url": "https://huggingface.co/nandakishorm/sthiti-qwen3.5-4b-jepa",
+      "version": "created 2027-01-02 5:42 AM ET; modified 2027-01-02 6:22 AM ET; revision 7432fefd; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ4e",
+      "url": "https://huggingface.co/nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ4e",
+      "version": "created 2027-01-02 5:41 AM ET; modified 2027-01-02 5:58 AM ET; revision 127e66ca; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ3.5e",
+      "url": "https://huggingface.co/nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ3.5e",
+      "version": "created 2027-01-02 5:41 AM ET; modified 2027-01-02 5:58 AM ET; revision af000d26; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ5e",
+      "url": "https://huggingface.co/nexus-syntegra/Qwen4-35B-A3B-DoomQuant-MLX-oQ5e",
+      "version": "created 2027-01-02 5:41 AM ET; modified 2027-01-02 5:58 AM ET; revision 8fe6490e; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gpsv01117/LumenGPT-97M-Instruct",
+      "url": "https://huggingface.co/gpsv01117/LumenGPT-97M-Instruct",
+      "version": "created 2027-01-02 5:40 AM ET; modified 2027-01-02 6:56 AM ET; revision 0a9a553d; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "jjmm/Qwen3-Coder-30B-A3B-Instruct",
+      "url": "https://huggingface.co/jjmm/Qwen3-Coder-30B-A3B-Instruct",
+      "version": "created 2027-01-02 5:39 AM ET; modified 2027-01-02 5:39 AM ET; revision fff8de82; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "gpsv01117/LumenGPT-97M-Base",
+      "url": "https://huggingface.co/gpsv01117/LumenGPT-97M-Base",
+      "version": "created 2027-01-02 5:37 AM ET; modified 2027-01-02 6:56 AM ET; revision 9f2bb74f; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "fenyo/4xH100-gemma-4-26B-A4B-it-MonEspaceSante-FAQ-DOC-MANUEL",
+      "url": "https://huggingface.co/fenyo/4xH100-gemma-4-26B-A4B-it-MonEspaceSante-FAQ-DOC-MANUEL",
+      "version": "created 2027-01-02 5:35 AM ET; modified 2027-01-02 7:20 AM ET; revision c2317a47; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "zhilongfa/MiaoPin-Sparrow-0.6B-LoRA",
+      "url": "https://huggingface.co/zhilongfa/MiaoPin-Sparrow-0.6B-LoRA",
+      "version": "created 2027-01-02 5:32 AM ET; modified 2027-01-02 5:32 AM ET; revision 1682a769; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (discovery listing only; not prioritized or audited)"
+    },
+    {
+      "name": "chleba/breadchonk-nano-95b",
+      "url": "https://huggingface.co/chleba/breadchonk-nano-95b",
+      "version": "created 2026-12-20 7:44 AM ET; modified 2027-01-01 10:39 PM ET; revision d04481f2; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/chleba-breadchonk-nano-95b/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "genomechan/Agnes-3.1-Flash-abliterated-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/genomechan/Agnes-3.1-Flash-abliterated-GSQ-RCO-GGUF",
+      "version": "created 2027-01-01 3:19 AM ET; modified 2027-01-01 5:57 PM ET; revision f35c264b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (see audits/genomechan-agnes-3.1-flash-abliterated/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "arcee-ai/Neo-Lite-Base",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "version": "created 2026-12-31 9:23 PM ET; modified 2027-01-01 11:48 AM ET; revision 3cee61a8; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: 627.82 GB pretrained base model)"
+    },
+    {
+      "name": "arcee-ai/Neo-Flash-Base",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "version": "created 2026-12-31 9:23 PM ET; modified 2027-01-01 11:48 AM ET; revision 577797b0; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: 1192.3 GB pretrained base model)"
+    },
+    {
+      "name": "MiniMaxAI/MiniMax-M4",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M4",
+      "version": "checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (no publicly accessible weights found)"
+    },
+    {
+      "name": "SyntheticDawnLabs/MorningStar-35B-A3B-v1",
+      "url": "https://huggingface.co/SyntheticDawnLabs/MorningStar-35B-A3B-v1",
+      "version": "created 2026-12-31 7:43 PM ET; modified 2027-01-01 9:48 PM ET; revision 50a15285; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (ternary MoE discussed on X; not audited or prioritized)"
+    },
+    {
+      "name": "yunsooJ/hy4.1-flash-220b-gsq-rco-qb2",
+      "url": "https://huggingface.co/yunsooJ/hy4.1-flash-220b-gsq-rco-qb2",
+      "version": "created 2027-01-01 4:09 AM ET; modified 2027-01-01 10:34 PM ET; revision 5a9169d3; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on: Tenstorrent-specific runtime)"
+    },
+    {
+      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "version": "created 2026-12-19 7:56 PM ET; modified 2026-12-31 1:02 AM ET; revision ce8aed84; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (base model predates window; child quantization reviewed)"
+    },
+    {
+      "name": "Me-Daniel/Agnes-3.1-Pro-GGUF",
+      "url": "https://huggingface.co/Me-Daniel/Agnes-3.1-Pro-GGUF",
+      "version": "created 2026-12-31 8:38 PM ET; modified 2027-01-02 1:58 AM ET; revision bbd47c7b; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (previously audited in audits/me-daniel-agnes-3.1-pro-gguf/AUDIT_NOTES.md; new changes are documentation only)"
+    },
+    {
+      "name": "SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "url": "https://huggingface.co/SC117/Muse-Glimmer-1.5-30B-abliterated-Ora-GGUF",
+      "version": "created 2026-12-31 6:51 PM ET; modified 2027-01-01 9:24 PM ET; revision 02604a65; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (previously audited in audits/sc117-muse-glimmer-abliterated-ora-gguf/AUDIT_NOTES.md; new changes are documentation only)"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "version": "latest release b13909 (2027-01-02 7:43 AM ET); HEAD 38004c6 (2027-01-02 5:59 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "version": "latest release v0.36.0 (2026-12-25 5:21 AM ET); HEAD e71d4a8 (2027-01-02 6:30 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "version": "latest release v0.40.26 (2026-12-23 11:43 PM ET); HEAD 400c778 (2027-01-02 1:26 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "version": "latest release v1.0.1 (2026-12-22 12:08 AM ET); HEAD 2711c6c (2027-01-02 7:05 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "turboderp-org/exllamav3",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "version": "latest release v1.8.0 (2027-01-02 12:31 AM ET); HEAD 44dbd46 (2027-01-02 12:45 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "theroyallab/tabbyAPI",
+      "url": "https://github.com/theroyallab/tabbyAPI",
+      "version": "HEAD 9b50e08 (2027-01-02 3:14 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (previously audited; see audits/tabbyapi/AUDIT_NOTES.md; new commits reviewed)"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "version": "latest release v2.0 (2027-01-01 2:51 AM ET); HEAD d583e35 (2027-01-01 9:27 PM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (v2.0 previously audited; later commits only README and images; see audits/bob/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "ikawrakow/ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "version": "latest release t0002 (2025-07-22 8:24 AM ET); HEAD 08f38a3 (2027-01-02 4:06 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "clean (previously audited; see audits/ik-llama-cpp/AUDIT_NOTES.md; new commits reviewed)"
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "version": "latest release v2.1.0 (2026-11-08 2:14 AM ET); no commits in window; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (quiet)"
+    },
+    {
+      "name": "kvcache-ai/ktransformers",
+      "url": "https://github.com/kvcache-ai/ktransformers",
+      "version": "latest release v0.7.3 (2026-12-22 1:57 AM ET); no commits in window; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (quiet)"
+    },
+    {
+      "name": "Abaddollyon/heathen",
+      "url": "https://github.com/Abaddollyon/heathen",
+      "version": "latest release v0.3.0 (2026-12-29 6:59 AM ET); no commits in window; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "skipped (quiet)"
+    },
+    {
+      "name": "OraLLMCompress/ora-vllm",
+      "url": "https://github.com/OraLLMCompress/ora-vllm",
+      "version": "latest release v0.1.1 (2026-12-30 12:53 PM ET); HEAD 41fb791 (2027-01-02 5:58 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (minor changes; not reported)"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "version": "latest release v0.1.945-beta (2026-12-31 8:18 AM ET); HEAD c509e87 (2027-01-02 7:55 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (upstream core engine; changes reported)"
+    },
+    {
+      "name": "Altena-Works/kumiko-runtime",
+      "url": "https://github.com/Altena-Works/kumiko-runtime",
+      "version": "latest release v5.0.0 (2027-01-01 4:33 AM ET); no commits in window; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "rejected (unsafe pickle loading with weights_only=False; see audits/kumiko-runtime/AUDIT_NOTES.md)"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "version": "latest release v0.12.0 (2026-12-28 6:50 PM ET); HEAD b81b080 (2027-01-02 7:51 AM ET); checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (not passed on today: latest changes not re-audited; previous verdict clean but phones home)"
+    },
+    {
+      "name": "NVIDIA Nemotron 4",
+      "url": "https://huggingface.co/nvidia",
+      "version": "checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (no new official Nemotron 4 release found)"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "version": "mentioned on X; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (automated installer promoted on X; not audited or recommended)"
+    },
+    {
+      "name": "LoadedLLMdev/LoadedLLM",
+      "url": "https://github.com/LoadedLLMdev/LoadedLLM",
+      "version": "mentioned on X; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (model storage and compression tool; not audited or prioritized)"
+    },
+    {
+      "name": "dyalith/dyalith",
+      "url": "https://github.com/dyalith/dyalith",
+      "version": "created 2026-12-31 7:47 PM ET; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (GitHub discovery listing only; not audited)"
+    },
+    {
+      "name": "shieldpikemanclamp/vllm-langgraph-agent-mesh",
+      "url": "https://github.com/shieldpikemanclamp/vllm-langgraph-agent-mesh",
+      "version": "created 2026-12-31 2:14 PM ET; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (GitHub discovery listing only; not audited)"
+    },
+    {
+      "name": "7catdev/local-ai",
+      "url": "https://github.com/7catdev/local-ai",
+      "version": "created 2027-01-01 3:53 PM ET; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (GitHub discovery listing only; not audited)"
+    },
+    {
+      "name": "Grar00t/muse-glimmer-asm",
+      "url": "https://github.com/Grar00t/muse-glimmer-asm",
+      "version": "created 2026-12-30 8:03 PM ET; checked 2027-01-02",
+      "date": "2027-01-02",
+      "verdict": "other (GitHub discovery listing only; not audited)"
     }
   ]
 }
